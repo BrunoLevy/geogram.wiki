@@ -1,6 +1,6 @@
 # 2D Delaunay triangulations and Voronoi diagram
 
-![](Delaunay2D.png)
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Delaunay2D.png]]
 
 The [example program](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay2d/main.cpp) 
 computes a 2D Delaunay triangulation and the dual Voronoi diagram. Try
@@ -50,8 +50,7 @@ Alternatively, one may use the (lower-level) functions:
 Drawing the Delaunay triangulation and the Voronoi diagram
 ----------------------------------------------------------
 
-![](Delaunay_and_Voronoi.gif)
-
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Delaunay_and_Voronoi.gif]]
 
 We shall now see how to visualize the Delaunay triangulation and its
 dual, the Voronoi diagram. Geogram provides a set of classes 

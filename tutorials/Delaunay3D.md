@@ -1,6 +1,6 @@
 # 3D Delaunay triangulations and Voronoi diagram
 
-![](Delaunay3D.png)
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Delaunay3D.png]]
 
 The [example program](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay3d/main.cpp) 
 computes a 2D Delaunay triangulation and the dual Voronoi diagram. Try
@@ -137,7 +137,7 @@ copying the cell from the Delaunay triangulation and clipping it is implemented 
 Lloyd relaxation
 ----------------
 
-![](Delaunay3D_Lloyd.gif)
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Delaunay3D_Lloyd.gif]]
 
 Now we have all the components to implement Lloyd relaxation (that relocates each vertex at the
 centroid of its Voronoi cell), as follows:

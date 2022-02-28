@@ -1,6 +1,6 @@
 # Mesh data structure and attributes
 
-![](Mesh.png)
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Mesh.png]]
 
 Geogram as a general-purpose mesh data structure, that can represent
 surfacic and volumetric meshes, with triangles or polygonal facets for
