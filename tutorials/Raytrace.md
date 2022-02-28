@@ -1,8 +1,6 @@
 # Raytracing and Axis-Aligned Bounding Box Tree
 
-![](Raytrace.gif)
-
-[[https://github.com/BrunoLevy/geogram.wiki/blob/main/tutorials/Raytrace.gif]]
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Raytrace.gif]]
 
 _Back to the 90's ! Let us draw some shiny spheres and checkerboards_
 
