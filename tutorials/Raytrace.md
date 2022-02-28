@@ -2,6 +2,8 @@
 
 ![](Raytrace.gif)
 
+[[https://github.com/BrunoLevy/geogram.wiki/blob/main/tutorials/Raytrace.gif]]
+
 _Back to the 90's ! Let us draw some shiny spheres and checkerboards_
 
 Geogram includes efficient primitives for accelerated geometric
