@@ -96,9 +96,14 @@ mesh, `corners_begin(f)` is simply `3*f` and `corners_end(f)` is
 
 The `Mesh` data structure also stored facet adjacency information,
 that is, for each edge `le` of a facet `f`, one can query the facet
-adjacent to `f` along `le` using `M.facets.adjacent(f,le)`.
-
-
+adjacent to `f` along `le` using `M.facets.adjacent(f,le)`. Edges
+are numbered as shown in the figure above: the edge `k` connects
+vertex `k` to vertex `(k + 1) modulo d` where `d` denotes the number
+of vertices of the facet. There is a catch when you work with `Mesh`
+and `Delaunay` in the same code: `Delaunay` takes a different
+convention: edge `e` is opposite to vertex `e` (right figure). Hence
+convention taken for `Mesh` is different (center figure) and is like
+that to be compatible with meshes with arbitrary facets (left figure).
 
 Tetrahedralized and hybrid volumetric meshes
 --------------------------------------------
