@@ -88,6 +88,15 @@ Internally, a surfacic mesh is stored as a matrix in CRS (Compressed Row Storage
       }
    }
 ```
+and if you want to know, storage is optimized: for a triangulated
+mesh, `corners_begin(f)` is simply `3*f` and `corners_end(f)` is
+`3*f+3`. For a mesh with arbitrary polygons, it is stored explicitly.
+
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/MeshAdjacency.png]]
+
+The `Mesh` data structure also stored facet adjacency information,
+that is, for each edge `le` of a facet `f`, one can query the facet
+adjacent to `f` along `le` using `M.facets.adjacent(f,le)`.
 
 
 
