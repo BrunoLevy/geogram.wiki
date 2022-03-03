@@ -101,9 +101,73 @@ are numbered as shown in the figure above: the edge `k` connects
 vertex `k` to vertex `(k + 1) modulo d` where `d` denotes the number
 of vertices of the facet. There is a catch when you work with `Mesh`
 and `Delaunay` in the same code: `Delaunay` takes a different
-convention: edge `e` is opposite to vertex `e` (right figure). Hence
-convention taken for `Mesh` is different (center figure) and is like
-that to be compatible with meshes with arbitrary facets (left figure).
+convention: edge `e` is opposite to vertex `e` (right figure, edge
+indices in red, vertices indices in blue). Hence
+convention taken for `Mesh` is different (center and left figures). The
+reason is that `Delaunay` and `Mesh` have different design constraints:
+- `Mesh`: needs to work for triangles and arbitrary polygons
+- `Delaunay`: needs to work for simplices of arbitrary dimension
+   (triangles, terahedra, hyper-tetrahedra...)
+
+Why do you not use Halfedges ?
+------------------------------
+
+Halfedge is a popular data structure for meshes. We do not use it for
+several reasons:
+- halfedges use much more memory as compared to our arrays, and Geogram
+  is meant to support large meshes, for applications in cosmology
+- incidence array is what is used in most file formats, saving a mesh
+  is trivial, and loading it just requires to reconstruct adjacency
+- copying a mesh is trivial when using arrays
+- storing attributes is just a matter of adding a couple of arrays
+  (more on this below)
+- displaying a mesh is just a matter of sending the vertex and 
+  incidence arrays to the GPU. 
+  
+However, doing so we lose an advantage of Hafledge:  
+- some operations (for instance, traversing the border) are easier 
+  to implement using Halfedge.
+
+For this reason, there is a
+[geogram/mesh/mesh_halfedges.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/mesh/mesh_halfedges.h)
+"emulation layer" that provides halfedge-like access to a `Mesh`.
+
+Another argument for Halfedge is the following one:
+- with a halfedge-based data structure, creating and deleting an 
+  element (vertex, halfedge or facet) takes constant time (`O(1)`)
+
+Clearly, with an array-based data structure, deleting an arbitrary
+element takes `O(n)` (because if the element is in the middle of the
+array, this leaves a hole that one needs to shift by shifting the elements
+that are after the hole to fill it, which takes `n/2` operations in
+average), but the point is that *deleting a single element is not the
+right granularity*: in our `Mesh` data structure, the elementary
+operations deletes a set of elements, as follows:
+
+```c++
+    M.vertices.delete_elements(vertices_to_delete);
+```
+
+where `vertices_to_delete` is a `vector<index_t>` of size
+`M.vertices.nb()` (number of vertices) with its entries set 
+to `0` for vertices to keep and `1` for vertices to delete.
+Internally it computes the permutations to be applied to the
+arrays and applies them, which takes `O(n)`. 
+
+The same function exists for mesh facets (and also for mesh
+cells, more on this below):
+```c++
+    M.facets.delete_elements(facets_to_delete, delete_isolated_vertices);
+```
+
+where `facets_to_delete` is a  `vector<index_t>` of size
+`M.facets.nb()`. The second argument of the function is a boolean,
+if set to true (which is the default), then dangling vertices (with 
+no facet incident to them) are deleted as well.
+
+This design choice (incidence and adjacency arrays instead of
+halfedges) is discussed in [this keynote Eurographics presentation](https://fr.slideshare.net/BrunoLevy4/the-joy-of-computer-graphics-programming).
+
 
 Tetrahedralized and hybrid volumetric meshes
 --------------------------------------------
