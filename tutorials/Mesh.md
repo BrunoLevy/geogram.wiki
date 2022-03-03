@@ -207,14 +207,49 @@ additional type of cell (`MESH_CONNECTOR`) used to represent
 non-conformal hybrid meshes where two triangular facets can be
 connected to a quadrangular facet. 
 
-
 For tetrahedral meshes, storage is optimized and CRS cell pointers
 array is not stored. One can determine if optimized storage is used
 with `M.cells.are_simplices()` (that returns `true` for a tetrahedral
 mesh).
 
+_Important_ mesh facets and mesh cells are two completely unrelated
+things (besides the fact that they share the same vertices): when one
+can create a volumetric mesh with no surfacic part, one can copy the
+border of the volumetric mesh to the surfacic part, or one can use the
+surfacic part to represent internal boundaries or constraints for a
+meshing algorithm.
+
+Mesh edges
+----------
+
+In addition to facets and cells, `Mesh` can store a set of edges.
+Edges can be accessed through `M.edges`. One can query the two vertices of an edge
+using the function `M.edges.edge_vertex(e,lv)`
+where `e` is an edge between 0 and `M.edges.nb()-1`, and `lv` a local vertex
+index in `{0,1}`. Similarly to what was said in the previous paragraph, mesh edges
+are completely unrelated with the surfacic and volumetric parts of the mesh. For instance,
+one can use them to tag the sharp edges in a surface, or line constraints in constrained Delaunay
+triangulation.
+
 Attributes
 ----------
+
+Geogram's `Mesh` has a generic attribute system, that lets one attach objects of arbitrary types
+to elements of a mesh. This can be used to store physical properties (pressure, temperature, ...)
+in physical simulations, or graphic attributes (colors, texture coordinates, ...) in visualization,
+or anything else. Geogram's native file format for meshes (`.geogram`) stores all the attributes
+attached to a mesh. In addition, the attribute system can be extended to new user-defined types.
+
+Geogram attributes can be attached to everything in a mesh that has an index, this includes:
+- Vertices
+- Edges 
+- Facets
+- Facet corners (that is, a vertex seen from a facet, or a facet edge seen from a facet)
+- Cells
+- Cell corners (that is, a vertex seen from a cell)
+- Cell facets (that is, a facet cell seen from a cell)
+
+_WIP_
 
 Visualizing a mesh with Vorpaview
 ---------------------------------
