@@ -91,6 +91,9 @@ Internally, a surfacic mesh is stored as a matrix in CRS (Compressed Row Storage
 and if you want to know, storage is optimized: for a triangulated
 mesh, `corners_begin(f)` is simply `3*f` and `corners_end(f)` is
 `3*f+3`. For a mesh with arbitrary polygons, it is stored explicitly.
+One can test whether optimized triangles storage is used with the
+function `M.facets.are_simplices()` (that returns `true` for a
+triangulated mesh, with implicit `corners_begin()`,`corners_end()`).
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/MeshAdjacency.png]]
 
@@ -113,18 +116,21 @@ Why do you not use Halfedges ?
 ------------------------------
 
 Halfedge is a popular data structure for meshes. We do not use it for
-several reasons:
+multiple reasons:
 - halfedges use much more memory as compared to our arrays, and Geogram
-  is meant to support large meshes, for applications in cosmology
+  is meant to support large meshes, for [applications in cosmology](https://academic.oup.com/mnras/article-abstract/506/1/1165/6300452)
+  for instance
 - incidence array is what is used in most file formats, saving a mesh
   is trivial, and loading it just requires to reconstruct adjacency
 - copying a mesh is trivial when using arrays
 - storing attributes is just a matter of adding a couple of arrays
   (more on this below)
 - displaying a mesh is just a matter of sending the vertex and 
-  incidence arrays to the GPU. 
+  incidence arrays to the GPU
+- code parallelization is easier and more efficient for loops operating on plain arrays
+  than for pointer-based data structures.
   
-However, doing so we lose an advantage of Hafledge:  
+However, using incidence and adjacency arrays, we lose an advantage of Hafledge:  
 - some operations (for instance, traversing the border) are easier 
   to implement using Halfedge.
 
@@ -168,9 +174,44 @@ no facet incident to them) are deleted as well.
 This design choice (incidence and adjacency arrays instead of
 halfedges) is discussed in [this keynote Eurographics presentation](https://fr.slideshare.net/BrunoLevy4/the-joy-of-computer-graphics-programming).
 
-
 Tetrahedralized and hybrid volumetric meshes
 --------------------------------------------
+
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/HybridMeshes.png]]
+
+
+Geogram's `Mesh` data structure can also store volumetric cells. The
+volumetric part of the `Mesh` can share the same vertices as the
+surfacic part, and some file formats (`.mesh`,`.geogram`) support
+meshes with both surfacic and volumetric information. 
+
+Volumetric meshes have a collection of cells, that can be accessed
+through `M.cells`:
+
+- `M.cells.nb()`: as you have guessed, returns the number of cells
+- `M.cells.type(c)`: where `c` is a cell index between `0` and
+  `M.cells.nb()-1`, returns the type of the cell, that is, one of 
+  `MESH_TET`, `MESH_HEX`, `MESH_PRISM`, `MESH_PYRAMID` and `MESH_CONNECTOR`
+- `M.cells.nb_vertices(c)`, `M.cells.vertex(c,lv)`: query cell indicence
+- `M.cells.nb_facets(c)`, `M.cells.adjacent(c,lf)`: query cell adjacency
+- `M.cells.facet_nb_vertices(c,lf)`, `M.cells.facet_vertex(c,lf,lv)`: 
+   query cell indicence by local facet index and local vertex index in
+   facet.
+
+Internally, `Mesh` stores cell incidence (cell to vertex relations) in
+`M.cell_corners`, and cell adjacency (cell to cell relations) in
+`M.cell_facets`, with a sparse matrix CRS (compressed row storage) similar to
+what is used for polygonal meshes. A `Mesh` can be made of an arbitrary
+mixture of tetrahedra, hexahedra, prisms and pyramids. There is an
+additional type of cell (`MESH_CONNECTOR`) used to represent
+non-conformal hybrid meshes where two triangular facets can be
+connected to a quadrangular facet. 
+
+
+For tetrahedral meshes, storage is optimized and CRS cell pointers
+array is not stored. One can determine if optimized storage is used
+with `M.cells.are_simplices()` (that returns `true` for a tetrahedral
+mesh).
 
 Attributes
 ----------
