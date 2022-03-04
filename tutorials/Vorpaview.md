@@ -24,15 +24,17 @@ Vorpaview supports the following mesh file formats:
 Clipping
 --------
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Vorpaview_clip.gif]]
+
 To ease examining internal structures of the mesh, one can define 
 a `clipping plane` in Vorpaview. It uses the same key bindings as
 `medit`, a popular mesh visualization.
 
 | Key  | action                      |
 |------|-----------------------------|
-| <F1> | Toggle clipping             |
-| <F2> | Toggle clip plane editing   |
-| <F3> | Toggle fixed clipping plane |
+|  F1  | Toggle clipping             |
+|  F2  | Toggle clip plane editing   |
+|  F3  | Toggle fixed clipping plane |
 
 For volumetric meshes, one can chose how the clipping plane interacts
 with the cells:
