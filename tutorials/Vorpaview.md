@@ -55,14 +55,25 @@ Special effects
 ---------------
 
 Vorpaview includes special effects to enhance the visual quality of
-the rendering, useful when producing figures for research articles:
+the rendering, useful when producing figures for research articles.
+
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Vorpaview_sfx.png]]
+
 - SSAO (Screen-Space Ambient Occlusion): creates more natural shadows
 - Cartoon: enhances silhouettes and contours
 
 Attributes
 ----------
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Vorpaview_attributes.png]]
+
 Attributes attached to surfacic and volumetric mesh elements are
 supported by Vorpaview. Clipping can be used to examine attributes
-variations in the interior of volumetric objects.
+variations in the interior of volumetric objects. Attributes can 
+be selected from the checkbox in the right pane, then select
+which attribute to display and the colormap.
+
+Attributes display and clipping can be combined to explore the
+interior of a volumetric mesh (see animation in the Clipping section
+above).
 
