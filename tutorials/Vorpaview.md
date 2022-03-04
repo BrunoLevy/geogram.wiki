@@ -1,5 +1,7 @@
 # Vorpaview
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Vorpaview.gif]]
+
 Vorpaview is a software to visualize surfacic, volumetric 3D meshes
 and pointsets. Vorpaview is also available
 [online](https://members.loria.fr/Bruno.Levy/GEOGRAM/vorpaview.html).
