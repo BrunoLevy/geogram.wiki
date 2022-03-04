@@ -2,7 +2,7 @@
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/Mesh.png]]
 
-Geogram as a general-purpose mesh data structure, that can represent
+Geogram has a general-purpose mesh data structure, that can represent
 surfacic and volumetric meshes, with triangles or polygonal facets for
 the surfacic part, and with tetrahedra, hexahedra, prisms and pyramids
 for the volumetric part. It is implemented in the class `Mesh`, declared
@@ -342,7 +342,7 @@ using the `bool Attribute::can_get_vector()` function.
 Visualizing a mesh with Vorpaview
 ---------------------------------
 
-The built-in [Vorpaview](https://github.com/BrunoLevy/geogram/wiki/Vorpaview)
+The bundled [Vorpaview](https://github.com/BrunoLevy/geogram/wiki/Vorpaview)
 program can visualize surfacic and volumetric meshes,
 and the attributes attached to the mesh elements.
 
