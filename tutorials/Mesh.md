@@ -97,7 +97,7 @@ triangulated mesh, with implicit `corners_begin()`,`corners_end()`).
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/MeshAdjacency.png]]
 
-The `Mesh` data structure also stored facet adjacency information,
+The `Mesh` data structure also stores facet adjacency information,
 that is, for each edge `le` of a facet `f`, one can query the facet
 adjacent to `f` along `le` using `M.facets.adjacent(f,le)`. Edges
 are numbered as shown in the figure above: the edge `k` connects
@@ -112,8 +112,8 @@ reason is that `Delaunay` and `Mesh` have different design constraints:
 - `Delaunay`: needs to work for simplices of arbitrary dimension
    (triangles, terahedra, hyper-tetrahedra...)
 
-Why do you not use Halfedges ?
-------------------------------
+Why don't you use Halfedges ?
+-----------------------------
 
 Halfedge is a popular data structure for meshes. We do not use it for
 multiple reasons:
@@ -249,12 +249,102 @@ Geogram attributes can be attached to everything in a mesh that has an index, th
 - Cell corners (that is, a vertex seen from a cell)
 - Cell facets (that is, a facet cell seen from a cell)
 
-_WIP_
+One can create and access attributes using the `Attribute<T>` template, declared in [geogram/attributes.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/basic/attributes.h). 
+
+```c++
+   Attribute<double> density(M.vertices.attributes(), "density");
+   for(index_t v=0; v<M.vertices.nb(); ++v) {
+       density[v] = ...;
+   }
+```
+
+The constructor of `Attribute` connects to the attribute stored in the
+Mesh if it already exists, or creates it if did not exist before. Then
+one can manipulate the `Attribute` as if it was a plain array, indexed
+by mesh element index (vertex index in the example above). Attributes
+of the following types can be used: `Numeric::uint8`, `char`, `int`,
+`unsigned int`, `index_t`, `signed_index_t`, `float`, `double`,
+`vec2`, `vec3`.
+
+_advanced_ In addition, arbitrary types can be used (including
+classes that do memory allocation). Before using a new attribute type,
+one needs to declare it (only once, at initialization), using
+`geo_register_attribute_type<type>("name")` (see
+[geogram/common.cpp](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/basic/common.cpp)
+for example).
+
+Besides vertices, attribute associated with other
+mesh elements can be created using `M.edges.attributes()`,
+`M.facets.attributes()`, `M.facet_corners.attributes()`, `M.cells.attributes()`,
+`M.cell_corners.attributes()` and `M.cell_facets.attributes()`.
+
+The geogram mesh file format (`.geogram`) saves all the attributes in the file,
+one can visualize the result with `Vorpaview` (more on this below).
+
+One may need to check whether a given attribute exists. This can be done as
+follows:
+
+```c++
+   Attribute<double> density;
+   density.bind_if_is_defined(M.vertices.attributes(), "density");
+   if(!density.is_bound()) {
+      Logger::err("MyStuff") << "Missing \"density\" vertex attribute"
+      			     << std::endl;
+      return;
+   }
+   ...
+```
+
+To delete an attribute:
+
+```c++
+   M.vertices.attributes().delete_attribute_store(name);
+```
+
+One can also create _vector attributes_, that associate several values with each
+mesh element. In the attribute array, the value of coordinate `c` associated
+with element `e` is at index `dim*e+c`, where `dim` is the dimension of the
+vectors:
+
+```c++
+   Attribute<double> vertex_normal;
+   normals.create_vector_attribute(M.vertices.attributes(),"normal",3);
+   for(index_t v=0; v<M.vertices.nb(); ++v) {
+      vec3 N = ...;
+      vertex_normal[3*v  ] = N.x;
+      vertex_normal[3*v+1] = N.y;
+      vertex_normal[3*v+2] = N.z;      
+   }
+```
+
+One can connect to an existing vector attribute (and check its dimension) as
+follows:
+
+```c++
+   Attribute<double> vertex_normal;
+   vertex_normal.bind_if_is_defined(M.vertices.attributes(),"normal");
+   if(!vertex_normal.is_bound() || vertex_normal.dimension() != 3) {
+      Logger::err("MyStuff") << "vertex normal attribute is not defined "
+      			     << "or of invalid dimension"
+			     << std::endl;
+      return;			     
+   }
+   ...
+```
+
+_Advanced_ One can assess the underlying continuous array using the
+`Attribute::data()` function. Internally, attributes are stored in a `vector<>`
+(besides a couple of exceptions). One can get a reference to the
+underlying vector using the `vector<T>& Attribute::get_vector()` function.
+Before calling it, one can check whether it is supported by an attribute
+using the `bool Attribute::can_get_vector()` function.
 
 Visualizing a mesh with Vorpaview
 ---------------------------------
 
-_WIP_
+The built-in `Vorpaview` program can visualize surfacic and volumetric meshes,
+and the attributes attached to the mesh elements.
+
 
 
 
