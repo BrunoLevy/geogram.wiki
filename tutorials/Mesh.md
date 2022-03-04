@@ -342,10 +342,7 @@ using the `bool Attribute::can_get_vector()` function.
 Visualizing a mesh with Vorpaview
 ---------------------------------
 
-The built-in `Vorpaview` program can visualize surfacic and volumetric meshes,
+The built-in [Vorpaview](https://github.com/BrunoLevy/geogram/wiki/Vorpaview)
+program can visualize surfacic and volumetric meshes,
 and the attributes attached to the mesh elements.
-
-
-
-
 
