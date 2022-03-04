@@ -42,3 +42,18 @@ with the cells:
 | straddle | display only cells that straddle the clip plane   |
 | slice    | display intersection between cells and clip plane |
 
+Special effects
+---------------
+
+Vorpaview includes special effects to enhance the visual quality of
+the rendering, useful when producing figures for research articles:
+- SSAO (Screen-Space Ambient Occlusion): creates more natural shadows
+- Cartoon: enhances silhouettes and contours
+
+Attributes
+----------
+
+Attributes attached to surfacic and volumetric mesh elements are
+supported by Vorpaview. Clipping can be used to examine attributes
+variations in the interior of volumetric objects.
+
