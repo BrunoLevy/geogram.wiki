@@ -1,5 +1,7 @@
 # Publications made with Geogram
 
+_To add a ref to your own publication, send me an email or pull request_
+
 2022
 ----
 - _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, [arXiv](https://arxiv.org/abs/2203.01868)
@@ -8,7 +10,7 @@
 2021
 ----
 - _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee [arXiv](https://arxiv.org/abs/2110.08868)
-- _Restricted Power Diagram on the GPU_, Justine Basselin, Laurent Alonso, Nicolas Ray, Dmitry Sokolov, Sylvain Levebvre and Bruno Lévy [EUROGRAPHICS - Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/cgf.142610), [HAL](https://hal.inria.fr/hal-03169575)
+- _Restricted Power Diagram on the GPU_, Justine Basselin, Laurent Alonso, Nicolas Ray, Dmitry Sokolov, Sylvain Levebvre and Bruno Lévy [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/cgf.142610), [HAL](https://hal.inria.fr/hal-03169575)
 
 2020
 ----
@@ -18,7 +20,7 @@
 ----
 - _Hex-dominant meshing: mind the gap_, Nicolas Ray, Dmitry Sokolov, Maxence Reberol, Franck Ledoux and Bruno Lévy, [SPM, Computer Aided Design](https://www.sciencedirect.com/science/article/abs/pii/S0010448518302215), [HAL](https://hal.inria.fr/hal-01927557)
 
-- _Notions of optimal transport theory and how to implement them on a computer_, Bruno Lévy, [https://www.sciencedirect.com/science/article/abs/pii/S0097849318300098](Computer & Graphics), [arXiv](https://arxiv.org/abs/1710.02634)
+- _Notions of optimal transport theory and how to implement them on a computer_, Bruno Lévy, [Computer & Graphics](https://www.sciencedirect.com/science/article/abs/pii/S0097849318300098), [arXiv](https://arxiv.org/abs/1710.02634)
 
 - _Computing the Distance between Two Finite Element Solutions Defined on Different 3D Meshes on a GPU_, Maxence Reberol and Bruno Lévy, [SIAM Journal on Scientific Computing](https://epubs.siam.org/doi/10.1137/17M1115976), [HAL](https://hal.inria.fr/hal-01634176/)
 
@@ -32,4 +34,28 @@
 - _Surface reconstruction by computing restricted Voronoi cells in parallel_, Dobrina Boltcheva &nd Bruno Lévy, [Computer Aided Design](https://dx.doi.org/10.1016/j.cad.2017.05.011), [HAL](https://hal.inria.fr/hal-01596553/)
 - _RINGMesh: A programming library for developing mesh-based geomodeling applications_, Jeanne Pellerin, Arnaud Botella, François Bonneau, Antoine Mazuyer, Benjamin Chauvin, Bruno Lévy and Guillaume Caumon, [Computers and Geosciences](https://www.sciencedirect.com/science/article/pii/S0098300417302637), [HAL](https://hal.inria.fr/hal-01493204)
 - _Hexahedral-dominant meshing_, Dmitry Sokolov, Nicolas Ray, Lionel Untereiner, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2930662), [HAL](https://hal.inria.fr/hal-01397846/)
+
+2016
+----
+
+- _Robustness and efficiency of geometric programs: The Predicate Construction Kit (PCK)_, Bruno Lévy, [Computer Aided Design](https://www.sciencedirect.com/science/article/abs/pii/S0010448515001578), [HAL](https://hal.inria.fr/hal-01225202)
+- _Practical 3D frame field generation_, Nicolas Ray, Dmitry Sokolov, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2980179.2982408), [HAL](https://hal.inria.fr/hal-01397711)
+- _Centroidal power diagrams with capacity constraints: computation, applications, and extension_, Shi-Qing Xin, Bruno Lévy, Zhonggui Chen, Lei Chu, Yaohui Yu, Changhe Tu, Wenping Wang, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2980179.2982428), [PDF](https://members.loria.fr/Bruno.Levy/papers/CPD_SIGASIA_2016.pdf)
+
+2015
+----
+
+- _Anisotropic and feature sensitive triangular remeshing using normal lifting_, Vincent Nivoliers, Bruno Lévy and Christophe Geuzaine, [Journal of Computational and Applied Mathematics](https://dl.acm.org/doi/10.1016/j.cam.2015.01.041),[HAL](https://hal.inria.fr/hal-01202738/)
+
+- _Dihedral angle-based maps of tetrahedral meshes_, Gilles-Philippe Paillé, Nicolas Ray, Pierre Poulin, Alla Sheffer and Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2766900), [HAL](https://hal.inria.fr/hal-01245593v1)
+
+2014
+----
+
+- _Fitting polynomial surfaces to triangular meshes with Voronoi squared distance minimization_, Vincent Nivoliers, Dong-Ming Yan and Bruno Lévy,
+[Engineering with computers](https://dl.acm.org/doi/10.1007/s00366-012-0291-9), [HAL](https://hal.inria.fr/hal-00763898/)
+
+- _Automatic surface remeshing of 3D structural models at specified resolution: A method based on Voronoi diagrams_, Jeanne Pellerin, Bruno Lévy, Guillaume Caumon and Arnaud Botella, [Computers and Geosciences](https://dl.acm.org/doi/10.5555/2745549.2745638), [HAL](https://hal.inria.fr/hal-00924622/)
+
+- _Revisiting Optimal Delaunay Triangulation for 3D Graded Mesh Generation_, Zhonggui Chen, Wenping Wang, Bruno Lévy, Ligang Liu and Feng Sun, [SIAM Journal of Scientific Computing](https://epubs.siam.org/doi/abs/10.1137/120875132), [HAL](https://hal.inria.fr/hal-01101627)
 
