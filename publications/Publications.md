@@ -59,3 +59,26 @@ _To add a ref to your own publication, send me an email or pull request_
 
 - _Revisiting Optimal Delaunay Triangulation for 3D Graded Mesh Generation_, Zhonggui Chen, Wenping Wang, Bruno Lévy, Ligang Liu and Feng Sun, [SIAM Journal of Scientific Computing](https://epubs.siam.org/doi/abs/10.1137/120875132), [HAL](https://hal.inria.fr/hal-01101627)
 
+2013
+----
+
+- _Efficient computation of clipped Voronoi diagram for mesh generation_, Dong-Ming Yan, Wenping Wang, Bruno Lévy and Yang Liu, [Computer Aided Design](https://link.springer.com/chapter/10.1007/978-3-642-13411-1_18), [HAL](https://hal.inria.fr/hal-00647979/)
+
+- _Approximating Functions on a Mesh with Restricted Voronoï Diagrams_, Vincent Nivoliers and Bruno Lévy, [Computer Graphics Forum](https://dl.acm.org/doi/10.1111/cgf.12175), [HAL](https://hal.inria.fr/hal-00929994/)
+
+- _Fitting Polynomial Volumes to Surface Meshes with Voronoï Squared Distance Minimization_, Gilles-Philippe Paillé, Pierre Poulin and Bruno Lévy, [Computer Graphics Forum](https://diglib.eg.org/handle/10.1111/v32i5pp103-112), [HAL](https://hal.inria.fr/hal-00930030/)
+
+- _Quad-Mesh Generation and Processing: A Survey_, David Bommes, Bruno Lévy, Nico Pietroni, Enrico Puppo, Cláudio T. Silva, Marco Tarini and Denis Zorin, [Computer Graphics Forum](https://dl.acm.org/doi/10.1111/cgf.12014), [HAL](https://hal.inria.fr/hal-01059755)
+
+- _Particle-based anisotropic surface meshing_, Zichun Zhong, Xiaohu Guo, Wenping Wang, Bruno Lévy, Feng Sun, Yang Liu and Weihua Mao, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2461912.2461946), [HAL](https://hal.inria.fr/hal-00930147)
+
+- _Centroidal Voronoi Tessellation of Streamlines for Flow Visualization_, Wenjie Liu, Lin Lu, Bruno Lévy, Chenglei Yang and Xiangxu Meng, [ISVD](https://ieeexplore.ieee.org/document/6605980), [PDF](https://www.researchgate.net/publication/261486181_Centroidal_Voronoi_Tessellation_of_Streamlines_for_Flow_Visualization)
+
+2012
+----
+
+- _Centroidal Voronoi Tessellation of Line Segments and Graphs_, Lin Lu, Bruno Lévy and Wenping Wang, [Computer Graphics Forum](https://dl.acm.org/doi/10.1111/j.1467-8659.2012.03058.x), [HAL](https://hal.inria.fr/inria-00600255/)
+
+- _Variational Anisotropic Surface Meshing with Voronoi Parallel Linear Enumeration_, Bruno Lévy, Nicolas Bonneel, [IMR](https://link.springer.com/chapter/10.1007/978-3-642-33573-0_21), [HAL](https://hal.inria.fr/hal-00804558v1)
+
+
