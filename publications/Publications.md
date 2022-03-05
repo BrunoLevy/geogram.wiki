@@ -1,6 +1,18 @@
 # Publications made with Geogram
 
-_To add a ref to your own publication, send me an email or pull request_
+_To add a ref to your own project or publication, send me an email or pull request_
+
+
+Projects
+--------
+
+- GOODSHAPE: numerical geometric abstraction: from bits to equations [ERC StG 205693](https://cordis.europa.eu/project/id/205693),
+   [ERCIM News article](https://ercim-news.ercim.eu/en91/ri/goodshape-towards-flexible-mesh-generation)
+- VORPALINE: next-generation 3D meshing [ERC PoC 334829](https://cordis.europa.eu/project/id/334829)
+
+
+Publications
+------------
 
 2022
 ----
@@ -81,4 +93,27 @@ _To add a ref to your own publication, send me an email or pull request_
 
 - _Variational Anisotropic Surface Meshing with Voronoi Parallel Linear Enumeration_, Bruno Lévy, Nicolas Bonneel, [IMR](https://link.springer.com/chapter/10.1007/978-3-642-33573-0_21), [HAL](https://hal.inria.fr/hal-00804558v1)
 
+- _GPU-powered tools boost molecular visualization_, Matthieu Chavent, Bruno Lévy, Michael Krone, Katrin Bidmon, Jean-Philippe Nomine, Thomas Ertl and Marc Baaden, [Briefings in Bioinformatics](https://academic.oup.com/bib/article/12/6/689/221107), [HAL](https://hal.inria.fr/hal-00645161v1)
+
+2011
+----
+
+- _Obtuse triangle suppression in anisotropic meshes_, Feng Sun, Yi-King Choi, Wenping Wang, Dong-Ming Yan, Yang Liu and Bruno Lévy, [Computer Aided Geometric Design](https://dl.acm.org/doi/10.1016/j.cagd.2011.09.007), [HAL](https://hal.inria.fr/hal-00763324)
+
+- _Meshless quadrangulation by global parameterization_, Er Li, Bruno Lévy, Xiaopeng Zhang, Wujun Che, Weiming Dong and Jean-Claude Paul, [Computers and Graphics](https://dl.acm.org/doi/10.1016/j.cag.2011.05.003), [HAL](https://hal.inria.fr/hal-00763290)
+
+- _GPU-accelerated atom and dynamic bond visualization using hyperballs: A unified algorithm for balls, sticks, and hyperboloids_, Matthieu Chavent, Antoine Vanel, Alex Tek, Bruno Lévy, Sophie Robert, Bruno Raffin and Marc Baaden, [Journal of Computational Chemistry](https://onlinelibrary.wiley.com/doi/full/10.1002/jcc.21861), [HAL](https://hal.inria.fr/hal-00645162)
+
+- _Computing 2D Periodic Centroidal Voronoi Tessellation_, Dong-Ming Yan, Kai Wang, Bruno Lévy and Laurent Alonso, [ISVD](https://dl.acm.org/doi/10.1109/ISVD.2011.31), [HAL](https://hal.inria.fr/inria-00605927/), [Video](https://www.youtube.com/watch?v=G1R3f4n7Mpw)
+
+2010
+----
+
+- _Invisible seams_, Nicolas Ray, Vincent Nivoliers, Sylvain Lefebvre and Bruno Lévy, [Computer Graphics Forum](https://dl.acm.org/doi/10.1111/j.1467-8659.2010.01746.x), [HAL](https://hal.inria.fr/inria-00547713/)
+
+- _Lp Centroidal Voronoi Tessellation and its applications_, Bruno Lévy and Yang Liu, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/1778765.1778856), [HAL](https://hal.inria.fr/inria-00600251)
+
+- _Efficient Computation of 3D Clipped Voronoi Diagram_, Dong-Ming Yan, Wenping Wang, Bruno Lévy and Yang Liu, [GMP](https://link.springer.com/chapter/10.1007/978-3-642-13411-1_18), [HAL](https://hal.inria.fr/inria-00547794)
+
+- _Spectral mesh processing_, Bruno Lévy and Richard Hao Zhang, [ACM SIGGRAPH course](https://dl.acm.org/doi/10.1145/1837101.1837109), [PDF](http://alice.loria.fr/publications/papers/2009/spectral_course/spectral_course.pdf)
 
