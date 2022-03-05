@@ -1,5 +1,7 @@
 # GLUP: eye candy made easy !
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/GLUP.png]]
+
 Introduction
 ------------
 
@@ -95,6 +97,12 @@ Vertex attributes can be specified through `glupColor...()`,
 They need to be specified _before_ calling `glupVertex...()` (that
 keeps the latest specified attributes). 
 
+When no vertex color is specified, GLUP uses the default color, specified
+by one of the `glupSetColor...()` variants. Different colors can be specified
+for front-facing (`GLUP_FRONT_COLOR`) and back-facing (`GLUP_BACK_COLOR`)
+polygons. The function `glupSetColor...()` can also specify the color used
+to draw mesh outlines (`GLUP_MESH_COLOR`), when `GLUP_DRAW_MESH` is enabled.
+
 GLUP toggles
 ------------
 
@@ -132,7 +140,7 @@ The clipping plane equation can be specified using the following function:
 where `eqn` is an array with the four coefficients `a`,`b`,`c`,`d` of the
 clipping plane `ax+by+cz+d=0`. 
 
-_Advanced_ It behaves like its OpenGL 2.x counterpart
+_Advanced_ `glupClipPlane` behaves like its OpenGL 2.x counterpart
 (that is, the specified plane equation is pre-multiplied by the inverse 
  of the current modelview matrix before being stored in the state).
 
@@ -151,9 +159,77 @@ The effect of the different modes in the table below is shown in the figure abov
 | `GLUP_CLIP_STRADDLING_CELLS` | display only cells that straddle the clip plane   |
 | `GLUP_CLIP_CELLS`            | display intersection between cells and clip plane |
 
-
 Texturing
 ---------
 
+GLUP texturing uses the standard OpenGL calls. It uses three texture units, 
+for 1D, 2D and 3D texture (`GLUP_TEXTURE_1D_UNIT`, `GLUP_TEXTURE_2D_UNIT` and 
+`GLUP_TEXTURE_3D_UNIT`). One needs to call `glActiveTexture(GL_TEXTURE0 + unit`
+before binding the xture. For instance, for 2D texturing, one calls
+`glActiveTexture(GL_TEXTURE0 + GLUP_TEXTURE_2D_UINT). 
 
-_WIP_
+GLUP supports three texture modes: `GLUP_TEXTURE_REPLACE`, `GLUP_TEXTURE_MODULATE`
+and `GLUP_TEXTURE_ADD`, that specify how the texel value is combined with the
+fragment color. 
+
+Fast drawing primitives
+-----------------------
+
+Clearly, sending the vertices and attributes one by one using `glupVertex()` is not
+the fastest way of drawing things with GLUP. One can use instead the following functions,
+that work just like their OpenGL 2.x and 3.x counterparts, with the exception that
+GLUP volumetric primitives are supported ! 
+
+```c++
+    void glupDrawArrays(
+        GLUPprimitive primitive, GLUPint first, GLUPsizei count
+    );
+    
+    void glupDrawElements(
+        GLUPprimitive primitive, GLUPsizei count,
+        GLUPenum type, const GLUPvoid* indices
+    );
+```
+
+These functions work with the currently bound vertex arrays object
+(VAO). To manipulate VAOs, GLUP has its own functions:
+
+```c++
+    void glupGenVertexArrays(GLUPsizei n, GLUPuint* arrays);
+    void glupDeleteVertexArrays(GLUPsizei n, const GLUPuint *arrays);
+    void glupBindVertexArray(GLUPuint array);
+    GLUPuint glupGetVertexArrayBinding(void);
+```
+
+they work exactly like their OpenGL 3.x counterparts. Under the hood, they directly
+call OpenGL if VAO are supported, else they emulate them by querying the VBO state.
+
+Using these functions, one can draw a clipping plane in a tetrahedral
+mesh with interpolated attributes using a single call to OpenGL, that
+will be directly executed by the GPU, without any communication with
+the CPU. Internally, everything is done with buffer objects and shaders. 
+
+However, not all GPUs support this mode for all primitives. One can check whether
+array mode works with a given primitive by calling the following function (and
+then fallback to a slower mode if the function returns GL_FALSE):
+```c++
+   GLUPboolean glupPrimitiveSupportsArrayMode(GLUPprimitive prim);
+```
+
+Under the hood, GLUP uses different profile, depending on the detected
+GPU capabilities:
+ - The most basic profile (for OpenGL ES and WebGL) does not support array mode. It is so because we need geometry shaders for that.
+ - If GLSL 1.5 shaders (OpenGL 3.3) are supported, all primitives except `GLUP_HEXES` and `GLUP_PYRAMIDS` support array mode.
+ - For GLSL >= 4.4 and OpenGL >= 4.4, all primitives support array mode.
+
+
+
+
+
+Geogram meshes
+--------------
+
+For displaying Geogram `Mesh` objects, `geogram_gfx` has a `MeshGfx` class, that 
+uses the most efficient available GLUP primitive to draw the mesh (array mode if available for the GPU, or slower fallback).
+It can also display mesh attributes. It is implemented in 
+[geogram_gfx/mesh/mesh_gfx.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram_gfx/mesh/mesh_gfx.h).
