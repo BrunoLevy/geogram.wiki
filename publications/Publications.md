@@ -117,3 +117,88 @@ Publications
 
 - _Spectral mesh processing_, Bruno Lévy and Richard Hao Zhang, [ACM SIGGRAPH course](https://dl.acm.org/doi/10.1145/1837101.1837109), [PDF](http://alice.loria.fr/publications/papers/2009/spectral_course/spectral_course.pdf)
 
+2009
+----
+
+- _Isotropic Remeshing with Fast and Exact Computation of Restricted Voronoi Diagram_, Dong-Ming Yan, Bruno Lévy, Yang Liu, Feng Sun and Wenping Wang,
+[Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/j.1467-8659.2009.01521.x), [HAL](https://hal.inria.fr/inria-00547790/)
+
+- _Material-space texturing_, Nicolas Ray, Bruno Lévy, Huamin Wang, Greg Turk and Bruno Vallet, [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/j.1467-8659.2009.01423.x), [HAL](https://hal.inria.fr/inria-00432402)
+
+- _Concurrent number cruncher: a GPU implementation of a general sparse linear solver_, Luc Buatois, Guillaume Caumon and Bruno Lévy, [Journal of Parallel Emergent Distributed Systems](https://dl.acm.org/doi/10.1080/17445760802337010), [HAL](https://hal.inria.fr/inria-00331906)
+
+- _On centroidal voronoi tessellation - energy smoothness and fast computation_, Yang Liu, Wenping Wang, Bruno Lévy, Feng Sun, Dong-Ming Yan, Lin Lu and Chenglei Yang, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/1559755.1559758), [HAL](https://hal.inria.fr/inria-00547936)
+
+- _Geometry-aware direction field processing_, Nicolas Ray, Bruno Vallet, Laurent Alonso and Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/1640443.1640444), [HAL](https://hal.inria.fr/inria-00547716)
+
+- _Spectral mesh processing_, Bruno Lévy and Hao Zhang, [SIGGRAPH ASIA course](https://dl.acm.org/doi/10.1145/1665817.1665834), [PDF](http://alice.loria.fr/publications/papers/2009/spectral_course/spectral_course.pdf)
+
+2008
+----
+
+- _Spectral Geometry Processing with Manifold Harmonics_, Bruno Vallet and Bruno Lévy, [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/j.1467-8659.2008.01122.x), [HAL](https://hal.inria.fr/inria-00331894/)
+
+- _Geometry Textures and Applications_, Rodrigo de Toledo, Bin Wang and Bruno Lévy, [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/j.1467-8659.2008.01185.x), [HAL](https://hal.inria.fr/inria-00331914/fr/)
+
+- _N-symmetry direction field design_, Nicolas Ray, Bruno Vallet, Wan-Chiu Li and Bruno Lévy, [ACM Transactions On Graphics](https://dl.acm.org/doi/10.1145/1356682.1356683), [HAL](https://hal.inria.fr/inria-00331900)
+
+- _Geometric Modeling Based on Polygonal Meshes_, Mario Botsch, Mark Pauly, Leif Kobbelt, Pierre Alliez and Bruno Lévy, [Eurographics course](https://diglib.eg.org/handle/10.2312/egt.20081055.T7), [PDF](https://lgg.epfl.ch/publications/2008/botsch_2008_GMPeg.pdf)
+
+2007
+----
+
+- _Iterative Methods for Visualization of Implicit Surfaces On GPU_, Rodrigo de Toledo, Bruno Lévy, Jean-Claude Paul, [ISVC](https://dl.acm.org/doi/10.5555/1779178.1779246), [HAL](https://hal.inria.fr/inria-00186857)
+
+- _Linear angle based parameterization_, Rhaleb Zayer, Bruno Lévy and Hans-Peter Seidel, Symposium on Geometry Proecssing], [HAL](https://hal.inria.fr/inria-00186848)
+
+- _Mesh parameterization: theory and practice_, Kai Hormann, Bruno Lévy, Alla Sheffer, [SIGGRAPH course](https://dl.acm.org/doi/10.1145/1281500.1281510), [HAL](https://hal.inria.fr/inria-00186795/en/)
+
+2006
+----
+
+- _Periodic Global Parameterization_, Nicolas Ray, Wan-Chiu Li, Bruno Lévy, Alla Sheffer, Pierre Alliez, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/1183287.1183297), [HAL](https://hal.inria.fr/inria-00104853)
+
+- _Representing Higher-Order Singularities in Vector Fields on Piecewise Linear Surfaces_, Wan-Chiu Li, Bruno Vallet, Nicolas Ray, Bruno Lévy, [IEEE Transations on Visualization and Computer Graphics](https://ieeexplore.ieee.org/document/4015497), [HAL](https://hal.inria.fr/inria-00105598)
+
+- _GPU Accelerated Isosurface Extraction on Tetrahedral Grids_, Luc Buatois, Guillaume Caumon, Bruno Lévy, ISCV, [HAL](https://hal.inria.fr/inria-00105584)
+
+- _Ardeco: Automatic Region DEtection and COnversion_, Grégory Lecot, Bruno Lévy, [EGSR Rendering Techniques](https://diglib.eg.org/handle/10.2312/EGWR.EGSR06.349-360), [HAL](https://hal.inria.fr/inria-00105620/fr/)
+
+- _Automatic and interactive mesh to T-spline conversion_, Wan-Chiu Li, Nicolas Ray and Bruno Lévy, [Symposium on Geometry Processing](https://dl.acm.org/doi/10.5555/1281957.1281982), [HAL](https://hal.inria.fr/inria-00105611)
+
+- _Laplace-Beltrami Eigenfunctions Towards an Algorithm That "Understands" Geometry_, Bruno Lévy, [Shape Modeling International](https://ieeexplore.ieee.org/document/1631196), [HAL](https://hal.inria.fr/inria-00105566)
+
+2005
+----
+
+- _ABF++: fast and robust angle based flattening_, Alla Sheffer, Bruno Lévy, Maxim Mogilnitsky and Alexander Bogomyakov, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/1061347.1061354), [HAL](https://hal.inria.fr/inria-00105689)
+
+_ _Mesh Editing with an Embedded Network of Curves_, Wan-Chiu Li, Bruno Lévy and Jean-Claude Paul, [Shape Modelling International](https://ieeexplore.ieee.org/document/1563212), [HAL](https://hal.inria.fr/inria-00105658)
+
+
+
+2003
+----
+
+- _Dual Domain Extrapolation_, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/882262.882277), [HAL](https://hal.inria.fr/inria-00099625)
+
+- _Anisotropic polygonal remeshing_, Pierre Alliez, David Cohen-Steiner, Olivier Devillers, Bruno Lévy and Mathieu Desbrun , [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/882262.882296), [HAL](https://hal.inria.fr/inria-00071778/)
+
+- _Hierarchical Least Squares Conformal Map_, Nicolas Ray, Bruno Lévy, [Pacific Graphics](https://ieeexplore.ieee.org/document/1238268), [HAL](https://hal.inria.fr/inria-00099626)
+
+2002
+----
+
+- _Texture particles_, Jean-Michel Dischler, Karl Maritaud, Bruno Lévy and Djamchid Ghazanfarpour, Computer Graphics Forum, [HAL](https://hal.inria.fr/hal-00956165)
+
+- _Least Squares Conformal Maps for automatic texture atlas generation_, Bruno Lévy, Sylvain Petitjean, Nicolas Ray and Jérôme Maillot, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/566654.566590), [HAL](https://hal.inria.fr/inria-00100754), [PDF](https://members.loria.fr/Bruno.Levy/papers/LSCM_SIGGRAPH_2002.pdf)
+
+2001
+----
+
+- _Constrained texture mapping for polygonal meshes_, Bruno Lévy, [ACM SIGGRAPH](https://dl.acm.org/doi/10.1145/383259.383308), [PDF](https://members.loria.fr/Bruno.Levy/papers/constrainedtex_SIGGRAPH_2001.pdf)
+
+1998
+----
+
+- _Non-distorted Texture Mapping for Sheared Triangulated Meshes_, Bruno Lévy and Jean-Laurent Mallet, [ACM SIGGRAPH](https://dl.acm.org/doi/10.1145/280814.280930), [HAL](https://hal.inria.fr/inria-00108043), [PDF](https://members.loria.fr/Bruno.Levy/papers/nondistorttex_SIGGRAPH_1998.pdf)
