@@ -18,11 +18,13 @@ File formats
 
 Geometry
 --------
-- [triangle](https://www.cs.cmu.edu/~quake/triangle.html) license: _"Although Triangle is freely available, it is copyrighted by the author and may not be sold or included in commercial products without a license"_ 2D constrained Delaunay tiangulation.
-- [tetgen](https://wias-berlin.de/software/index.jsp?id=TetGen&lang=1) [license (GNU Affero)](https://wias-berlin.de/software/tetgen/FAQ-license.jsp)
+- [triangle (optional)](https://www.cs.cmu.edu/~quake/triangle.html) license: _"Although Triangle is freely available, it is copyrighted by the author and may not be sold or included in commercial products without a license"_ 2D constrained Delaunay tiangulation.
+- [tetgen (optional)](https://wias-berlin.de/software/index.jsp?id=TetGen&lang=1) [license (GNU Affero)](https://wias-berlin.de/software/tetgen/FAQ-license.jsp)
    3D constrained Delaunay triangulation.
 - [xatlas](https://github.com/jpcy/xatlas) [license (MIT)](https://github.com/jpcy/xatlas/blob/master/LICENSE)
    Texture atlas packing.
+- [Poisson reconstruction](https://github.com/mkazhdan/PoissonRecon) [license (MIT)](https://github.com/mkazhdan/PoissonRecon/blob/master/LICENSE)
+   Surface reconstruction from pointset.
 
 Numerics
 --------
