@@ -31,7 +31,7 @@ Numerics
 - [F2C](https://www.netlib.org/f2c/)
 - [CBLAS](https://www.netlib.org/clapack/)
 - [CLAPACK](https://www.netlib.org/clapack/)
-- [SUPERLU](https://github.com/xiaoyeli/superlu), [https://github.com/xiaoyeli/superlu/blob/master/License.txt]
+- [SUPERLU](https://github.com/xiaoyeli/superlu), [license](https://github.com/xiaoyeli/superlu/blob/master/License.txt)
 - [ARPACK](https://www.caam.rice.edu/software/ARPACK/), [license(BSD)](https://www.caam.rice.edu/software/ARPACK/RiceBSD.txt#LICENSE),
   Eigen Solver
 - [amgcl](https://github.com/ddemidov/amgcl), [license(MIT)](https://github.com/ddemidov/amgcl/blob/master/LICENSE.md),
@@ -55,5 +55,5 @@ Fonts
 -----
 - [cousine regular](https://fonts.google.com/specimen/Cousine), License: SIL Open Font License, Version 1.1
 - [roboto medium](https://fonts.google.com/specimen/Roboto), License: Apache License 2.0
-- [fa_brands,fa_regular,fa_solid](https://fontawesome.com/)
+- [fa_brands, fa_regular, fa_solid](https://fontawesome.com/)
 
