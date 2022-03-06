@@ -1,4 +1,4 @@
-# Publications made with Geogram
+# Projects and publications with Geogram
 
 _To add a ref to your own project or publication, send me an email or pull request_
 
