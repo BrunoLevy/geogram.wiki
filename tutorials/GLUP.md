@@ -35,7 +35,7 @@ The GLUP API
 GLUP is part of the `geogram_gfx` library, that contains
 both GLUP and the GUI (based on Dear ImGUI). All the API
 functions of GLUP are declared in
-[geogram_gfx/GLUP/GLUP.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram_gfx/GLUP/GLUP.h).
+[geogram_gfx/GLUP/GLUP.h](https://brunolevy.github.io/geogram/GLUP_8h.html).
 Somebody familiar with OpenGL 2.x will immediately feel "at home"
 there. 
 
@@ -223,13 +223,10 @@ GPU capabilities:
  - For GLSL >= 4.4 and OpenGL >= 4.4, all primitives support array mode.
 
 
-
-
-
 Geogram meshes
 --------------
 
-For displaying Geogram `Mesh` objects, `geogram_gfx` has a `MeshGfx` class, that 
+For displaying Geogram `Mesh` objects, `geogram_gfx` has a [MeshGfx](https://brunolevy.github.io/geogram/classGEO_1_1MeshGfx.html) class, that 
 uses the most efficient available GLUP primitive to draw the mesh (array mode if available for the GPU, or slower fallback).
-It can also display mesh attributes. It is implemented in 
-[geogram_gfx/mesh/mesh_gfx.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram_gfx/mesh/mesh_gfx.h).
+It can also display mesh attributes. 
+
