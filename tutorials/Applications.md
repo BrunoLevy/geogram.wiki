@@ -1,5 +1,7 @@
 # Applications and user interface
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Application.gif]]
+
 Developping Geogram graphic applications is based on two components:
 - *The graphic user interface*: we use the excellent [Dear Imgui](https://github.com/ocornut/imgui) graphic user interface.
 - *3D Rendering API*: Geogram includes the [GLUP](https://brunolevy.github.io/geogram/GLUP_8h.html) API, that
@@ -39,6 +41,14 @@ life simpler to client code). It has the following functionalities:
 The [example program](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_SimpleApplication/main.cpp) demonstrates
 how to draw your own graphics (override `draw_scene()`), how to add your own menu and commands (override `draw_application_menu()`),
 how to load and save files (override `load()`, `supported_read_file_extensions()`, `save()`, `supported_write_file_extensions()`).
+
+There are other example programs based on `SimpleApplication`:
+- [geogram_demo_GLUP](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_GLUP/main.cpp): demo of all rendering primitives
+- [geogram_demo_Evert](https://github.com/BrunoLevy/geogram/tree/main/src/examples/graphics/demo_Evert): porting a nice mathematical app from the 90's
+- [geogram_demo_Delaunay2D](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay2d/main.cpp) and
+  [geogram_demo_Delaunay3D](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay3d/main.cpp): demo of some
+  Geogram geometric classes
+
 
 Commands
 --------
@@ -121,5 +131,29 @@ that has a gentle introduction.
 Then, to know what can be done with it and how to do it, Dear Imgui's author Omar Cornut recommends to:
 - show the demo window (you can do so either in `geogram_demo_Application` or in `geogram_demoSimpleApp` first entry of the `Windows` menu
 - find an example of what you are trying to do there
-- lookup how it is done in the (heavily commented) [source code of the demo window](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram_gfx/third_party/ImGui/imgui_demo.cpp)
+- lookup how it is done in the (heavily commented) [source code of the demo window](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram_gfx/third_party/ImGui/imgui_demo.cpp). To ease navigation in this 6K LOC file, there is an index at the beginning of the file. The _find_ function of your text editor is your friend !
+
+Why I LOVE Dear Imgui ?
+-----------------------
+
+There were three major versions of the GUI for Geogram:
+- version 1: OSF Motif (98-early 2000's)
+- version 2: Qt (2000-2010)
+- version 3: Dear Imgui
+
+The first one (OSF Motif) was an absolutely horrible programmer's experience: based on Xt Intrinsics,
+a C object-oriented framework, with lots of macros (if you develop Python extension packages manually
+without SWIG, you can have an idea of what it looks like).
+
+The second one made things much easier, and brought Windows portability. However, as year passed,
+Qt became heavier and heavier, and was taking the lion's share of package weight when distributing
+binaries. In addition, Qt uses the (traditional) object-oriented description of the GUI, so you have
+somewhere some code that creates the buttons, windows, panes etc... and somewhere else event handlers
+(slots in Qt parlance) connected to your GUI elements, so in a certain sense you do the work twice.
+
+With Dear Imgui it is completely different: you have this function that draws the GUI elements and
+that reacts to the events at the same time. Not only the code is incredibly shorter, but also the
+GUI can be made much mode dynamic, by chosing to display elements or not based on the current
+context. Not only it is much easier to program, but also in the end, the compiled packages weight
+virtually nothing. 
 
