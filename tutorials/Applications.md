@@ -161,6 +161,8 @@ virtually nothing.
 `SimpleMeshApplication`
 -----------------------
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Vorpaview.gif]]
+
 [SimpleMeshApplication](https://brunolevy.github.io/geogram/classGEO_1_1SimpleMeshApplication.html) inherits
 [SimpleApplication](https://brunolevy.github.io/geogram/classGEO_1_1SimpleApplication.html). It has
 a mesh, graphics, mesh load and save. It is used to implement two programs bundled with Geogram:
