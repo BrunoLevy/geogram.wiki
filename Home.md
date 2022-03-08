@@ -13,6 +13,29 @@ European Research Council (ERC): GOODSHAPE and VORPALINE.
 
 [Geogram home](https://github.com/BrunoLevy/geogram)
 
+Compiling
+---------
+  - [Instructions for Linux](https://github.com/BrunoLevy/geogram/wiki/compiling_Linux)
+  - [Instructions for Windows](https://github.com/BrunoLevy/geogram/wiki/compiling_Windows)
+  - [Instructions for OS/X](https://github.com/BrunoLevy/geogram/wiki/compiling_MacOS)
 
+Programmer's reference manual
+-----------------------------
+  - [Doxygen documentation](https://brunolevy.github.io/geogram/)
+
+Mini tutorials and example programs
+-----------------------------------
+  - [2D Delaunay triangulations](https://github.com/BrunoLevy/geogram/wiki/Delaunay2D)
+  - [3D Delaunay triangulations](https://github.com/BrunoLevy/geogram/wiki/Delaunay3D)
+  - [Mesh data structure](https://github.com/BrunoLevy/geogram/wiki/Mesh)
+  - [Raytracing and AABBs](https://github.com/BrunoLevy/geogram/wiki/Raytrace)
+  - [GLUP: 3D Graphics without the headache](https://github.com/BrunoLevy/geogram/wiki/GLUP)
+  - [Vorpaview mesh viewer](https://github.com/BrunoLevy/geogram/wiki/Vorpaview)
+
+References
+----------
+ - [Projects and publications with geogram](https://github.com/BrunoLevy/geogram/wiki/Publications)
+ - [Third-party libraries](https://github.com/BrunoLevy/geogram/wiki/ThirdParty)
+ - [Keynote Eurographics presentation on geogram](https://fr.slideshare.net/BrunoLevy4/the-joy-of-computer-graphics-programming).
 
 
