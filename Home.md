@@ -11,7 +11,7 @@ in ACM SIGGRAPH, ACM Transactions on Graphics, Symposium on Geometry
 Processing and Eurographics. It was supported by two grants from the
 European Research Council (ERC): GOODSHAPE and VORPALINE.
 
-[Geogram home](https://github.com/BrunoLevy/geogram)
+[Geogram project on github](https://github.com/BrunoLevy/geogram)
 
 Compiling
 ---------
