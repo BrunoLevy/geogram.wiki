@@ -122,6 +122,8 @@ Let us see now how to change the _Object properties_ pane. It can be done by ove
        }
 ```
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/ImGuiWidgets.gif]]
+
 To understand what's going on, you need to learn a little bit more about Dear Imgui. It is an
 _immediate mode_ GUI (note: it iscompletely unrelated with OpenGL immediate mode). It means
 that the code to draw the GUI and the code to handle the events is at the same place. To learn
