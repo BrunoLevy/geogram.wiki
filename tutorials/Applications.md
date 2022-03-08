@@ -43,12 +43,11 @@ how to draw your own graphics (override `draw_scene()`), how to add your own men
 how to load and save files (override `load()`, `supported_read_file_extensions()`, `save()`, `supported_write_file_extensions()`).
 
 There are other example programs based on `SimpleApplication`:
-- [geogram_demo_GLUP](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_GLUP/main.cpp): demo of all rendering primitives
+- [geogram_demo_GLUP](https://github.com/BrunoLevy/geogram/wiki/GLUP): demo of all rendering primitives
 - [geogram_demo_Evert](https://github.com/BrunoLevy/geogram/tree/main/src/examples/graphics/demo_Evert): porting a nice mathematical app from the 90's
-- [geogram_demo_Delaunay2D](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay2d/main.cpp) and
-  [geogram_demo_Delaunay3D](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay3d/main.cpp): demo of some
-  Geogram geometric classes
-
+- [geogram_demo_Delaunay2D](https://github.com/BrunoLevy/geogram/wiki/Delaunay2D) and
+  [geogram_demo_Delaunay3D](https://github.com/BrunoLevy/geogram/wiki/Delaunay3D): demo of some
+  Geogram geometric classes. Delaunay2D also has user input.
 
 Commands
 --------
@@ -122,18 +121,18 @@ Let us see now how to change the _Object properties_ pane. It can be done by ove
        }
 ```
 
-[[https://github.com/BrunoLevy/geogram/wiki/tutorials/ImGuiWidgets.gif]]
-
 To understand what's going on, you need to learn a little bit more about Dear Imgui. It is an
 _immediate mode_ GUI (note: it iscompletely unrelated with OpenGL immediate mode). It means
 that the code to draw the GUI and the code to handle the events is at the same place. To learn
 mode about Dear ImGui, one can refer to [Dear ImGui website](https://github.com/ocornut/imgui)
 that has a gentle introduction.
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/ImGuiWidgets.gif]]
+
 Then, to know what can be done with it and how to do it, Dear Imgui's author Omar Cornut recommends to:
-- show the demo window (you can do so either in `geogram_demo_Application` or in `geogram_demoSimpleApp` first entry of the `Windows` menu
+- show the demo window (you can do so either in `geogram_demo_Application` or in `geogram_demoSimpleApp` first entry of the `Windows` menu (see video above)
 - find an example of what you are trying to do there
-- lookup how it is done in the (heavily commented) [source code of the demo window](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram_gfx/third_party/ImGui/imgui_demo.cpp). To ease navigation in this 6K LOC file, there is an index at the beginning of the file. The _find_ function of your text editor is your friend !
+- lookup how it is done in the (heavily commented) [source code of the demo window](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram_gfx/third_party/ImGui/imgui_demo.cpp). To ease navigation in this 6K LOC file, there is an index at the beginning of the file. The _find_ function of your text editor is your friend ! For instance, to find how what's shown in the video works, search "Plots Widgets" in `imgui_demo.cpp`.
 
 Why I LOVE Dear Imgui ?
 -----------------------
@@ -147,15 +146,28 @@ The first one (OSF Motif) was an absolutely horrible programmer's experience: ba
 a C object-oriented framework, with lots of macros (if you develop Python extension packages manually
 without SWIG, you can have an idea of what it looks like).
 
-The second one made things much easier, and brought Windows portability. However, as year passed,
+The second one made things much easier, and brought Windows portability. However, as years passed,
 Qt became heavier and heavier, and was taking the lion's share of package weight when distributing
 binaries. In addition, Qt uses the (traditional) object-oriented description of the GUI, so you have
 somewhere some code that creates the buttons, windows, panes etc... and somewhere else event handlers
 (slots in Qt parlance) connected to your GUI elements, so in a certain sense you do the work twice.
 
-With Dear Imgui it is completely different: you have this function that draws the GUI elements and
+With Dear Imgui it is completely different: you write this function that draws the GUI elements and
 that reacts to the events at the same time. Not only the code is incredibly shorter, but also the
 GUI can be made much mode dynamic, by chosing to display elements or not based on the current
-context. Not only it is much easier to program, but also in the end, the compiled packages weight
+context. Not only it is much easier to program, but also in the end, the compiled packages weights
 virtually nothing. 
+
+`SimpleMeshApplication`
+-----------------------
+
+[SimpleMeshApplication](https://brunolevy.github.io/geogram/classGEO_1_1SimpleMeshApplication.html) inherits
+[SimpleApplication](https://brunolevy.github.io/geogram/classGEO_1_1SimpleApplication.html). It has
+a mesh, graphics, mesh load and save. It is used to implement two programs bundled with Geogram:
+
+- [Vorpaview](https://github.com/BrunoLevy/geogram/blob/main/src/bin/vorpaview/main.cpp): mesh viewer (as you can
+   see, just an instance of `SimpleMeshApplication` as-is). Vorpaview user manual is
+   [here](https://github.com/BrunoLevy/geogram/wiki/Vorpaview).
+- [geobox](https://github.com/BrunoLevy/geogram/blob/main/src/bin/geobox/main.cpp): demo of some geometry
+   processing operations
 
