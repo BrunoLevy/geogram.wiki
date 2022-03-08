@@ -19,6 +19,10 @@ Compiling
   - [Instructions for Windows](https://github.com/BrunoLevy/geogram/wiki/compiling_Windows)
   - [Instructions for OS/X](https://github.com/BrunoLevy/geogram/wiki/compiling_MacOS)
 
+Releases
+--------
+   - [Latest release](https://brunolevy.github.io/geogram/Releases/)
+
 Programmer's reference manual
 -----------------------------
   - [Doxygen documentation](https://brunolevy.github.io/geogram/)
