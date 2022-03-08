@@ -14,11 +14,11 @@ The same base class is shared by Delaunay in 2d and 3d. The base class is presen
 [this tutorial](https://github.com/BrunoLevy/geogram/blob/main/doc/tutorials/Delaunay2D.md).
 
 There are several implementations of 3d Delaunay triangulations in Geogram:
-- [Delaunay3d](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/delaunay/delaunay_3d.h):
+- [Delaunay3d](https://brunolevy.github.io/geogram/classGEO_1_1Delaunay3d.html):
     the simplest implementation, heavily documented, kept here for reference.
-- [ParallelDelaunay3d](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/delaunay/parallel_delaunay_3d.h):
+- [ParallelDelaunay3d](https://brunolevy.github.io/geogram/classGEO_1_1ParallelDelaunay3d.html):
     a highly optimized multithreaded implementation.
-- [PeriodicDelaunay3d](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/delaunay/periodic_delaunay_3d.h):
+- [PeriodicDelaunay3d](https://brunolevy.github.io/geogram/classGEO_1_1PeriodicDelaunay3d.html):
     a highly optimized multithreaded implementation that has in addition the possibility of handling periodic
     boundary conditions. This one is useful for research in astrophysics and material science that often use this type
     of boundary condition. 
@@ -60,8 +60,8 @@ Drawing the Voronoi diagram
 As with `Delaunay2d`, the Voronoi diagram can be deduced "on the fly" from the Delaunay triangulation. To
 get the Voronoi cell associated with a given vertex, one needs to iterate on the tetrahedra incident to
 a given vertex, compute the circumcenter of each tetrahedron, and connect it to the circumcenters of the
-neighborhing tetrahedra. To make this easier, there is a helper `ConvexCell` class, that represents a
-convex polytope in 3D, that is, the intersection of half-spaces (delimited by oriented planes).
+neighborhing tetrahedra. To make this easier, there is a helper [ConvexCell](https://brunolevy.github.io/geogram/classVBW_1_1ConvexCell.html)
+class, that represents a convex polytope in 3D, that is, the intersection of half-spaces (delimited by oriented planes).
 `ConvexCell` represents a polytope in dual form, that is, as a triangulation where
 each vertex corresponds to a plane equation, and where each triangle corresponds to a vertex. In our
 context, we want to represent the Voronoi cell of a vertex `v`. The triangles of the `ConvexCell`

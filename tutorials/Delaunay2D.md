@@ -11,6 +11,10 @@ The pointset can be optimized by Lloyd relaxation.
 The Delaunay class
 ------------------
 
+[Delaunay](https://brunolevy.github.io/geogram/classGEO_1_1Delaunay.html) is
+the base class for Delaunay triangulations in arbitrary dimension. There
+is a 2D version: [Delaunay2d](https://brunolevy.github.io/geogram/classGEO_1_1Delaunay2d.html). An instance can be created as follows:
+
 ```c++
 Delaunay_var delaunay = new Delaunay2d()
 ```
@@ -56,8 +60,9 @@ We shall now see how to visualize the Delaunay triangulation and its
 dual, the Voronoi diagram. Geogram provides a set of classes 
 
 To draw things on the screen, Geogram has a
-set of functions called `GLUP`, declared in
-[this header file](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram_gfx/GLUP/GLUP.h).
+set of functions called
+[GLUP](https://brunolevy.github.io/geogram/GLUP_8h.html).
+
 The vertices are drawn as follows:
 
 ```c++
@@ -263,7 +268,9 @@ to make the combinatorial decisions coherent. Geogram includes
 a *Predicate Construction Kit* (PCK) that converts a formula
 into a code that exactly computes the sign of this formula (using
 arithmetic filters to determine the sign in the easy cases, and
-expansion arithmetics for corner cases).
+expansion arithmetics for corner cases). The classical predicates
+(as well as less classical ones) are implemented
+[here](https://brunolevy.github.io/geogram/predicates_8h.html).
 
 We need also a function that computes the intersection between two
 segments:

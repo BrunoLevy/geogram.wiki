@@ -11,7 +11,7 @@ in [geogram/mesh/mesh.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/
 Loading and saving a mesh
 -------------------------
 
-Functions to load and save meshes are declared in [geogram/mesh/mesh_io.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/mesh/mesh_io.h):
+Functions to load and save meshes are declared in [geogram/mesh/mesh_io.h](https://brunolevy.github.io/geogram/mesh__io_8h.html):
 
 ```c++
    bool mesh_load(
@@ -112,14 +112,24 @@ reason is that `Delaunay` and `Mesh` have different design constraints:
 - `Delaunay`: needs to work for simplices of arbitrary dimension
    (triangles, terahedra, hyper-tetrahedra...)
 
+What is index_t ?
+-----------------
+
+In Geogram, all indices are of type `index_t`. By default, it corresponds to 32-bit integers.
+If you manipulate huge meshes, then 32-bit integers do not always suffice (Geogram is used
+for [computations in cosmology](https://academic.oup.com/mnras/article-abstract/506/1/1165/6300452), that use meshes of _astronomic_ sizes !).
+For these configurations, it is possible to use 64-bit indices. To do so, compile Geogram in `GARGANTUA` mode
+(copy `CMakeOptions.txt.gargantua` to `CMakeOptions.txt` and recompile). Using `index_t` in your code ensures
+that it will work in `GARGANTUA` mode.
+
 Why don't you use Halfedges ?
 -----------------------------
 
 Halfedge is a popular data structure for meshes. We do not use it for
 multiple reasons:
 - halfedges use much more memory as compared to our arrays, and Geogram
-  is meant to support large meshes, for [applications in cosmology](https://academic.oup.com/mnras/article-abstract/506/1/1165/6300452)
-  for instance
+  is meant to support large meshes. For our applications in cosmology,
+  size matters !
 - incidence array is what is used in most file formats, saving a mesh
   is trivial, and loading it just requires to reconstruct adjacency
 - copying a mesh is trivial when using arrays
@@ -135,7 +145,7 @@ However, using incidence and adjacency arrays, we lose an advantage of Hafledge:
   to implement using Halfedge.
 
 For this reason, there is a
-[geogram/mesh/mesh_halfedges.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/mesh/mesh_halfedges.h)
+[geogram/mesh/mesh_halfedges.h](https://brunolevy.github.io/geogram/mesh__halfedges_8h.html)
 "emulation layer" that provides halfedge-like access to a `Mesh`.
 
 Another argument for Halfedge is the following one:
@@ -249,7 +259,8 @@ Geogram attributes can be attached to everything in a mesh that has an index, th
 - Cell corners (that is, a vertex seen from a cell)
 - Cell facets (that is, a facet cell seen from a cell)
 
-One can create and access attributes using the `Attribute<T>` template, declared in [geogram/attributes.h](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/basic/attributes.h). 
+One can create and access attributes using the `Attribute<T>` template, declared in
+[geogram/attributes.h](https://brunolevy.github.io/geogram/attributes_8h.html). 
 
 ```c++
    Attribute<double> density(M.vertices.attributes(), "density");
