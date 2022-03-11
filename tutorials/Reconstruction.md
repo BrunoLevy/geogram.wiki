@@ -55,6 +55,8 @@ discarded. The result is displayed in the image below:
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/armadillo_recon_2.png]]
 
+_WIP_
+
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/armadillo_recon_3.png]]
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/armadillo_recon_4.png]]
