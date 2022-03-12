@@ -1,5 +1,7 @@
 # Reconstruction from pointset
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Recon.gif]]
+
 All the functionalities described in this tutorial can be used interactively
 in the `geobox` software bundled in Geogram. 
 
@@ -150,7 +152,7 @@ References
 
 [1] _Surface reconstruction by computing restricted Voronoi cells in parallel_, Dobrina Boltcheva &nd Bruno Lévy, [Computer Aided Design](https://dx.doi.org/10.1016/j.cad.2017.05.011), 2017, [HAL](https://hal.inria.fr/hal-01596553/)
 
-[2] - _Variational Anisotropic Surface Meshing with Voronoi Parallel Linear Enumeration_, Bruno Lévy, Nicolas Bonneel, [IMR](https://link.springer.com/chapter/10.1007/978-3-642-33573-0_21), 2012, [HAL](https://hal.inria.fr/hal-00804558v1)
+[2] _Variational Anisotropic Surface Meshing with Voronoi Parallel Linear Enumeration_, Bruno Lévy, Nicolas Bonneel, [IMR](https://link.springer.com/chapter/10.1007/978-3-642-33573-0_21), 2012, [HAL](https://hal.inria.fr/hal-00804558v1)
 
 [3] _Poisson surface reconstruction_, Michael Kazhdan, Matthew Bolitho and Hugues Hoppe, Computer Graphics Forum, 2006
 
