@@ -156,4 +156,4 @@ References
 
 [3] _Poisson surface reconstruction_, Michael Kazhdan, Matthew Bolitho and Hugues Hoppe, Computer Graphics Forum, 2006
 
-[4] _An Adaptive Multi-Grid Solver for Applications in Computer Graphics_, Computer Graphics Forum, 2018, [code](https://github.com/mkazhdan/PoissonRecon)
+[4] _An Adaptive Multi-Grid Solver for Applications in Computer Graphics_, Michael Kazhdan and Hugues Hoppe, Computer Graphics Forum, 2018, [code](https://github.com/mkazhdan/PoissonRecon)
