@@ -12,4 +12,4 @@ _WIP_
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/zombie_highres.png]]
 
-[[https://github.com/BrunoLevy/geogram/wiki/tutorials/zombie_baking.png]]
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/zombie_remeshed_baked.png]]
