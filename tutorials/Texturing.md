@@ -1,4 +1,7 @@
-#Parameterization and Texturing
+# Parameterization and Texturing
+
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/ParamBunnies.png]]
+
 
 Mesh parameterization and atlas generation
 ------------------------------------------

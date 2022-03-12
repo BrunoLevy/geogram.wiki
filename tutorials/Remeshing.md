@@ -6,7 +6,7 @@ Geogram has a remesher for smooth surface, well adapted to
 post-process the output of [reconstructions](https://github.com/BrunoLevy/geogram/wiki/Reconstruction).
 It is implemented in [geogram/mesh/mesh_remesh.h](https://brunolevy.github.io/geogram/mesh__remesh_8h.html).
 
-_If you want to know the gritty details_ The algorithm is based on the notion of Centroidal Voronoi
+_If you want to know the gritty details:_ The algorithm is based on the notion of Centroidal Voronoi
 Tesselation, that optimizes the placement of a set of points on a
 surface in such a way that it minimizes a certain objective function
 (called the quantization noise power) [1,2]. The algorithm in Geogram is based on
