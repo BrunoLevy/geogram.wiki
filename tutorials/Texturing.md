@@ -10,8 +10,15 @@ Texture baking
 
 _WIP_
 
-High resolution full body scan from [XYZRGB](www.xyzrgb.com/home):
+High resolution full body scan from [XYZRGB](http://www.xyzrgb.com/home):
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/zombie_highres.png]]
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/zombie_remeshed_baked.png]]
+
+
+_WIP_
+
+Full body scan from [Polyga](https://www.polyga.com/resources/scan-samples/)
+
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/bodyscan_remeshed_baked.png]]
