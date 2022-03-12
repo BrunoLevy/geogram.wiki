@@ -111,20 +111,20 @@ Since Co3Ne is sensitive to alignment errors, first we smooth the pointset (typi
 30 neighbors and 2 iterations). The `radius` parameter corresponds to the maximum length of
 a reconstructed edge. 
 
-Poisson re-construction
+Poisson reconstruction
 -----------------------
 
 Poisson reconstruction is implemented in the bundled code from Misha Kazhdan, with a wrapper
 class `PoissonReconstruction` declared in `geogram/third_party/PoissonRecon/poisson_geogram.h`:
 
 ```c++
-    Mesh points;
-    points.copy(mesh,false,MESH_VERTICES);
-    Co3Ne_compute_normals(points, 30, true);	    
-    mesh.clear();
-    PoissonReconstruction poisson;
-    poisson.set_depth(depth);
-    poisson.reconstruct(&points, &mesh);
+   Mesh points;
+   points.copy(mesh,false,MESH_VERTICES);
+   Co3Ne_compute_normals(points, 30, true);	    
+   mesh.clear();
+   PoissonReconstruction poisson;
+   poisson.set_depth(depth);
+   poisson.reconstruct(&points, &mesh);
 ```
 
 Poisson reconstruction needs oriented normals. To compute them, we use Co3Ne.

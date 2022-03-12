@@ -34,6 +34,7 @@ Mini tutorials and example programs
   - [Mesh data structure](https://github.com/BrunoLevy/geogram/wiki/Mesh)
   - [Raytracing and AABBs](https://github.com/BrunoLevy/geogram/wiki/Raytrace)
   - [Surface reconstruction from pointset](https://github.com/BrunoLevy/geogram/wiki/Reconstruction)
+  - [Remeshing](https://github.com/BrunoLevy/geogram/wiki/Remeshing)
   - [GLUP: 3D Graphics without the headache](https://github.com/BrunoLevy/geogram/wiki/GLUP)
   - [Developping an application with a GUI](https://github.com/BrunoLevy/geogram/wiki/Applications)
   - [Vorpaview mesh viewer](https://github.com/BrunoLevy/geogram/wiki/Vorpaview)

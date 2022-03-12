@@ -173,7 +173,7 @@ Publications
 
 - _ABF++: fast and robust angle based flattening_, Alla Sheffer, Bruno Lévy, Maxim Mogilnitsky and Alexander Bogomyakov, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/1061347.1061354), [HAL](https://hal.inria.fr/inria-00105689)
 
-_ _Mesh Editing with an Embedded Network of Curves_, Wan-Chiu Li, Bruno Lévy and Jean-Claude Paul, [Shape Modelling International](https://ieeexplore.ieee.org/document/1563212), [HAL](https://hal.inria.fr/inria-00105658)
+- _Mesh Editing with an Embedded Network of Curves_, Wan-Chiu Li, Bruno Lévy and Jean-Claude Paul, [Shape Modelling International](https://ieeexplore.ieee.org/document/1563212), [HAL](https://hal.inria.fr/inria-00105658)
 
 
 

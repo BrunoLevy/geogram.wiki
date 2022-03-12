@@ -93,7 +93,7 @@ class MeshObject: public Object {
 ```
 
 The constructor works as follows:
-```
+```c++
    MeshObject::MeshObject(const std::string& filename) {
       mesh_load(filename, mesh_);
       AABB_.initialize(mesh_);
