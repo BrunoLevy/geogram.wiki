@@ -2,9 +2,22 @@
 
 [[Pipeline.gif]]
 
-1. [Reconstruction](Reconstruction)
-2. [Remeshing](Remeshing)
-3. [Parameterization and Texturing](Texturing)
+The Geometry Processing Pipeline [1] comprises several steps, starting
+from a raw pointset obtained from a 3D scanner, each step will filter or
+enrich the data. At the end of the pipeline, one obtains a compact mesh
+with a set of textures that encode the geometric details. 
+The Geometry Processing Pipeline comprises the following steps:
+
+1. [Reconstruction](Reconstruction): create a surface mesh from a
+     pointset;
+2. [Remeshing](Remeshing): create an optimized surface mesh from
+     an arbitrary one;
+3. [Parameterization and Texturing](Texturing): compute UV coordinates
+     and generate texture maps with colors and normals.
+
+Each step is implemented in the bundled `geobox` utility. The
+algorithmic details and involved C++ classes are described in the 
+links above. 
 
 References
 ----------

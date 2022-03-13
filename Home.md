@@ -32,7 +32,7 @@ Mini tutorials and example programs
 
   - User documentation
      - [Vorpaview mesh viewer](https://github.com/BrunoLevy/geogram/wiki/Vorpaview)
-  - The geometry processing pipeline
+  - [The geometry processing pipeline](Pipeline)
      - [Surface reconstruction from pointset](https://github.com/BrunoLevy/geogram/wiki/Reconstruction)
      - [Remeshing](https://github.com/BrunoLevy/geogram/wiki/Remeshing)
      - [Parameterization and texturing](https://github.com/BrunoLevy/geogram/wiki/Texturing)
