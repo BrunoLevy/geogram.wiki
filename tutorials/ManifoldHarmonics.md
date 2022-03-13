@@ -28,8 +28,27 @@ is denoted by _L_, its application to a function _f_ is denoted by _Lf_
 
 Let us now consider *second order derivative* and the function _f_ defined
 by _f(x)_ = _cos(ax+b)_. The second order derivative of _f_ is defined by
-_f''(x)_ = _-a^2cos(ax+b)_, hence _f_ is an eigenfunction of the second
-order derivative associated with the eigenvalue _-a^2_. 
+_f''(x)_ = _-(a^2)cos(ax+b)_, hence _f_ is an eigenfunction of the second
+order derivative associated with the eigenvalue _-(a^2)_. This gives us
+a particular point of view of the sines and cosines functions used by
+the Fourier transform. They are the eigenfunctions of the second-order
+derivative. Moreover, it is easy to check that they form an orthogonal
+basis with respect to a certain "dot product" for functions (see [1],[2] for
+more details). 
+
+With this particular point of view, we can "port" this idea to more general
+settings, by "porting" the notion of second-order derivatives to more general
+settings:
+
+[[https://fr.wikipedia.org/wiki/Figure_de_Chladni#/media/Fichier:Chladini.Diagrams.for.Quadratic.Plates.svg]]
+
+- in 2D, it is the Laplace operator, that is the sum of the second-order
+derivatives with respect to _x_ and to _y_, that plays the role of the
+second-order derivative. The eigenfunctions of the Laplace operator
+define the Discrete Cosine Transform, widely used in image compression.
+They also correspond to stationnary waves on a vibrating plate,
+characterized by [Ernst Chladni](https://en.wikipedia.org/wiki/Ernst_Chladni#Chladni_figures). 
+
 
 Computing Manifold Harmonics with Geogram
 -----------------------------------------
