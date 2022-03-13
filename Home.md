@@ -44,6 +44,7 @@ Mini tutorials and example programs
   - Technicalities
      - [GLUP: 3D Graphics without the headache](https://github.com/BrunoLevy/geogram/wiki/GLUP)
      - [Developping an application with a GUI](https://github.com/BrunoLevy/geogram/wiki/Applications)
+     - [DevOps](DevOps)
 
 References
 ----------
