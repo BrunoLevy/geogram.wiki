@@ -198,6 +198,99 @@ There are other topics to be covered about multithreading, namely sliced paralle
 spinlocks and synchronization primitives. Since we do not need them for raytracing, this
 will be the topic of another tutorial.
 
+
+Ambient occlusion
+-----------------
+
+[[AmbientOcclusion.png]]
+
+The AABB can also be used to compute ambient occlusion, that is, for each
+point of a surface, the proportion of directions that do not hit the surface,
+or put differently, the proportion of "sky" that one can see from the point.
+
+**Step 1: declare attribute and AABB:**
+
+```c++
+    Attribute<double> AO(mesh_.vertices.attributes(), "A0");
+    MeshFacetsAABB AABB(mesh_);
+```    
+
+**Step 2: compute ambient occlusion:**
+
+```c++
+    parallel_for(
+	0, mesh_.vertices.nb(),
+	[this,&AABB,&AO,nb_rays_per_vertex](index_t v) {
+	    double ao = 0.0;
+	    vec3 p(mesh_.vertices.point_ptr(v));
+	    for(index_t i=0; i<nb_rays_per_vertex; ++i) {
+		double u1 = Numeric::random_float64();
+		double u2 = Numeric::random_float64();
+			
+		double theta = 2.0 * M_PI * u2;
+		double phi = acos(2.0 * u1 - 1.0) - M_PI / 2.0;
+			
+		vec3 d(
+		    cos(theta)*cos(phi),
+		    sin(theta)*cos(phi),
+		    sin(phi)
+		);
+		    
+		if(!AABB.ray_intersection(Ray(p + 1e-3*d, d))) {
+		    ao += 1.0;
+		}
+	    }
+	    ao /= double(nb_rays_per_vertex);
+	    AO[v] = ao;
+	}
+    );
+```
+
+For each vertex, launch `nb_rays_per_vertex` rays (typically 400) from the vertex
+in random directions. The proportion of rays that have no intersection
+is an approximation of ambient occlusion. Note the used formula to
+randomly sample a sphere: one cannot simply use the uniform law for
+`phi`, because this would create a higher density of rays near the
+poles. See this [Stackoverflow answer](https://math.stackexchange.com/questions/1585975/how-to-generate-random-points-on-a-sphere).
+Note also that we slightly shift the origin of the ray, in order
+to avoid detecting intersections at the origin.
+
+The result is shown in the left image. In order to reduce the noise, one can either
+increase `nb_rays_per_vertex` (but it is costly), or smooth the computed property,
+as follows:
+
+**Step 3: smooth a bit:**
+
+```c++
+   vector<double> next_val;
+   vector<index_t> degree;
+   for(index_t i=0; i<nb_smoothing_iter; ++i) {
+       next_val.assign(mesh_.vertices.nb(),0.0);
+       degree.assign(mesh_.vertices.nb(),1);
+       for(index_t v: mesh_.vertices) {
+   	   next_val[v] = AO[v];
+       }
+       for(index_t f: mesh_.facets) {
+          index_t d = mesh_.facets.nb_vertices(f);
+	  for(index_t lv=0; lv < d; ++lv) {
+	     index_t v1 = mesh_.facets.vertex(f,lv);
+	     index_t v2 = mesh_.facets.vertex(f,(lv + 1) % d);
+	     degree[v1]++;
+	     degree[v2]++;
+	     next_val[v1] += AO[v2];
+	     next_val[v2] += AO[v1];
+	  }
+       }
+       for(index_t v: mesh_.vertices) {
+	  AO[v] = next_val[v] / double(degree[v]);
+       }
+   }
+```
+
+We replace the property at each vertex `v` by the average value on the 1-ring neighborhood
+of the vertex (the set of vertices connected to `v` by an edge). To do so, we iterate on
+the facets, which is easier and faster.
+
 Other functionalities of Geogram AABB classes
 ---------------------------------------------
 
