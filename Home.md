@@ -42,6 +42,7 @@ Mini tutorials and example programs
      - [3D Delaunay triangulations](Delaunay3D)
      - [Mesh data structure](Mesh)
      - [Raytracing, Ambient Occlusion and AABBs](Raytrace)
+     - [Manifold Harmonics](ManifoldHarmonics)
   - Technicalities
      - [GLUP: 3D Graphics without the headache](GLUP)
      - [Developping an application with a GUI](Applications)
