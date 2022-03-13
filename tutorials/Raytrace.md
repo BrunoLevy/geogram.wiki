@@ -207,6 +207,8 @@ Ambient occlusion
 The AABB can also be used to compute ambient occlusion, that is, for each
 point of a surface, the proportion of directions that do not hit the surface,
 or put differently, the proportion of "sky" that one can see from the point.
+The function `compute_ambient_occlusion()` in `geobox` is implemented as
+follows:
 
 **Step 1: declare attribute and AABB:**
 
@@ -289,7 +291,12 @@ as follows:
 
 We replace the property at each vertex `v` by the average value on the 1-ring neighborhood
 of the vertex (the set of vertices connected to `v` by an edge). To do so, we iterate on
-the facets, which is easier and faster.
+the facets, which is easier and faster. The result is shown on the right image (two smoothing
+iterations).
+
+_Note:_ Geogram also has a `SSAO` effect (screen-space ambient occlusion), that can be activated
+in the `sfx` pulldown. It is a different thing: it uses the GPU to compute ambient occlusion from
+the depth buffer. 
 
 Other functionalities of Geogram AABB classes
 ---------------------------------------------

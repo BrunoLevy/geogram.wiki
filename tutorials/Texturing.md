@@ -92,7 +92,7 @@ with colors attached to each vertex.
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/zombie_remeshed_baked.png]]
 
 To obtain a lighter object, the first step consists in [remeshing](https://github.com/BrunoLevy/geogram/wiki/Remeshing)
-it (left-right image), then computing a texture atlas with the (coarse) remeshed version (bottom-left image). Then
+it (top-left image), then computing a texture atlas with the (coarse) remeshed version (bottom-left image). Then
 we generate two images: a normal map (bottom-center) and a texture map (bottom-right), by copying normals and colors
 from the high-resolution initial mesh. The functions to do so are implemented in
 [geogram/mesh/mesh_baking.h](https://brunolevy.github.io/geogram/mesh__baking_8h.html). 

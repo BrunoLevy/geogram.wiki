@@ -41,7 +41,7 @@ Mini tutorials and example programs
      - [2D Delaunay triangulations](Delaunay2D)
      - [3D Delaunay triangulations](Delaunay3D)
      - [Mesh data structure](Mesh)
-     - [Raytracing and AABBs](Raytrace)
+     - [Raytracing, Ambient Occlusion and AABBs](Raytrace)
   - Technicalities
      - [GLUP: 3D Graphics without the headache](GLUP)
      - [Developping an application with a GUI](Applications)
