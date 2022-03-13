@@ -88,10 +88,10 @@ Reconstruction
 
 Geogram includes two different algorithms for surface reconstruction:
 
-- Co3Ne [^1] (Concurrent Co-Cones), that computes a restricted Voronoi diagram in parallel, without computing any 3D Delaunay triangulatoin,
-  by exploiting the "radius of security" theorem that requires nothing else than a KD-tree [^2];
+- Co3Ne [1] (Concurrent Co-Cones), that computes a restricted Voronoi diagram in parallel, without computing any 3D Delaunay triangulatoin,
+  by exploiting the "radius of security" theorem that requires nothing else than a KD-tree [2];
   
-- Poisson surface reconstruction [^3],[^4], that solves a Poisson equation with Neumann boundary conditions on an adaptive grid. Poisson reconstruction
+- Poisson surface reconstruction [3],[4], that solves a Poisson equation with Neumann boundary conditions on an adaptive grid. Poisson reconstruction
   needs oriented normals, one can use the first phase of Co3Ne to estimate them.
 
 
@@ -150,10 +150,10 @@ Co3Ne reconstruction nicely interpolates the pointset.
 References
 ----------
 
-[^1]: _Surface reconstruction by computing restricted Voronoi cells in parallel_, Dobrina Boltcheva &nd Bruno Lévy, [Computer Aided Design](https://dx.doi.org/10.1016/j.cad.2017.05.011), 2017, [HAL](https://hal.inria.fr/hal-01596553/)
+[1] _Surface reconstruction by computing restricted Voronoi cells in parallel_, Dobrina Boltcheva &nd Bruno Lévy, [Computer Aided Design](https://dx.doi.org/10.1016/j.cad.2017.05.011), 2017, [HAL](https://hal.inria.fr/hal-01596553/)
 
-[^2]: _Variational Anisotropic Surface Meshing with Voronoi Parallel Linear Enumeration_, Bruno Lévy, Nicolas Bonneel, [IMR](https://link.springer.com/chapter/10.1007/978-3-642-33573-0_21), 2012, [HAL](https://hal.inria.fr/hal-00804558v1)
+[2] _Variational Anisotropic Surface Meshing with Voronoi Parallel Linear Enumeration_, Bruno Lévy, Nicolas Bonneel, [IMR](https://link.springer.com/chapter/10.1007/978-3-642-33573-0_21), 2012, [HAL](https://hal.inria.fr/hal-00804558v1)
 
-[^3]: _Poisson surface reconstruction_, Michael Kazhdan, Matthew Bolitho and Hugues Hoppe, Computer Graphics Forum, 2006
+[3] _Poisson surface reconstruction_, Michael Kazhdan, Matthew Bolitho and Hugues Hoppe, Computer Graphics Forum, 2006
 
-[^4]: _An Adaptive Multi-Grid Solver for Applications in Computer Graphics_, Michael Kazhdan and Hugues Hoppe, Computer Graphics Forum, 2018, [code](https://github.com/mkazhdan/PoissonRecon)
+[4] _An Adaptive Multi-Grid Solver for Applications in Computer Graphics_, Michael Kazhdan and Hugues Hoppe, Computer Graphics Forum, 2018, [code](https://github.com/mkazhdan/PoissonRecon)
