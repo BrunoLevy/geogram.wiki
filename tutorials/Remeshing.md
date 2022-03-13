@@ -81,7 +81,7 @@ References
 [1] _Least squares quantization in PCM_, Stuart Lloyd, 1982, [IEEE
    Transactions on Information Theory](https://ieeexplore.ieee.org/document/1056489), 1982
 
-[2] _Centroidal Voronoi Tessellations: Applications and Algorithms_,_Qiang Du, Vance Faber and Max Gunzburger, SIAM review, 1999
+[2] _Centroidal Voronoi Tessellations: Applications and Algorithms_, Qiang Du, Vance Faber and Max Gunzburger, SIAM review, 1999
     [PDF](http://www.personal.psu.edu/staff/q/u/qud2/Res/Pre/dfg99sirv.pdf)
 
 [3] _On centroidal voronoi tessellation - energy smoothness and fast computation_, Yang Liu, Wenping Wang, Bruno Lévy, Feng Sun, Dong-Ming
