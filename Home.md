@@ -44,6 +44,7 @@ Mini tutorials and example programs
      - [Raytracing, Ambient Occlusion and AABBs](Raytrace)
      - [Manifold Harmonics](ManifoldHarmonics)
   - Technicalities
+     - [OpenNL: Solving linear systems](OpenNL)
      - [GLUP: 3D Graphics without the headache](GLUP)
      - [Developping an application with a GUI](Applications)
      - [DevOps](DevOps)
