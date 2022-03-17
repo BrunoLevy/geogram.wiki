@@ -65,7 +65,7 @@ Least squares regression
 ------------------------
 
 OpenNL has a special least squares mode, that assembles the normal
-equation. Suppose that you have a file that contains `X,Y` point
+equation (least squares). Suppose that you have a file that contains `X,Y` point
 coordinates on each line, and you want to find the line equation
 `y=ax+b` that best fits the data points. Like before, we create
 an OpenNL context and declare the number of variables. In addition,
@@ -112,5 +112,66 @@ OpenNL context:
   fclose(input);
   nlDeleteContext(nlGetCurrent());
 ```  
+
+Least squares regression with locked variables
+----------------------------------------------
+
+As in the previous example, we Suppose that we have a file that
+contains `X,Y` point coordinates on each line, and we still want to find
+the line equation `y=ax+b` that best fits the data points, but this
+time we have an additional constraint: the slope `a` of the line should
+be equal to `1`. The OpenNL context is initialized just like before:
+
+```c++
+  FILE* input = fopen("datapoints.dat", "r");
+  double X,Y; 
+  nlNewContext();
+  nlSolverParameteri(NL_LEAST_SQUARES, NL_TRUE);
+  nlSolverParameteri(NL_NB_VARIABLES, 2);
+```
+
+When we build the system, we lock variable 0 (that corresponds to `a`) and
+set its value (`1.0`) as follows:
+
+```c++
+  nlBegin(NL_SYSTEM);
+  nlLockVariable(0);
+  nlSetVariable(0, 1.0);
+  nlBegin(NL_MATRIX);
+  while(!feof(input)) {
+     fread(input, "%f %f", &X, &Y);
+     nlBegin(NL_ROW);
+     nlCoefficient(0, X);
+     nlCoefficient(1, 1.0);
+     nlRightHandSide(Y);
+     nlEnd(NL_ROW);
+  }
+  nlEnd(NL_MATRIX);
+  nlEnd(NL_SYSTEM);
+```
+
+Then the rest is just the same as before:
+```c++
+  nlSolve();
+  a = nlGetVariable(0);
+  b = nlGetVariable(1);
+  fclose(input);
+  nlDeleteContext(nlGetCurrent());
+```
+
+Fine tuning
+-----------
+
+_WIP_
+
+OpenNL extensions
+-----------------
+  - SuperLU
+  - CUDA
+
+_WIP_
+
+Eigen solver
+------------
 
 _WIP_
