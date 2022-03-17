@@ -1,6 +1,6 @@
 # Remeshing
 
-[[https://github.com/BrunoLevy/geogram/wiki/tutorials/Remeshing.png]]
+[[Remeshing.png]]
 
 Geogram has a remesher for smooth surface, well adapted to
 post-process the output of [reconstructions](https://github.com/BrunoLevy/geogram/wiki/Reconstruction).
@@ -74,6 +74,20 @@ For anisotropic meshing, one needs to prepare the input mesh as follows:
    factor. The effect is shown on the second row of the figure.
 
 One then calls `GEO::remesh_smooth(mesh, remesh, nb_points)` to remesh the surface.
+
+Scan2FEA
+--------
+
+[[Scan2FEA.png]]
+
+Geogram's anisotropic remeshing can be used to process scanned mesh
+for finite element analysis. Left image: scanned mesh, from
+[ARTEC](https://www.artec3d.com/). Center image: anisotropic remesh. 
+Right image: tetrahedral meshing with 
+[tetgen](https://wias-berlin.de/software/index.jsp?id=TetGen&lang=1) 
+and property interpolated on the tetrahedra.
+
+
 
 References
 ----------

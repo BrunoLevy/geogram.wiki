@@ -58,7 +58,7 @@ In Geogram, meshes are implemented using incidence and adjacency arrays.
 
 For instance, one can iterate on all the vertices of all facets of a triangulated mesh as follows:
 ```c++
-   for(index_t f=0; f<M.facets.nb(); ++f) {
+   for(index_t f : M.facets) {
       for(index_t lv=0; lv<3; ++lv) {
          index_t v = M.facets.vertex(f,lv);
          // .. do something with f,v
@@ -66,9 +66,13 @@ For instance, one can iterate on all the vertices of all facets of a triangulate
    }
 ```
 
+The loop on mesh facet indices (`for(index_t f : M.facets)`) is a shorthand for
+`for(index_t f=0; f<M.facets.nb(); ++f)`.
+
+
 If you want a function that works also on polygonal meshes, it works as follows:
 ```c++
-   for(index_t f=0; f<M.facets.nb(); ++f) {
+   for(index_t f: M.facets) {
       for(index_t lv=0; lv<M.facets.nb_vertices(f); ++lv) {
          index_t v = M.facets.vertex(f,lv);
          // .. do something with f,v
@@ -78,7 +82,7 @@ If you want a function that works also on polygonal meshes, it works as follows:
 
 Internally, a surfacic mesh is stored as a matrix in CRS (Compressed Row Storage) format. It is also possible to traverse it as follows:
 ```c++
-   for(index_t f=0; f<M.facets.nb(); ++f) {
+   for(index_t f: M.facets) {
       for(index_t c = M.facets.corners_begin(f);
                   c < M.facets.corners_end(f);
 		  ++c
@@ -264,7 +268,7 @@ One can create and access attributes using the `Attribute<T>` template, declared
 
 ```c++
    Attribute<double> density(M.vertices.attributes(), "density");
-   for(index_t v=0; v<M.vertices.nb(); ++v) {
+   for(index_t v: M.vertices) {
        density[v] = ...;
    }
 ```
