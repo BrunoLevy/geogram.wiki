@@ -6,9 +6,22 @@ _To add a ref to your own project or publication, send me an email or pull reque
 Projects
 --------
 
+
+- [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company
+
+- [RINGMESH](http://ringmesh.org/): C++ open-source platform for manipulating meshes of geological models
+
+- [Geode solutions](https://geode-solutions.com/): tackling next generation of modelling challenges using advanced meshing
+
+- [OVITO](https://www.ovito.org/): Open Visualization Tool for atomistic and other particle models
+
+- [ALICEVISION](https://github.com/alicevision): Photogrammetric Computer Vision Framework
+
 - GOODSHAPE: numerical geometric abstraction: from bits to equations [ERC StG 205693](https://cordis.europa.eu/project/id/205693),
    [ERCIM News article](https://ercim-news.ercim.eu/en91/ri/goodshape-towards-flexible-mesh-generation)
+
 - VORPALINE: next-generation 3D meshing [ERC PoC 334829](https://cordis.europa.eu/project/id/334829)
+
 
 
 Publications
@@ -34,6 +47,11 @@ Publications
 ----
 - _A fast semi-discrete optimal transport algorithm for a unique reconstruction of the early Universe_, Bruno Lévy, Roya Mohayaee and Sebastian von Hausegger, [Monthly Notices of the Royal Astronomical Society](https://academic.oup.com/mnras/article-abstract/506/1/1165/6300452), [arXiv](https://arxiv.org/abs/2012.09074)
 
+2019
+----
+- _Surface reconstruction by parallel and unified particle-based
+resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Aided Geometric Design](https://par.nsf.gov/servlets/purl/10097939)
+
 2018
 ----
 - _Hex-dominant meshing: mind the gap_, Nicolas Ray, Dmitry Sokolov, Maxence Reberol, Franck Ledoux and Bruno Lévy, [SPM, Computer Aided Design](https://www.sciencedirect.com/science/article/abs/pii/S0010448518302215), [HAL](https://hal.inria.fr/hal-01927557)
@@ -45,6 +63,8 @@ Publications
 - _Computing a high-dimensional euclidean embedding from an arbitrary smooth riemannian metric_, Zichun Zhong, Wenping Wang, Bruno Lévy, Jing Hua and Xiaohu Guo, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/3197517.3201369), [HAL](https://hal.inria.fr/hal-03214192)
 
 - _Meshless voronoi on the GPU_, Nicolas Ray, Dmitry Sokolov, Sylvain Lefebvre, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/3272127.3275092), [HAL](https://hal.inria.fr/hal-01927559/)
+
+- _Improving regularity of the centoridal voronoi tessellation_, Yifan Man, Zeyu Shen, Dawar Khan, Dong-Ming Yan, [ACM SIGGRAPH 2018 Posters](https://dl.acm.org/doi/10.1145/3230744.3230796)
 
 2017
 ----
