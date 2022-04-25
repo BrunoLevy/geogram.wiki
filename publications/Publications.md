@@ -23,6 +23,9 @@ Projects
 
 - VORPALINE: next-generation 3D meshing [ERC PoC 334829](https://cordis.europa.eu/project/id/334829)
 
+- [PIXEL Inria project team](https://pixel.inria.fr/)
+
+- [ALICE Inria project team](http://alice.loria.fr/) (2004-2018)
 
 
 Publications
