@@ -18,6 +18,9 @@ Projects
 
 - [ALICEVISION](https://github.com/alicevision): Photogrammetric Computer Vision Framework
 
+- [RGeogram](https://github.com/TraME-Project/Rgeogram) and [TestOTM](https://github.com/Francis-Hsu/testOTM)
+   R wrapper for the Geogram library
+
 - GOODSHAPE: numerical geometric abstraction: from bits to equations [ERC StG 205693](https://cordis.europa.eu/project/id/205693),
    [ERCIM News article](https://ercim-news.ercim.eu/en91/ri/goodshape-towards-flexible-mesh-generation)
 
