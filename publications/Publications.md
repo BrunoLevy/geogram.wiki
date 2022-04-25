@@ -16,12 +16,18 @@ Publications
 
 2022
 ----
+- _Development of a patient-specific cerebral vasculature fluid–structure-interaction model_, Kevin M.Moermana, Praneeta Konduri, Behrooz Fereidoonnezhad, HenkMarquering, Aadvan der Lugt, Giulia Luraghi, Sara Bridio, Francesco Migliavacca, Jose F.Rodriguez Matas, Patrick McGarry, [Journal of Biomechanics](https://www.sciencedirect.com/science/article/pii/S0021929021006503?casa_token=mYu5mT_F5DMAAAAA:5paweYxbAocbZpTV13X6LL4RyX4W_clpx8GwLzgv_q0RNiKXu_A8_ttf19N4-iGy6kqfmeJBacQ)
+
 - _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, [arXiv](https://arxiv.org/abs/2203.01868)
+
+- _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee, [Physical Review Letters](https://journals.aps.org/prl/accepted/7707eY6fX141917aa8e703705782ef7220ada50a2)
+
 - _Partial Optimal Transport for a Constant-Volume Lagrangian Mesh with Free Boundaries_, Bruno Lévy, [Journal of Computational Physics](https://www.sciencedirect.com/science/article/pii/S0021999121007336), [arXiv](https://arxiv.org/abs/2106.03936)
 
 2021
 ----
 - _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee [arXiv](https://arxiv.org/abs/2110.08868)
+
 - _Restricted Power Diagram on the GPU_, Justine Basselin, Laurent Alonso, Nicolas Ray, Dmitry Sokolov, Sylvain Levebvre and Bruno Lévy [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/cgf.142610), [HAL](https://hal.inria.fr/hal-03169575)
 
 2020
@@ -42,9 +48,10 @@ Publications
 
 2017
 ----
-
 - _Surface reconstruction by computing restricted Voronoi cells in parallel_, Dobrina Boltcheva &nd Bruno Lévy, [Computer Aided Design](https://dx.doi.org/10.1016/j.cad.2017.05.011), [HAL](https://hal.inria.fr/hal-01596553/)
+
 - _RINGMesh: A programming library for developing mesh-based geomodeling applications_, Jeanne Pellerin, Arnaud Botella, François Bonneau, Antoine Mazuyer, Benjamin Chauvin, Bruno Lévy and Guillaume Caumon, [Computers and Geosciences](https://www.sciencedirect.com/science/article/pii/S0098300417302637), [HAL](https://hal.inria.fr/hal-01493204)
+
 - _Hexahedral-dominant meshing_, Dmitry Sokolov, Nicolas Ray, Lionel Untereiner, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2930662), [HAL](https://hal.inria.fr/hal-01397846/)
 
 2016
