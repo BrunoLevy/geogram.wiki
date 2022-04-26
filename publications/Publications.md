@@ -18,6 +18,8 @@ Projects
 
 - [ALICEVISION](https://github.com/alicevision): Photogrammetric Computer Vision Framework
 
+- [Tetwild](https://github.com/Yixin-Hu/TetWild) [Fast Tetwild](https://github.com/wildmeshing/fTetWild): Robust tetrahedral meshing
+
 - [RGeogram](https://github.com/TraME-Project/Rgeogram) and [TestOTM](https://github.com/Francis-Hsu/testOTM)
    R wrapper for the Geogram library
 
@@ -54,6 +56,8 @@ Publications
 ----
 - _A fast semi-discrete optimal transport algorithm for a unique reconstruction of the early Universe_, Bruno Lévy, Roya Mohayaee and Sebastian von Hausegger, [Monthly Notices of the Royal Astronomical Society](https://academic.oup.com/mnras/article-abstract/506/1/1165/6300452), [arXiv](https://arxiv.org/abs/2012.09074)
 
+- _Fast Tetrahedral Meshing in the Wild_, Yixin Hu, Teseo Schneider, Bolun Wang, Denis Zorin, Daniele Panozzo, [ACM Transactions on Graphics](https://dl.acm.org/doi/abs/10.1145/3386569.3392385)
+
 2019
 ----
 - _Surface reconstruction by parallel and unified particle-based
@@ -61,6 +65,10 @@ resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Ai
 
 2018
 ----
+
+- _Robust Tetrahedral Meshing in the Wild_, Yixin Hu, Qingnan Zhou, Xifeng Gao, Alec Jacobson, Denis Zorin, Daniele Panozzo,
+  [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/3197517.3201353)
+
 - _Hex-dominant meshing: mind the gap_, Nicolas Ray, Dmitry Sokolov, Maxence Reberol, Franck Ledoux and Bruno Lévy, [SPM, Computer Aided Design](https://www.sciencedirect.com/science/article/abs/pii/S0010448518302215), [HAL](https://hal.inria.fr/hal-01927557)
 
 - _Notions of optimal transport theory and how to implement them on a computer_, Bruno Lévy, [Computer & Graphics](https://www.sciencedirect.com/science/article/abs/pii/S0097849318300098), [arXiv](https://arxiv.org/abs/1710.02634)
