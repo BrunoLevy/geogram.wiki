@@ -18,10 +18,12 @@ Projects
 
 - [ALICEVISION](https://github.com/alicevision): Photogrammetric Computer Vision Framework
 
-- [Tetwild](https://github.com/Yixin-Hu/TetWild) [Fast Tetwild](https://github.com/wildmeshing/fTetWild): Robust tetrahedral meshing
+- [Tetwild](https://github.com/Yixin-Hu/TetWild),[Fast Tetwild](https://github.com/wildmeshing/fTetWild): Robust tetrahedral meshing
 
 - [RGeogram](https://github.com/TraME-Project/Rgeogram) and [TestOTM](https://github.com/Francis-Hsu/testOTM)
    R wrapper for the Geogram library
+
+- [Salome-Voronoi](https://github.com/MoiseRousseau/SALOME-Voronoi) Centroidal Voronoi mesher
 
 - GOODSHAPE: numerical geometric abstraction: from bits to equations [ERC StG 205693](https://cordis.europa.eu/project/id/205693),
    [ERCIM News article](https://ercim-news.ercim.eu/en91/ri/goodshape-towards-flexible-mesh-generation)
@@ -29,6 +31,8 @@ Projects
 - VORPALINE: next-generation 3D meshing [ERC PoC 334829](https://cordis.europa.eu/project/id/334829)
 
 - [PIXEL Inria project team](https://pixel.inria.fr/)
+
+- [PIXEL - Total Energies](https://www.inria.fr/fr/total-energies-industrie-simulation)
 
 - [ALICE Inria project team](http://alice.loria.fr/) (2004-2018)
 
