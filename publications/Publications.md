@@ -18,12 +18,17 @@ Projects
 
 - [ALICEVISION](https://github.com/alicevision): Photogrammetric Computer Vision Framework
 
+- [LADIO: Live Action Data Input / Output](https://www.simula.no/research/projects/ladio-live-action-data-inputoutput),
+  [D6.6 final report](https://ec.europa.eu/research/participants/documents/downloadPublic/S0F0MXNFNzkrcGZqVlhiTVRVTXMydUhjSmI3eGVnNFowbExBWm8zcTg0QXQyM1cxY3hzREpnPT0=/attachment/VFEyQTQ4M3ptUWNOb0Y3cjlXSXAyOXBrNU8vSzZyNjE=)
+
 - [Tetwild](https://github.com/Yixin-Hu/TetWild),[Fast Tetwild](https://github.com/wildmeshing/fTetWild): Robust tetrahedral meshing
 
 - [RGeogram](https://github.com/TraME-Project/Rgeogram) and [TestOTM](https://github.com/Francis-Hsu/testOTM)
    R wrapper for the Geogram library
 
 - [Salome-Voronoi](https://github.com/MoiseRousseau/SALOME-Voronoi) Centroidal Voronoi mesher
+
+- [GeoTools](https://github.com/PeterZs/geotools)
 
 - GOODSHAPE: numerical geometric abstraction: from bits to equations [ERC StG 205693](https://cordis.europa.eu/project/id/205693),
    [ERCIM News article](https://ercim-news.ercim.eu/en91/ri/goodshape-towards-flexible-mesh-generation)
@@ -59,6 +64,8 @@ Publications
 - _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee [arXiv](https://arxiv.org/abs/2110.08868)
 
 - _Restricted Power Diagram on the GPU_, Justine Basselin, Laurent Alonso, Nicolas Ray, Dmitry Sokolov, Sylvain Levebvre and Bruno Lévy [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/cgf.142610), [HAL](https://hal.inria.fr/hal-03169575)
+
+- _Stable and eﬀicient differential estimators on oriented point clouds_, Thibault Lejemble, David Coeurjolly, Loic Barthe, Nicolas Mellado, [Symposium on Geometry Processing](Symposium on Geometry Processing)[https://onlinelibrary.wiley.com/doi/10.1111/cgf.14368]
 
 2020
 ----
@@ -100,6 +107,8 @@ resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Ai
 - _RINGMesh: A programming library for developing mesh-based geomodeling applications_, Jeanne Pellerin, Arnaud Botella, François Bonneau, Antoine Mazuyer, Benjamin Chauvin, Bruno Lévy and Guillaume Caumon, [Computers and Geosciences](https://www.sciencedirect.com/science/article/pii/S0098300417302637), [HAL](https://hal.inria.fr/hal-01493204)
 
 - _Hexahedral-dominant meshing_, Dmitry Sokolov, Nicolas Ray, Lionel Untereiner, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2930662), [HAL](https://hal.inria.fr/hal-01397846/)
+
+- _Restricting Voronoi diagrams to meshes using corner validation_, M. Sainlot, Vincent Nivolliers and Dominique Attali, [Symposium on Geometry Processing](https://dl.acm.org/doi/10.1111/cgf.13247)
 
 2016
 ----
