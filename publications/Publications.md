@@ -42,6 +42,10 @@ Publications
 
 2022
 ----
+
+- _PAVEL: Decorative Patterns with Packed Volumetric Elements_, Filippo Andrea Fanni, Fabio Pellacini, Riccardo Scateni Andrea Giachetti,
+ [ACM Transactions on Graphics](https://dl.acm.org/doi/abs/10.1145/3502802?af=R)
+
 - _Development of a patient-specific cerebral vasculature fluid–structure-interaction model_, Kevin M.Moermana, Praneeta Konduri, Behrooz Fereidoonnezhad, HenkMarquering, Aadvan der Lugt, Giulia Luraghi, Sara Bridio, Francesco Migliavacca, Jose F.Rodriguez Matas, Patrick McGarry, [Journal of Biomechanics](https://www.sciencedirect.com/science/article/pii/S0021929021006503?casa_token=mYu5mT_F5DMAAAAA:5paweYxbAocbZpTV13X6LL4RyX4W_clpx8GwLzgv_q0RNiKXu_A8_ttf19N4-iGy6kqfmeJBacQ)
 
 - _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, [arXiv](https://arxiv.org/abs/2203.01868)
@@ -61,6 +65,8 @@ Publications
 - _A fast semi-discrete optimal transport algorithm for a unique reconstruction of the early Universe_, Bruno Lévy, Roya Mohayaee and Sebastian von Hausegger, [Monthly Notices of the Royal Astronomical Society](https://academic.oup.com/mnras/article-abstract/506/1/1165/6300452), [arXiv](https://arxiv.org/abs/2012.09074)
 
 - _Fast Tetrahedral Meshing in the Wild_, Yixin Hu, Teseo Schneider, Bolun Wang, Denis Zorin, Daniele Panozzo, [ACM Transactions on Graphics](https://dl.acm.org/doi/abs/10.1145/3386569.3392385)
+
+- _Bijective Projection in a Shell_, Zhongsi Jiang, Teseo Schneider, Denis Zorin, Daniele Panozzo, [ACM Transactions on Graphics](https://dl.acm.org/doi/abs/10.1145/3414685.3417769)
 
 2019
 ----
@@ -83,7 +89,9 @@ resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Ai
 
 - _Meshless voronoi on the GPU_, Nicolas Ray, Dmitry Sokolov, Sylvain Lefebvre, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/3272127.3275092), [HAL](https://hal.inria.fr/hal-01927559/)
 
-- _Improving regularity of the centoridal voronoi tessellation_, Yifan Man, Zeyu Shen, Dawar Khan, Dong-Ming Yan, [ACM SIGGRAPH 2018 Posters](https://dl.acm.org/doi/10.1145/3230744.3230796)
+- _Improving regularity of the centroidal voronoi tessellation_, Yifan Man, Zeyu Shen, Dawar Khan, Dong-Ming Yan, [ACM SIGGRAPH 2018 Posters](https://dl.acm.org/doi/10.1145/3230744.3230796)
+
+- _Field-Aligned and Lattice-Guided Tetrahedral Meshing_, Saifeng Ni1, Zichun Zhong, Jin Huang, Wenping Wang and Xiaohu Guo, [Symposium on Geometry Processing](https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13499)
 
 2017
 ----
