@@ -3,9 +3,14 @@
 _To add a ref to your own project or publication, send me an email or pull request_
 
 
-Projects
---------
+Projects and softwares 
+----------------------
 
+- [PIXEL Inria project team](https://pixel.inria.fr/)
+
+- [PIXEL - Total Energies](https://www.inria.fr/fr/total-energies-industrie-simulation)
+
+- EXPLORAGRAM - geometry for computational physics (Inria AeX grant)
 
 - [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company
 
@@ -34,10 +39,6 @@ Projects
    [ERCIM News article](https://ercim-news.ercim.eu/en91/ri/goodshape-towards-flexible-mesh-generation)
 
 - VORPALINE: next-generation 3D meshing [ERC PoC 334829](https://cordis.europa.eu/project/id/334829)
-
-- [PIXEL Inria project team](https://pixel.inria.fr/)
-
-- [PIXEL - Total Energies](https://www.inria.fr/fr/total-energies-industrie-simulation)
 
 - [ALICE Inria project team](http://alice.loria.fr/) (2004-2018)
 
