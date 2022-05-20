@@ -10,7 +10,8 @@ Projects and softwares
 
 - [PIXEL - Total Energies](https://www.inria.fr/fr/total-energies-industrie-simulation)
 
-- EXPLORAGRAM - geometry for computational physics (Inria AeX grant)
+- EXPLORAGRAM - geometry for computational physics (Inria AeX grant) 
+   [Result featured in Physics Journal](https://physics.aps.org/articles/v15/75)
 
 - [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company
 
@@ -56,7 +57,7 @@ Publications
 
 - _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, [arXiv](https://arxiv.org/abs/2203.01868)
 
-- _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee, [Physical Review Letters](https://journals.aps.org/prl/accepted/7707eY6fX141917aa8e703705782ef7220ada50a2)
+- _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee, [Physical Review Letters](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.201302)
 
 - _Partial Optimal Transport for a Constant-Volume Lagrangian Mesh with Free Boundaries_, Bruno Lévy, [Journal of Computational Physics](https://www.sciencedirect.com/science/article/pii/S0021999121007336), [arXiv](https://arxiv.org/abs/2106.03936)
 
@@ -66,7 +67,7 @@ Publications
 
 - _Restricted Power Diagram on the GPU_, Justine Basselin, Laurent Alonso, Nicolas Ray, Dmitry Sokolov, Sylvain Levebvre and Bruno Lévy [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/cgf.142610), [HAL](https://hal.inria.fr/hal-03169575)
 
-- _Stable and eﬀicient differential estimators on oriented point clouds_, Thibault Lejemble, David Coeurjolly, Loic Barthe, Nicolas Mellado, [Symposium on Geometry Processing](Symposium on Geometry Processing)[https://onlinelibrary.wiley.com/doi/10.1111/cgf.14368]
+- _Stable and eﬀicient differential estimators on oriented point clouds_, Thibault Lejemble, David Coeurjolly, Loic Barthe, Nicolas Mellado, [Symposium on Geometry Processing][https://onlinelibrary.wiley.com/doi/10.1111/cgf.14368]
 
 2020
 ----
