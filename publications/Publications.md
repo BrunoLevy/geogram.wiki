@@ -50,6 +50,9 @@ Publications
 2022
 ----
 
+- _Symmetrized semi-discrete optimal transport_, Agathe Herrou, Bruno Lévy, Vincent Nivoliers, Nicolas Bonneel, Julie Digne,
+[arXiv](https://arxiv.org/abs/2206.04529)
+
 - _PAVEL: Decorative Patterns with Packed Volumetric Elements_, Filippo Andrea Fanni, Fabio Pellacini, Riccardo Scateni Andrea Giachetti,
  [ACM Transactions on Graphics](https://dl.acm.org/doi/abs/10.1145/3502802?af=R)
 
@@ -79,6 +82,11 @@ Publications
 
 2019
 ----
+
+- _Mapping the human subcortical auditory system using histology, postmortem MRI and in vivo MRI at 7T_,
+ Kevin R Sitek, Omer Faruk Gulban, Evan Calabrese, G Allan Johnson, Agustin Lage-Castellanos, Michelle Moerel, Satrajit S Ghosh, Federico De Martino,
+ [eLife magazin](https://elifesciences.org/articles/48932)
+
 - _Surface reconstruction by parallel and unified particle-based
 resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Aided Geometric Design](https://par.nsf.gov/servlets/purl/10097939)
 
