@@ -11,7 +11,7 @@ Projects and softwares
 - [PIXEL - Total Energies](https://www.inria.fr/fr/total-energies-industrie-simulation)
 
 - EXPLORAGRAM - geometry for computational physics (Inria AeX grant) 
-   [Result featured in Physics Journal](https://physics.aps.org/articles/v15/75)
+   [Result featured in Physics Magazine](https://physics.aps.org/articles/v15/75)
 
 - [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company
 
@@ -56,7 +56,7 @@ Publications
 - _PAVEL: Decorative Patterns with Packed Volumetric Elements_, Filippo Andrea Fanni, Fabio Pellacini, Riccardo Scateni Andrea Giachetti,
  [ACM Transactions on Graphics](https://dl.acm.org/doi/abs/10.1145/3502802?af=R)
 
-- _Development of a patient-specific cerebral vasculature fluid–structure-interaction model_, Kevin M.Moermana, Praneeta Konduri, Behrooz Fereidoonnezhad, HenkMarquering, Aadvan der Lugt, Giulia Luraghi, Sara Bridio, Francesco Migliavacca, Jose F.Rodriguez Matas, Patrick McGarry, [Journal of Biomechanics](https://www.sciencedirect.com/science/article/pii/S0021929021006503?casa_token=mYu5mT_F5DMAAAAA:5paweYxbAocbZpTV13X6LL4RyX4W_clpx8GwLzgv_q0RNiKXu_A8_ttf19N4-iGy6kqfmeJBacQ)
+- _Development of a patient-specific cerebral vasculature fluid–structure-interaction model_, Kevin M.Moerman, Praneeta Konduri, Behrooz Fereidoonnezhad, HenkMarquering, Aadvan der Lugt, Giulia Luraghi, Sara Bridio, Francesco Migliavacca, Jose F.Rodriguez Matas, Patrick McGarry, [Journal of Biomechanics](https://www.sciencedirect.com/science/article/pii/S0021929021006503?casa_token=mYu5mT_F5DMAAAAA:5paweYxbAocbZpTV13X6LL4RyX4W_clpx8GwLzgv_q0RNiKXu_A8_ttf19N4-iGy6kqfmeJBacQ)
 
 - _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, [arXiv](https://arxiv.org/abs/2203.01868)
 

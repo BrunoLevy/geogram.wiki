@@ -11,7 +11,7 @@ The Delaunay class
 ------------------
 
 The same base class is shared by Delaunay in 2d and 3d. The base class is presented in
-[this tutorial](https://github.com/BrunoLevy/geogram/blob/main/doc/tutorials/Delaunay2D.md).
+[this tutorial](https://github.com/BrunoLevy/geogram/wiki/Delaunay2D).
 
 There are several implementations of 3d Delaunay triangulations in Geogram:
 - [Delaunay3d](https://brunolevy.github.io/geogram/classGEO_1_1Delaunay3d.html):
