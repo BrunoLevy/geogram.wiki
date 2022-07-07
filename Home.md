@@ -55,3 +55,4 @@ References
  - [Projects and publications with geogram](Publications)
  - [Third-party libraries](ThirdParty)
  - [Keynote Eurographics presentation on geogram](https://fr.slideshare.net/BrunoLevy4/the-joy-of-computer-graphics-programming).
+ - [Graphite](https://github.com/BrunoLevy/GraphiteThree), an experimental 3D modeler built around geogram.

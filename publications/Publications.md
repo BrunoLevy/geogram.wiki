@@ -13,7 +13,8 @@ Projects and softwares
 - EXPLORAGRAM - geometry for computational physics (Inria AeX grant) 
    [Result featured in Physics Magazine](https://physics.aps.org/articles/v15/75)
 
-- [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company
+- [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company. TESSAEL is a laureate of I-Lab 2022
+   (highly selective french competition for innovative startups).
 
 - [RINGMESH](http://ringmesh.org/): C++ open-source platform for manipulating meshes of geological models
 
@@ -24,9 +25,8 @@ Projects and softwares
 
 - [ALICEVISION](https://github.com/alicevision): Photogrammetric Computer Vision Framework
 
-- [LADIO: Live Action Data Input / Output](https://www.simula.no/research/projects/ladio-live-action-data-inputoutput),
-  [D6.6 final report](https://ec.europa.eu/research/participants/documents/downloadPublic/S0F0MXNFNzkrcGZqVlhiTVRVTXMydUhjSmI3eGVnNFowbExBWm8zcTg0QXQyM1cxY3hzREpnPT0=/attachment/VFEyQTQ4M3ptUWNOb0Y3cjlXSXAyOXBrNU8vSzZyNjE=)
-
+- [LADIO: Live Action Data Input / Output](https://www.simula.no/research/projects/ladio-live-action-data-inputoutput)
+  
 - [Tetwild](https://github.com/Yixin-Hu/TetWild),[Fast Tetwild](https://github.com/wildmeshing/fTetWild): Robust tetrahedral meshing
 
 - [RGeogram](https://github.com/TraME-Project/Rgeogram) and [TestOTM](https://github.com/Francis-Hsu/testOTM)
