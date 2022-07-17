@@ -76,7 +76,7 @@ demonstrates the different primitives. One may also refer to the
 [Delaunay2d](https://github.com/BrunoLevy/geogram/wiki/Delaunay2D) and 
 [Delaunay3d](https://github.com/BrunoLevy/geogram/wiki/Delaunay3D)
 tutorials for simple examples. Using GLUP, it is reasonably easy to
-port old programs, as we did for this [sphere eversion demo](https://github.com/BrunoLevy/geogram/wiki/Delaunay2D).
+port old programs, as we did for this [sphere eversion demo](https://github.com/BrunoLevy/geogram/tree/main/src/examples/graphics/demo_Evert).
 
 GLUP vertex attributes
 ----------------------
