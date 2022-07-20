@@ -16,7 +16,6 @@ Quick compilation guide
 ```
 $ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
 $ cd geogram
-$ git submodule update --recursive --remote
 $ ./configure.sh
 $ cd Build/Linux64-gcc-dynamic-Release
 $ make -j 8
