@@ -11,7 +11,6 @@ Quick compilation guide
 -----------------------
 - git clone --recurse-submodules `https://github.com/BrunoLevy/geogram.git` _(if you installed Tortoise git, right click in current folder, git clone, enter repository address, select `recursive` checkbox)_
 - open `Geogram` folder
-- Optional (to get latest version of submodules): in a terminal (or using `git shell here` if you installed Tortoise git) `git submodule update --recursive --remote`
 - double click on `configure.bat` _it should display a message that solution was generated_
 - open `Build/Windows/Geogram.sln` in VisualStudio
 - set `Release` mode (default is `Debug`)
@@ -20,5 +19,10 @@ Quick compilation guide
 This will compile the geogram library as well as demo programs. Demo
 programs are generated in the `Build\Release\bin` subdirectory.
 
-*Note:* The third command (`git submodule update ...`) is optional. It gets
-the latest version of the submodules.
+Additional information
+----------------------
+To get latest version of submodules, in a terminal 
+  (or using `git shell here` if you installed Tortoise git):
+```
+   git submodule update --recursive --remote
+```   
