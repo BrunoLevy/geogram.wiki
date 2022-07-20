@@ -27,3 +27,9 @@ compiles an example program (`vorpalite_static.exe`).
 One can edit the Makefile to change the compiler name and compiling
 options.
 
+Additional information
+----------------------
+To get latest version of submodules:
+```
+   git submodule update --recursive --remote
+```   
