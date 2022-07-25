@@ -124,8 +124,12 @@ resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Ai
 ----
 
 - _Robustness and efficiency of geometric programs: The Predicate Construction Kit (PCK)_, Bruno Lévy, [Computer Aided Design](https://www.sciencedirect.com/science/article/abs/pii/S0010448515001578), [HAL](https://hal.inria.fr/hal-01225202)
+
 - _Practical 3D frame field generation_, Nicolas Ray, Dmitry Sokolov, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2980179.2982408), [HAL](https://hal.inria.fr/hal-01397711)
+
 - _Centroidal power diagrams with capacity constraints: computation, applications, and extension_, Shi-Qing Xin, Bruno Lévy, Zhonggui Chen, Lei Chu, Yaohui Yu, Changhe Tu, Wenping Wang, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2980179.2982428), [PDF](https://members.loria.fr/Bruno.Levy/papers/CPD_SIGASIA_2016.pdf)
+
+- _Low-order continuous finite element spaces on hybrid non-conforming hexahedral-tetrahedral meshes_, Maxence Reberol, Bruno Lévy [arXiv](https://arxiv.org/pdf/1605.02626.pdf)
 
 2015
 ----
@@ -167,6 +171,9 @@ resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Ai
 - _Variational Anisotropic Surface Meshing with Voronoi Parallel Linear Enumeration_, Bruno Lévy, Nicolas Bonneel, [IMR](https://link.springer.com/chapter/10.1007/978-3-642-33573-0_21), [HAL](https://hal.inria.fr/hal-00804558v1)
 
 - _GPU-powered tools boost molecular visualization_, Matthieu Chavent, Bruno Lévy, Michael Krone, Katrin Bidmon, Jean-Philippe Nomine, Thomas Ertl and Marc Baaden, [Briefings in Bioinformatics](https://academic.oup.com/bib/article/12/6/689/221107), [HAL](https://hal.inria.fr/hal-00645161v1)
+
+- _Dynamic mesh optimization for free surfaces in fluid simulation_, David Lopez, Bruno Lévy, International Meshing Roundtable
+  [HAL](https://hal.inria.fr/hal-00764267/)
 
 2011
 ----
