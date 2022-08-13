@@ -64,6 +64,9 @@ Publications
 
 - _Partial Optimal Transport for a Constant-Volume Lagrangian Mesh with Free Boundaries_, Bruno Lévy, [Journal of Computational Physics](https://www.sciencedirect.com/science/article/pii/S0021999121007336), [arXiv](https://arxiv.org/abs/2106.03936)
 
+- _Hex-Mesh Generation and Processing: a Survey_, Nico Pietroni, Marcel Campen, Alla Sheffer, Gianmarco Cherchi, David Bommes, Xifeng Gao,
+    Riccardo Scateni, Franck Ledoux, Jean-François Remacle and Marco Livesu [https://dl.acm.org/doi/abs/10.1145/3554920]
+
 2021
 ----
 - _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee [arXiv](https://arxiv.org/abs/2110.08868)
