@@ -1,8 +1,6 @@
-# Geogram wiki
+# Geogram documentation
 
 [[https://github.com/BrunoLevy/geogram/wiki/geogram_banner.gif]]
-
-Welcome to geogram wiki !
 
 Geogram is a programming library with geometric algorithms.
 It contains the main results in Geometry Processing from the former
@@ -26,7 +24,7 @@ Releases
 
 Programmer's reference manual
 -----------------------------
-  - [Doxygen documentation](https://brunolevy.github.io/geogram/)
+  - [All classes and functions](https://brunolevy.github.io/geogram/)
 
 Mini tutorials and example programs
 -----------------------------------
