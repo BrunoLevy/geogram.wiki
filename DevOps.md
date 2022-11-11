@@ -26,7 +26,17 @@ like in Makefiles !
   differently.
 
 Geogram uses the following workflows:
-- Build:   builds geogram on Linux,Windows,MacOS on each push
+- Build:   builds geogram on Linux,Windows,MacOS on each push and launches test suite
 - Nightly: builds geogram on Linux,Windows,MacOS each night (larger number of OS versions)
 - Doxygen: (manually triggered) generates the programmer's reference manual and publishes it [here](https://brunolevy.github.io/geogram/)
 - Release: (manually triggered) generates Geogram releases (deb, rpm, Geogram PSMs) and publishes them to the latest release.
+
+Things to do when creating a new release
+----------------------------------------
+-1 in `CMakeLists.txt`, `set(VORPALINE_VERSION_RC FALSE)`, commit, push
+-2 check [continuous integration](https://github.com/BrunoLevy/geogram/actions/workflows/continuous.yml)
+-3 create the release [howto](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+-4 run [release action](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
+-5 run [doxygen action](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
+-6 in `CMakeLists.txt`, update version number and `set(VORPALINE_VERSION_RC TRUE)`
+

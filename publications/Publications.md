@@ -58,14 +58,14 @@ Publications
 
 - _Development of a patient-specific cerebral vasculature fluid–structure-interaction model_, Kevin M.Moerman, Praneeta Konduri, Behrooz Fereidoonnezhad, HenkMarquering, Aadvan der Lugt, Giulia Luraghi, Sara Bridio, Francesco Migliavacca, Jose F.Rodriguez Matas, Patrick McGarry, [Journal of Biomechanics](https://www.sciencedirect.com/science/article/pii/S0021929021006503?casa_token=mYu5mT_F5DMAAAAA:5paweYxbAocbZpTV13X6LL4RyX4W_clpx8GwLzgv_q0RNiKXu_A8_ttf19N4-iGy6kqfmeJBacQ)
 
-- _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, [arXiv](https://arxiv.org/abs/2203.01868)
+- _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, accepted pending minor revision, [arXiv](https://arxiv.org/abs/2203.01868)
 
-- _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee, [Physical Review Letters](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.201302)
+- _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee, [Physical Review Letters](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.201302), [arXiv](https://arxiv.org/abs/2110.08868)
 
 - _Partial Optimal Transport for a Constant-Volume Lagrangian Mesh with Free Boundaries_, Bruno Lévy, [Journal of Computational Physics](https://www.sciencedirect.com/science/article/pii/S0021999121007336), [arXiv](https://arxiv.org/abs/2106.03936)
 
 - _Hex-Mesh Generation and Processing: a Survey_, Nico Pietroni, Marcel Campen, Alla Sheffer, Gianmarco Cherchi, David Bommes, Xifeng Gao,
-    Riccardo Scateni, Franck Ledoux, Jean-François Remacle and Marco Livesu [https://dl.acm.org/doi/abs/10.1145/3554920]
+    Riccardo Scateni, Franck Ledoux, Jean-François Remacle and Marco Livesu [ACM Trans. on Graphics](https://dl.acm.org/doi/abs/10.1145/3554920)
 
 2021
 ----
@@ -73,7 +73,7 @@ Publications
 
 - _Restricted Power Diagram on the GPU_, Justine Basselin, Laurent Alonso, Nicolas Ray, Dmitry Sokolov, Sylvain Levebvre and Bruno Lévy [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/cgf.142610), [HAL](https://hal.inria.fr/hal-03169575)
 
-- _Stable and eﬀicient differential estimators on oriented point clouds_, Thibault Lejemble, David Coeurjolly, Loic Barthe, Nicolas Mellado, [Symposium on Geometry Processing][https://onlinelibrary.wiley.com/doi/10.1111/cgf.14368]
+- _Stable and eﬀicient differential estimators on oriented point clouds_, Thibault Lejemble, David Coeurjolly, Loic Barthe, Nicolas Mellado, [Symposium on Geometry Processing](https://onlinelibrary.wiley.com/doi/10.1111/cgf.14368)
 
 2020
 ----
