@@ -23,7 +23,9 @@ like in Makefiles !
 - use [YAML Lint online](http://www.yamllint.com/) before pushing
   workflows.
 - In emacs, `<esc> <x> whitespace-mode` to display spaces and tabs 
-  differently.
+  differently. Emacs create a tab by default on each newline (there
+  is probably a YAML mode for emacs that avoid this but I did not 
+  find it...)
 
 Geogram uses the following workflows:
 - Build:   builds geogram on Linux,Windows,MacOS on each push and launches test suite
@@ -34,9 +36,9 @@ Geogram uses the following workflows:
 Things to do when creating a new release
 ----------------------------------------
 1. in `CMakeLists.txt`, `set(VORPALINE_VERSION_RC FALSE)`, commit, push
-2. check [continuous integration](https://github.com/BrunoLevy/geogram/actions/workflows/continuous.yml)
-3. create the release [howto](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
-4. run [release action](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
-5. run [doxygen action](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
-6. in `CMakeLists.txt`, update version number and `set(VORPALINE_VERSION_RC TRUE)`
+2. check [continuous integration results](https://github.com/BrunoLevy/geogram/actions/workflows/continuous.yml)
+3. create the release [(see howto)](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+4. run [release workflow](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
+5. run [doxygen workflow](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
+6. in `CMakeLists.txt`, increment version number and `set(VORPALINE_VERSION_RC TRUE)`
 
