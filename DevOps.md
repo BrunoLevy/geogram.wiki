@@ -33,10 +33,10 @@ Geogram uses the following workflows:
 
 Things to do when creating a new release
 ----------------------------------------
--1 in `CMakeLists.txt`, `set(VORPALINE_VERSION_RC FALSE)`, commit, push
--2 check [continuous integration](https://github.com/BrunoLevy/geogram/actions/workflows/continuous.yml)
--3 create the release [howto](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
--4 run [release action](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
--5 run [doxygen action](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
--6 in `CMakeLists.txt`, update version number and `set(VORPALINE_VERSION_RC TRUE)`
+1. in `CMakeLists.txt`, `set(VORPALINE_VERSION_RC FALSE)`, commit, push
+2. check [continuous integration](https://github.com/BrunoLevy/geogram/actions/workflows/continuous.yml)
+3. create the release [howto](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+4. run [release action](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
+5. run [doxygen action](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
+6. in `CMakeLists.txt`, update version number and `set(VORPALINE_VERSION_RC TRUE)`
 
