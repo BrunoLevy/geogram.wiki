@@ -20,7 +20,7 @@ Compiling
 
 Releases
 --------
-   - [Latest release](https://brunolevy.github.io/geogram/Releases/)
+   - [Latest release](https://github.com/BrunoLevy/geogram/releases)
 
 Programmer's reference manual
 -----------------------------

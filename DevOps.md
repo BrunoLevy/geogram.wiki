@@ -41,4 +41,14 @@ Things to do when creating a new release
 4. run [release workflow](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
 5. run [doxygen workflow](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
 6. in `CMakeLists.txt`, increment version number and `set(VORPALINE_VERSION_RC TRUE)`
-
+7. For each PSM, update sources, and create new version
+8. Graphite:
+```
+ $ git clone https://github.com/BrunoLevy/GraphiteThree.git
+ $ cd geogram
+ $ git checkout va.b.c
+ $ cd ..
+ $ git add geogram
+ $ git commit -a
+ $ git push
+```
