@@ -6,16 +6,6 @@ Wiki
   storing large binary files in the repository). The Wiki
   is a separate repository (`geogram.wiki`).
 
-Doxygen documentation
----------------------
-- The Doxygen documentation is hosted by GitHub Pages.
-- GitHub Pages are configured in the "Pages' category of
-  project settings. The Source is the "gh-pages" branch,
-  root directory. 
-- The pages are generated using a manually triggered action
-  (`workflow_dispatch`). To push the generated HTML pages
-  to the `gh-pages`, it uses `peaceiris/actions-gh-pages@v3`.
-
 Workflows, YAML files
 ---------------------
 Syntax for YAML files is very tricky, tabs versus spaces,
@@ -28,10 +18,64 @@ like in Makefiles !
   find it...)
 
 Geogram uses the following workflows:
-- Build:   builds geogram on Linux,Windows,MacOS on each push and launches test suite
-- Nightly: builds geogram on Linux,Windows,MacOS each night (larger number of OS versions)
+- Build:   builds geogram on Linux,Windows,MacOS on each push and launches test suite. 
+  Test results are published [here](https://github.com/BrunoLevy/geogram/blob/main/tests/README.md)
+- Nightly: builds geogram on Linux,Windows,MacOS each night and launches test suite under Valgrind.
+  Test results are published [here](https://github.com/BrunoLevy/geogram/blob/main/tests/README.md)
 - Doxygen: (manually triggered) generates the programmer's reference manual and publishes it [here](https://brunolevy.github.io/geogram/)
 - Release: (manually triggered) generates Geogram releases (deb, rpm, Geogram PSMs) and publishes them to the latest release.
+
+Doxygen documentation
+---------------------
+- The Doxygen documentation is hosted by GitHub Pages.
+- GitHub Pages are configured in the "Pages' category of
+  project settings. The Source is the "gh-pages" branch,
+  root directory. 
+- The pages are generated using a manually triggered action
+  (`workflow_dispatch`). To push the generated HTML pages
+  to the `gh-pages`, it 
+  uses `JamesIves/github-pages-deploy-action@v4`, that has
+  an option to clear the history (which we want to do, no
+  need to keep history of generated stuff).
+- Test results are also pushed to `gh-pages`, but using 
+  `peaceiris/actions-gh-pages@v3` that works under 
+  Linux/Mac/Windows (`JamesIves` only works under Linux).
+
+Tests
+-----
+Non-regression tests are based on [RobotFramework](https://github.com/robotframework/robotframework) and some extensions 
+that were written by Thierry Valentin (RIP my friend, miss you...), 
+initially for Jenkins (ported them to a github action). To run the tests manually/locally:
+
+1. build geogram
+```
+$ cd geogram
+$ ./configure.sh
+$ cd build/xxxx
+$ make -j 4
+```
+
+2. get test data
+```
+$ pip3 install robotframework
+$ cd geogram/tests
+$ git clone https://github.com/BrunoLevy/geogram.data.git .)
+```
+
+3. run the tests
+```
+$ ./build/xxxx/tests/runpybot.sh --include=TESTCATEGORY tests/
+```
+where `TESTCATEGORY` is one of `smoke`,`daily_valgrind`, `weekly_valgrind` (see `Tags` in `.robot` files)
+
+Optionally, memory checking, bound checking, coverage analysis can be selected using additional flags 
+passed to `runpybot.sh`:
+
+- --with-valgrind 
+- --with-callgrind
+- --with-gcov
+  
+(the same `--with-xxx` option needs to be passed before to `configure.sh`).
 
 Things to do when creating a new release
 ----------------------------------------
