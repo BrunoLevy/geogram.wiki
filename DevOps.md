@@ -16,6 +16,9 @@ like in Makefiles !
   differently. Emacs create a tab by default on each newline (there
   is probably a YAML mode for emacs that avoid this but I did not 
   find it...)
+- In emacs, to avoid automatic tabs when creating new lines (which
+  breaks YAML files most of the time), add the following line
+  `(setq-default indent-tabs-mode nil)` to your `.emacs`
 
 Geogram uses the following workflows:
 - Build:   builds geogram on Linux,Windows,MacOS on each push and launches test suite. 
@@ -45,7 +48,10 @@ Tests
 -----
 Non-regression tests are based on [RobotFramework](https://github.com/robotframework/robotframework) and some extensions 
 that were written by Thierry Valentin (RIP my friend, miss you...), 
-initially for Jenkins (ported them to a github action). To run the tests manually/locally:
+initially for Jenkins (ported them to a github action). Latest test results are posted 
+[here](https://github.com/BrunoLevy/geogram/blob/main/tests/README.md). 
+
+To run the tests manually/locally:
 
 1. build geogram
 ```
