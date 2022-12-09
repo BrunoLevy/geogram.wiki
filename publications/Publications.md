@@ -58,7 +58,7 @@ Publications
 
 - _Development of a patient-specific cerebral vasculature fluid–structure-interaction model_, Kevin M.Moerman, Praneeta Konduri, Behrooz Fereidoonnezhad, HenkMarquering, Aadvan der Lugt, Giulia Luraghi, Sara Bridio, Francesco Migliavacca, Jose F.Rodriguez Matas, Patrick McGarry, [Journal of Biomechanics](https://www.sciencedirect.com/science/article/pii/S0021929021006503?casa_token=mYu5mT_F5DMAAAAA:5paweYxbAocbZpTV13X6LL4RyX4W_clpx8GwLzgv_q0RNiKXu_A8_ttf19N4-iGy6kqfmeJBacQ)
 
-- _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, accepted pending minor revision, [arXiv](https://arxiv.org/abs/2203.01868)
+- _Optimal Transport Reconstruction of Baryon Acoustic Oscillations_, Farnik Nikakhtar, Ravi K. Sheth, Bruno Lévy and Roya Mohayaee, to appear in Physical Review Letters, [arXiv](https://arxiv.org/abs/2203.01868)
 
 - _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee, [Physical Review Letters](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.201302), [arXiv](https://arxiv.org/abs/2110.08868)
 
