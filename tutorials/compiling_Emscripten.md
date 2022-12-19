@@ -12,6 +12,8 @@ Prerequisites
 Compiling under Linux
 ---------------------
 ```
+$ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
+$ cd geogram
 $ configure.sh Emscripten-clang
 $ cd build/Emscripten-clang-Release
 $ make -j 4
