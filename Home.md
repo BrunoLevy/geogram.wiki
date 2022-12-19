@@ -17,6 +17,7 @@ Compiling
   - [Instructions for Windows](compiling_Windows)
   - [Instructions for OS/X](compiling_MacOS)
   - [Instructions for MingW/plain Makefile](compiling_Makefile)
+  - [Instructions for Emscripten](compiling_Emscripten)
 
 Releases
 --------
