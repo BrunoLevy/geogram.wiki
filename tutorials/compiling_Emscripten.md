@@ -4,6 +4,8 @@
 C++ code into webasm or javascript. It lets you convert C++ programs
 into webpages !
 
+Some examples [here](https://members.loria.fr/Bruno.Levy/GEOGRAM/index.html).
+
 Prerequisites
 -------------
   - Linux: `apt-get install emscripten`
