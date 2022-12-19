@@ -40,9 +40,4 @@ $ python -m http.server &
 $ firefox http://localhost:8000/geobox.html
 ```
 
-Issues
-------
-- The scroll wheel for zooming is broken
-- The `fullscreen` button is broken
-
 
