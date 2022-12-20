@@ -21,10 +21,58 @@ $ cd build/Emscripten-clang-Release
 $ make -j 4
 ```
 
-Generating a webpage for an application
----------------------------------------
-Now you need to create the webpage that encapsulates the application. There
-is in geogram a script for that:
+For each application, this generates a `.js` and a `.wasm` file in the
+`build/Emscripten-clang-Release/bin` directory.
+
+Running a command-line application
+----------------------------------
+
+To run a command-line application, you can use `nodejs` with the
+`.js` file as an argument (which will load in turn the `.wasm` file),
+as follows:
+
+```
+$ nodejs build/Emscripten-clang-Release/bin/vorpalite.js
+```
+
+There is something special to know about files: normally Javascript applications
+cannot access files in the local file system without doing something special.
+Emscripten has a filesystem API, that can be used to mount directories and
+access them from the programs (then one can open, read, write files as usual,
+using the standard C and C++ APIs). Geogram uses the following mount points:
+
+- the current working directory is mounted on `/working/`
+- the root directory is mounted on `/root/`
+
+Hence, to remesh `my_mesh.obj` and store the result in `my_output.geogram`, both
+in the current working directory, one needs to do:
+
+```
+$ nodejs build/Emscripten-clang-Release/bin/vorpalite.js working/my_mesh.obj working/my_output.geogram
+```
+
+Note: it is between 5x to 10x slower than with a natively compiled
+Geogram. But it is interesting because it is completely portable: you
+can ship `vorpalite.js` and `vorpalite.wasm` to somebody without knowing
+what's his OS, he'll be able to run it (as soon as he has `nodejs`).
+
+It is interesting to compare the file size between `vorpalite.js/.wasm` and
+a statically linked `vorpaline` for Linux:
+
+|  Version                              | File size  |
+|---------------------------------------|------------|
+| `vorpalite.js + .wasm`                | 4 Mb       |
+| `vorpalite` (static Linux64)          | 9.4 Mb     |
+| `vorpalite` (static Linux64 stripped) | 8 Mb       |
+
+Emscripten folks did an *excellent* job ! (note: wasm is a 32-bits executable,
+whereas I'm comparing with a 64-bits Linux executable).
+
+Running a graphic application
+-----------------------------
+Each graphic application needs a webpage that encapsulates it. There
+is in geogram a script for creating this webpage automatically:
+
 ```
 $ cd build/Emscripten-clang-Release/bin
 $ ../../tools/gen_emscripten_html.sh geobox
@@ -33,11 +81,11 @@ $ ../../tools/gen_emscripten_html.sh geobox
 Testing an application locally
 ------------------------------
 Unfortunately, you cannot just do `$firefox geobox.html`, because most
-webbrowser do not support directly loading local files, they want a webserver
+webbrowser do not support directly loading local files (ang `geobox.html`
+needs to load `geobox.js` that loads in turn `geobox.wasm`).
+In most case you'll need to launch a webserver
 for that ! But python has a builtin one that is easy to start:
 ```
 $ python -m http.server &
 $ firefox http://localhost:8000/geobox.html
 ```
-
-
