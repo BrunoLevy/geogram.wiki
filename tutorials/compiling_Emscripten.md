@@ -4,7 +4,7 @@
 C++ code into webasm or javascript. It lets you convert C++ programs
 into webpages !
 
-Some examples [here](https://members.loria.fr/Bruno.Levy/GEOGRAM/index.html).
+Some examples [here](https://github.com/BrunoLevy/geogram/wiki/compiling_Emscripten#examples).
 
 How to compile
 ==============
