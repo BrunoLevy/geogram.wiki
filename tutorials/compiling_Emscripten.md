@@ -105,11 +105,17 @@ Applications
 - [GeoCod](https://brunolevy.github.io/geogram/emscripten/geocod.html) _(teaching how to code, for kids)_
 - [GeoShade](https://brunolevy.github.io/geogram/emscripten/geoshade.html) _(teaching GLSL, with examples from ShaderToy)_
 
+_Note_: you can load your own files in the application. For that, use
+the _add file:_ `Browse...` button (top right). We cannot use an
+in-app menu to open a file load dialog box (browser's security rules
+forbids that). The output can be saved by the _File/Save as..._ menu
+in the application (and then will be available from the browser as if
+it was downloaded from the web).
+
 Basic demos
 -----------
 - [Delaunay2d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay2d.html)
--
-[Delaunay3d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay3d.html)
+- [Delaunay3d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay3d.html)
 - [Sphere eversion](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Evert.html)
 - [Ray tracing](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Raytrace.html)
 
