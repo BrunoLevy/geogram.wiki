@@ -101,9 +101,9 @@ Examples
 
 Applications
 ------------
-- [GeoBox (geometry processing in your browser)](https://brunolevy.github.io/geogram/emscripten/geobox.html)
-- [GeoCod (teaching how to code, for kids)](https://brunolevy.github.io/geogram/emscripten/geocod.html)
-- [GeoShade (tweaching GLSL, with examples from ShaderToy)](https://brunolevy.github.io/geogram/emscripten/geoshade.html)
+- [GeoBox](https://brunolevy.github.io/geogram/emscripten/geobox.html) _(geometry processing in your browser)_
+- [GeoCod](https://brunolevy.github.io/geogram/emscripten/geocod.html) _(teaching how to code, for kids)_
+- [GeoShade](https://brunolevy.github.io/geogram/emscripten/geoshade.html) _(teaching GLSL, with examples from ShaderToy)_
 
 Basic demos
 -----------
