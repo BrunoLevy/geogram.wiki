@@ -6,6 +6,9 @@ into webpages !
 
 Some examples [here](https://members.loria.fr/Bruno.Levy/GEOGRAM/index.html).
 
+How to compile
+==============
+
 Prerequisites
 -------------
   - Linux: `apt-get install emscripten`
@@ -23,6 +26,9 @@ $ make -j 4
 
 For each application, this generates a `.js` and a `.wasm` file in the
 `build/Emscripten-clang-Release/bin` directory.
+
+How to run
+==========
 
 Running a command-line application
 ----------------------------------
@@ -89,3 +95,19 @@ for that ! But python has a builtin one that is easy to start:
 $ python -m http.server &
 $ firefox http://localhost:8000/geobox.html
 ```
+
+Examples
+========
+
+Applications
+------------
+- [GeoBox (geometry processing in your browser)](https://brunolevy.github.io/geogram/emscripten/geobox.html)
+- [GeoCod (teaching how to code, for kids)](https://brunolevy.github.io/geogram/emscripten/geocod.html)
+- [GeoShade (tweaching GLSL, with examples from ShaderToy)](https://brunolevy.github.io/geogram/emscripten/geoshade.html)
+
+Basic demos
+-----------
+- [Delaunay2d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay2d.html)
+- [Delaunay3d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay2d.html)
+- [Sphere eversion](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Evert.html)
+- [Ray tracing](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Raytrace.html)
