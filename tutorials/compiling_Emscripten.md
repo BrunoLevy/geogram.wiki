@@ -108,6 +108,14 @@ Applications
 Basic demos
 -----------
 - [Delaunay2d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay2d.html)
-- [Delaunay3d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay2d.html)
+-
+[Delaunay3d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay3d.html)
 - [Sphere eversion](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Evert.html)
 - [Ray tracing](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Raytrace.html)
+
+
+_Final note_: please remember that transpiled Geogram programs are
+between 5x and 10x slower than their native versions. If you
+want the best experience with Geogram, I highly recommend using 
+a version compiled for your processor/OS (but these transpiled 
+versions can be used to occasionaly repair/remesh small meshes).
