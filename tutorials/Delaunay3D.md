@@ -3,8 +3,8 @@
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/Delaunay3D.png]]
 
 The [example program](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay3d/main.cpp) 
-computes a 2D Delaunay triangulation and the dual Voronoi diagram. Try
-it [online](https://members.loria.fr/Bruno.Levy/GEOGRAM/geogram_demo_Delaunay3d.html).
+computes a 3D Delaunay triangulation and the dual Voronoi diagram. Try
+it [online](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay3d.html).
 The pointset can be optimized by Lloyd relaxation.
 
 The Delaunay class

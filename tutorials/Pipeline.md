@@ -19,9 +19,13 @@ Each step is implemented in the bundled `geobox` utility. The
 algorithmic details and involved C++ classes are described in the 
 links above. 
 
+
+One can find sample data files [here](https://github.com/BrunoLevy/GraphiteThree/wiki/Data).
+
 References
 ----------
 
 [1] _Polygon Mesh Processing_, Mario Botsch, Leif Kobbelt, Mark Pauly, Pierre Alliez and Bruno Lévy,
    [AK Peters/CRC Press](https://www.routledge.com/Polygon-Mesh-Processing/Botsch-Kobbelt-Pauly-Alliez-Levy/p/book/9781568814261),
    2011, [book website](http://www.pmp-book.org/)
+   
