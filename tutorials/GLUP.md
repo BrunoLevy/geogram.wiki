@@ -226,7 +226,62 @@ GPU capabilities:
 Geogram meshes
 --------------
 
-For displaying Geogram `Mesh` objects, `geogram_gfx` has a [MeshGfx](https://brunolevy.github.io/geogram/classGEO_1_1MeshGfx.html) class, that 
+For displaying Geogram `Mesh` objects, `geogram_gfx` has a 
+[MeshGfx](https://brunolevy.github.io/geogram/classGEO_1_1MeshGfx.html) class, that 
 uses the most efficient available GLUP primitive to draw the mesh (array mode if available for the GPU, or slower fallback).
 It can also display mesh attributes. 
 
+Primitives filtering (advanced)
+-------------------------------
+
+It is sometimes interesting to deactivate rendering of some primitives based on an attribute. To do that,
+GLUP has a `GLUP_PRIMITIVE_FILTERING` toggle. It uses a 8bpp buffer texture indexed by primitive Id to
+decide whether the primitive should be displayed. This texture is bound to 
+`GLUP_TEXTURE_PRIMITIVE_FILTERING_UNIT`. Here is a simple example that uses this mechanism to display
+all primitives with an odd index. Note that `MeshGfx` has an easy-to-use API to do that, what follows
+explains how it works internally to illustrate GLUP primitive filtering.
+
+Step 1: create the filter that selects the primitives to be displayed
+```
+   vector<Numeric::uint8> filter(mesh_grob()->facets.nb());
+   for(index_t f: mesh_grob()->facets) {
+     filter[f] = f&1;
+   }
+```
+
+Step 2: create a buffer object and send the filter to it         
+```
+   GLuint buffer=0;
+   glGenBuffers(1,&buffer);
+   glBindBuffer(GL_ARRAY_BUFFER,buffer);
+   glBufferData(
+      GL_ARRAY_BUFFER, mesh_grob()->facets.nb(), 
+      filter.data(), GL_STATIC_DRAW
+   );
+   glBindBuffer(GL_ARRAY_BUFFER,0);
+```
+
+Step 3: create a texture and attach the buffer object to it
+(texture buffer).
+```         
+   GLuint texture=0;
+   glGenTextures(1,&texture);
+   glActiveTexture(
+       GL_TEXTURE0 + GLUP_TEXTURE_PRIMITIVE_FILTERING_UNIT
+   );
+   glBindTexture(GL_TEXTURE_BUFFER, texture);
+   glTexBuffer(GL_TEXTURE_BUFFER, GL_R8, buffer);
+```
+
+Step 4: Display the surface with primitive filtering
+```
+   glupEnable(GLUP_PRIMITIVE_FILTERING);
+   gfx_.draw_surface();
+   glupDisable(GLUP_PRIMITIVE_FILTERING);
+```
+
+Step 5: Cleanup
+```         
+   glDeleteTextures(1,&texture);                
+   glDeleteBuffers(1,&buffer);
+```
