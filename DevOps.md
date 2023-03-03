@@ -61,14 +61,18 @@ $ cd build/xxxx
 $ make -j 4
 ```
 
-2. get test data
+2. install robotframework
 ```
 $ pip3 install robotframework
+```
+
+3. get test data
+```
 $ cd geogram/tests
 $ git clone https://github.com/BrunoLevy/geogram.data.git .)
 ```
 
-3. run the tests
+4. run the tests
 ```
 $ ./build/xxxx/tests/runpybot.sh --include=TESTCATEGORY tests/
 ```
@@ -98,7 +102,7 @@ Things to do when creating a new release
 3. create the release [(see howto)](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
 4. run [release workflow](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
 5. run [doxygen workflow](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
-6. in `CMakeLists.txt`, increment version number and `set(VORPALINE_VERSION_RC TRUE)`
+6. run [emscripten workflow](https://github.com/BrunoLevy/geogram/actions/workflows/emscripten.yml) (generates online demo)
 7. For each PSM, update sources, and create new version
 8. Graphite:
 ```
@@ -110,3 +114,4 @@ Things to do when creating a new release
  $ git commit -a
  $ git push
 ```
+9. in `CMakeLists.txt`, increment version number and `set(VORPALINE_VERSION_RC TRUE)`
