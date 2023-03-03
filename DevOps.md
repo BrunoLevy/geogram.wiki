@@ -81,7 +81,15 @@ passed to `runpybot.sh`:
 - --with-callgrind
 - --with-gcov
   
-(the same `--with-xxx` option needs to be passed before to `configure.sh`).
+The same `--with-xxx=1` option needs to be passed before to `configure.sh`. Note the `=1` (without it it does not work,
+`configure.sh` tests for its presence).
+
+To use ASan (address sanitizer):
+```
+./configure.sh Linux64-gcc-dynamic --with-asan=1
+(cd build/Linux64-gcc-dynamic-Debug; make -j 4)
+./build/Linux64-gcc-dynamic-Release/tests/runpybot.sh --with-asan --include=smoke tests/
+```
 
 Things to do when creating a new release
 ----------------------------------------
