@@ -6,6 +6,7 @@ _To add a ref to your own project or publication, send me an email or pull reque
 Projects and softwares 
 ----------------------
 
+
 - [PIXEL Inria project team](https://pixel.inria.fr/)
 
 - [PIXEL - Total Energies](https://www.inria.fr/fr/total-energies-industrie-simulation)
@@ -20,6 +21,8 @@ Projects and softwares
 
 - [Geode solutions](https://geode-solutions.com/) and [OpenGeode](https://github.com/Geode-solutions/OpenGeode):
    tackling next generation of modelling challenges using advanced meshing
+
+- [PyMesh](https://github.com/PyMesh/PyMesh)
 
 - [OVITO](https://www.ovito.org/): Open Visualization Tool for atomistic and other particle models
 

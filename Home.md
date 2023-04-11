@@ -4,7 +4,7 @@
 
 Geogram is a programming library with geometric algorithms. It has
 geometry-processing functionalities (reconstruction, parameterization,
-remeshing, ...). It also has lower-level algorithm (Delaunay/Voronoi,
+remeshing, boolean operations...). It also has lower-level algorithm (Delaunay/Voronoi,
 geometric search, solving linear systems...). See the list of mini-tutorials
 [below](https://github.com/BrunoLevy/geogram/wiki#mini-tutorials-and-example-programs).
 

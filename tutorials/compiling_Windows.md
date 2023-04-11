@@ -26,3 +26,7 @@ To get latest version of submodules, in a terminal
 ```
    git submodule update --recursive --remote
 ```   
+
+To compile additional [exploragram](https://github.com/BrunoLevy/exploragram) library:
+
+clone "https://github.com/BrunoLevy/exploragram.git" in `geogram/src/lib/`, then reconfigure and make
