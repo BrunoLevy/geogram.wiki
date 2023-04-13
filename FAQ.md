@@ -12,6 +12,7 @@ There exists other libraries for geometric computing / geometry processing, such
 - [OpenVolumeMesh](https://www.graphics.rwth-aachen.de/software/openvolumemesh/)
 - [PMPLib](http://www.pmp-library.org/)
 - [VCGLib](https://github.com/cnr-isti-vclab/vcglib)
+- [Ultimaille](https://github.com/ssloy/ultimaille)
 
 It is difficult to compare different "swiss army knives" that have a
 completely different set of blades.  The specificity of Geogram as
