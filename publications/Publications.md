@@ -3,9 +3,15 @@
 _To add a ref to your own project or publication, send me an email or pull request_
 
 
-Projects and softwares 
-----------------------
+Projects, softwares, companies using geogram
+--------------------------------------------
 
+- [Nervous Systems](https://n-e-r-v-o-u-s.com/): Generative Design Studio
+
+- [Gibbon](https://www.gibboncode.org/): The Geometry and Image-Based Bioengineering add-On
+
+- [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company. TESSAEL is a laureate of I-Lab 2022
+   (highly selective french competition for innovative startups).
 
 - [PIXEL Inria project team](https://pixel.inria.fr/)
 
@@ -13,9 +19,6 @@ Projects and softwares
 
 - EXPLORAGRAM - geometry for computational physics (Inria AeX grant) 
    [Result featured in Physics Magazine](https://physics.aps.org/articles/v15/75)
-
-- [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company. TESSAEL is a laureate of I-Lab 2022
-   (highly selective french competition for innovative startups).
 
 - [RINGMESH](http://ringmesh.org/): C++ open-source platform for manipulating meshes of geological models
 
