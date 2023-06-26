@@ -108,7 +108,7 @@ Things to do when creating a new release
 ```
  $ git clone https://github.com/BrunoLevy/GraphiteThree.git
  $ cd geogram
- $ git checkout va.b.c
+ $ git pull origin main
  $ cd ..
  $ git add geogram
  $ git commit -a
