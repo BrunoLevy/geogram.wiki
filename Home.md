@@ -1,6 +1,6 @@
 # Geogram documentation
 
-[[https://github.com/BrunoLevy/geogram/wiki/geogram_banner.gif]]
+[[https://github.com/BrunoLevy/geogram/wiki/geogram_banner_2023.png]]
 
 Geogram is a programming library with geometric algorithms. It has
 geometry-processing functionalities (reconstruction, parameterization,
@@ -37,6 +37,8 @@ Programmer's reference manual
 
 Mini tutorials and example programs
 -----------------------------------
+
+[[https://github.com/BrunoLevy/geogram/wiki/geogram_banner.gif]]
 
   - User documentation
      - [Vorpaview mesh viewer](Vorpaview)
