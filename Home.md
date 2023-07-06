@@ -8,6 +8,9 @@ remeshing, boolean operations...). It also has lower-level algorithm (Delaunay/V
 geometric search, solving linear systems...). See the list of mini-tutorials
 [below](https://github.com/BrunoLevy/geogram/wiki#mini-tutorials-and-example-programs).
 
+Geogram received the [Symposium on Geometry Processing Software Award](http://awards.geometryprocessing.org/)
+in 2023.
+
 Geogram contains the main results in Geometry Processing from the former
 ALICE Inria project, that is, more than [30 research articles](Publications) 
 published in ACM SIGGRAPH, ACM Transactions on Graphics, Symposium on Geometry 
