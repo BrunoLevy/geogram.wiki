@@ -24,6 +24,7 @@ Compiling
   - [Instructions for Linux](compiling_Linux)
   - [Instructions for Windows](compiling_Windows)
   - [Instructions for OS/X](compiling_MacOS)
+  - [Instructions for Android](https://github.com/BrunoLevy/geogram.android#geogramandroid)  
   - [Instructions for MingW/plain Makefile](compiling_Makefile)
   - [Instructions for Emscripten](compiling_Emscripten)
 
