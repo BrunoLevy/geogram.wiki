@@ -8,7 +8,12 @@ Prerequisites
 
 On a Debian system, dependancies can be installed as follows:
 ```
-$ sudo apt-get install cmake build-essential libX11-dev libxcb1-dev libxau-dev libxdmcp-dev 
+$ sudo apt-get install cmake build-essential libx11-dev libxcb1-dev libxau-dev libxdmcp-dev 
+```
+
+You may need also (thank you @rflamary):
+```
+$ sudo apt-get install libxi-dev libxcursor-dev libxinerama-dev libxrandr-dev
 ```
 
 Quick compilation guide
