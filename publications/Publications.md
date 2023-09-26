@@ -47,7 +47,7 @@ Projects, softwares, companies using geogram
 
 - VORPALINE: next-generation 3D meshing [ERC PoC 334829](https://cordis.europa.eu/project/id/334829)
 
-- [ALICE Inria project team](http://alice.loria.fr/) (2004-2018)
+- [ALICE Inria project team](https://brunolevy.github.io/ARCHIVES/) (2004-2018)
 
 
 Publications
