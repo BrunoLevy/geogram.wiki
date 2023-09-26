@@ -53,8 +53,25 @@ Projects, softwares, companies using geogram
 Publications
 ------------
 
+2023
+----
+
+- _Joint UV Optimization and Texture Baking_, J. Knodt, Z. Pan, K. Wu and X. Gao, [ACM Transactions on Graphics](https://doi.org/10.1145/3617683)
+
+- _VOLMAP: a Large Scale Benchmark for Volume Mappings to Simple Base Domains_, G. Cherchi and M. Livesu, [Computer Graphics Forum]( https://doi.org/10.1111/cgf.14915)
+
+- _Isotropic Point Cloud Meshing using unit Spheres (IPCMS)_, H. Lipschutz, U. Reitebuch, K. Polthier, M. Skrodzki [arXiv](https://arxiv.org/abs/2305.07570)
+
+- _A survey of Indicators for Mesh Qualitu Assessment_, T. Sorgente, S. Biasotti, G. Manzini, M. Spagnuolo, [Computer Graphics Forum](https://doi.org/10.1111/cgf.14779)
+
+- _PowerRTF: Power Diagram based Restricted Tangent Face for Surface Remeshing_, Yuyou Yao, Jingjing Liu, Yue Fei, Wenming Wu, Gaofeng Zhang, Dong-Ming Yan, Liping Zheng, [Computer Graphics Forum](https://doi.org/10.1111/cgf.14897)
+
+- _Accelerating surface remeshing through GPU-based computation of the restricted tangent face_, Y. Yao, J. Liu, W. Wu, G. Zhang, B. Xu, L. Zheng, [Computer Aided Geometric Design](https://doi.org/10.1016/j.cagd.2023.102216)
+
 2022
 ----
+
+- _Fast and Exact Root Parity for Continuous Collision Detection_, B. Wang, Z. Ferguson, X. Jiang, M. Attene, D. Panozzo, T. Schneider, [Computer Graphics Forum](https://doi.org/10.1111/cgf.14479)
 
 - _Symmetrized semi-discrete optimal transport_, Agathe Herrou, Bruno Lévy, Vincent Nivoliers, Nicolas Bonneel, Julie Digne,
 [arXiv](https://arxiv.org/abs/2206.04529)
@@ -73,6 +90,11 @@ Publications
 - _Hex-Mesh Generation and Processing: a Survey_, Nico Pietroni, Marcel Campen, Alla Sheffer, Gianmarco Cherchi, David Bommes, Xifeng Gao,
     Riccardo Scateni, Franck Ledoux, Jean-François Remacle and Marco Livesu [ACM Trans. on Graphics](https://dl.acm.org/doi/abs/10.1145/3554920)
 
+- _Polyhedron kernel computation using a geometric approach_; T. Sorgente, S. Biasotti, M. Spaguolo, [Computers and Graphics](https://doi.org/10.1016/j.cag.2022.05.001)
+
+- _Analysis and Generation of Quality Polytopal Meshes with Applications to the Virtual Element Method_, S. Tommaso, [PhD thesis](https://diglib.eg.org/handle/10.2312/2633258)
+
+
 2021
 ----
 - _Accurate Baryon Acoustic Oscillations reconstruction via semi-discrete optimal transport_, Sebastian v. Hausseger, Bruno Lévy and Roya Mohayaee [arXiv](https://arxiv.org/abs/2110.08868)
@@ -81,13 +103,24 @@ Publications
 
 - _Stable and eﬀicient differential estimators on oriented point clouds_, Thibault Lejemble, David Coeurjolly, Loic Barthe, Nicolas Mellado, [Symposium on Geometry Processing](https://onlinelibrary.wiley.com/doi/10.1111/cgf.14368)
 
+- _A robust solver for elliptic PDEs in 3D complex geometries_, M.J. Morse, A. Rahimian, D. Zorin, [Journal of Computational Physics](https://doi.org/10.1016/j.jcp.2021.110511)
+
+- _AliceVision Meshroom: An open-source 3D reconstruction pipeline_, C. Griwords, S. Gasparini, L. Calvet, P. Gurdjos, F. Castan, B. Maujean, G. De Lillo, Y. Lanthoni, [MMSys ACM Multimedia Systems Conference](https://doi.org/10.1145/3458305.3478443)
+
 2020
 ----
+
+- _Exact and efficient polyhedral envelope containment chack_, B. Wang, T. Schneider, Y. Hu, M. Attene, D. Panozzo, [ACM Transactions on Graphics](https://doi.org/10.1145/3386569.3392426)
+
 - _A fast semi-discrete optimal transport algorithm for a unique reconstruction of the early Universe_, Bruno Lévy, Roya Mohayaee and Sebastian von Hausegger, [Monthly Notices of the Royal Astronomical Society](https://academic.oup.com/mnras/article-abstract/506/1/1165/6300452), [arXiv](https://arxiv.org/abs/2012.09074)
 
 - _Fast Tetrahedral Meshing in the Wild_, Yixin Hu, Teseo Schneider, Bolun Wang, Denis Zorin, Daniele Panozzo, [ACM Transactions on Graphics](https://dl.acm.org/doi/abs/10.1145/3386569.3392385)
 
 - _Bijective Projection in a Shell_, Zhongsi Jiang, Teseo Schneider, Denis Zorin, Daniele Panozzo, [ACM Transactions on Graphics](https://dl.acm.org/doi/abs/10.1145/3414685.3417769)
+
+- _Leveraging photogrammetric mesh models for aerial-ground feature point matching toward integrated 3D reconstruction_, Q. Zhu, Z. Wang, H. Hu, L. Xie, X. Ge, Y. Zhang, [ISPRS Journal of Photogrammetry and Remote Sensing](https://doi.org/10.1016/j.isprsjprs.2020.05.024)
+
+- _Parallel tetrahedral mesh generation_, C. Marot, [Ph.D. thesis](https://dial.uclouvain.be/pr/boreal/object/boreal%3A240626/datastream/PDF_01/view)
 
 2019
 ----
@@ -101,6 +134,13 @@ resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Ai
 
 2018
 ----
+
+- _Instant transport maps on 2D grids_, G. Nader and G. Guennebaud, [ACM Transactions on Graphics](https://doi.org/10.1145/3272127.3275091)
+
+- _Development of BGS Groundhog software with GTK for use in hydrogeological investigations and
+environmental monitoring in Finland_, B. Wood, N. Putkinen, 4th meeting of the European 3D Geomodelling community [proceedings](https://www.pgi.gov.pl/en/dokumenty-przegladarka/aktualnosci-2018/5705-3d-workshop-orleans-abstract1/file.html#page=32)
+
+- _Validating novel boundary conditions for three-dimensional mechanics-based restoration: An extensional sandbox model example_, B.P. Chauvin, P.J. Lovely, J. M. Stockmeyer, A. Plesch, G. Caumon, J.H. Shaw, [AAPG Bulletin](https://doi.org/10.1306/0504171620817154)
 
 - _Robust Tetrahedral Meshing in the Wild_, Yixin Hu, Qingnan Zhou, Xifeng Gao, Alec Jacobson, Denis Zorin, Daniele Panozzo,
   [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/3197517.3201353)
@@ -128,6 +168,8 @@ resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Ai
 - _Hexahedral-dominant meshing_, Dmitry Sokolov, Nicolas Ray, Lionel Untereiner, Bruno Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/2930662), [HAL](https://hal.inria.fr/hal-01397846/)
 
 - _Restricting Voronoi diagrams to meshes using corner validation_, M. Sainlot, Vincent Nivolliers and Dominique Attali, [Symposium on Geometry Processing](https://dl.acm.org/doi/10.1111/cgf.13247)
+
+- _Applicability of the mechanics-based restoration: Boundary conditions, fault network and comparison with a geometrical method__, B. Chauvin, [Ph.D. thesis](https://theses.hal.science/tel-01774241/)
 
 2016
 ----
