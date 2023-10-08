@@ -72,3 +72,8 @@ How does it compare to other geometry-processing libraries ?
 ------------------------------------------------------------
 
 See [FAQ](FAQ)
+
+Data
+----
+
+[Links to 3D shapes repositories](https://github.com/BrunoLevy/GraphiteThree/wiki/Data)
