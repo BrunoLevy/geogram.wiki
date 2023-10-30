@@ -38,6 +38,19 @@ has intersections:
   $ vorpalite profile=tet inputfilename outputfilename
 ```
 
+Internally, it uses the following functions:
+
+- [`mesh_repair(M, MESH_REPAIR_DEFAULT, epsilon);`](https://brunolevy.github.io/geogram/namespaceGEO.html#af10149ff831242b94bf3c92ac233111a)
+- [`fill_holes(M, max_hole_area);`](https://brunolevy.github.io/geogram/namespaceGEO.html#a0267003812ef890addfcc5d7846bdd99)
+- [`MeshSurfaceIntersection intersection(M);`](https://brunolevy.github.io/geogram/classGEO_1_1MeshSurfaceIntersection.html)
+- [`intersection.intersect();`](https://brunolevy.github.io/geogram/classGEO_1_1MeshSurfaceIntersection.html#a041c42f490a79c28e307aed5c07d02af)
+- [`intersection.remove_internal_shells();`]()https://brunolevy.github.io/geogram/classGEO_1_1MeshSurfaceIntersection.html
+- [`mesh_repair(M, MESH_REPAIR_DEFAULT, epsilon);`](https://brunolevy.github.io/geogram/namespaceGEO.html#af10149ff831242b94bf3c92ac233111a)
+
+They are called iteratively until no intersection is found. This is needed for two reasons:
+- geogram does not have (yet) a snap-rounding algorithm that ensures that the exact points snapped to double precision do not yield additional intersections.
+- tetgen sometimes moves the points and generates additional intersections
+
 
 The optional `geogramplus` expansion package
 --------------------------------------------
