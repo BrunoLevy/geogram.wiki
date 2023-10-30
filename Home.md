@@ -52,6 +52,7 @@ Mini tutorials and example programs
      - [2D Delaunay triangulations](Delaunay2D)
      - [3D Delaunay triangulations](Delaunay3D)
      - [Mesh data structure](Mesh)
+     - [Intersections and boolean operations](BooleanOps)
      - [Raytracing, Ambient Occlusion and AABBs](Raytrace)
      - [Manifold Harmonics](ManifoldHarmonics)
   - Technicalities
