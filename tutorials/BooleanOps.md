@@ -25,7 +25,12 @@ Tetrahedral meshing with intersecting surfaces
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/intersect_tetmesh.png]]
 
 The surface mesh intersection algorithm can also be used to tetrahedralize the interior
-of a collection of intersecting closed meshes. The figure shows (from left to right):
+of a collection of intersecting closed meshes. This operation is a bit different from
+the classical boolean operations, since one can optimize how to detect and discard internal
+boundary (in contrast with boolean operations that require a more complicated classification
+for all the triangles).
+
+The figure shows (from left to right):
 - a union of mutually intersecting closed meshes
 - a cross-section, revealing many internal boundaries
 - the computed intersection, with all internal boundaries removed
@@ -50,6 +55,26 @@ Internally, it uses the following functions:
 They are called iteratively until no intersection is found. This is needed for two reasons:
 - geogram does not have (yet) a snap-rounding algorithm that ensures that the exact points snapped to double precision do not yield additional intersections.
 - tetgen sometimes moves the points and generates additional intersections
+
+A simple [intersect](https://github.com/BrunoLevy/geogram/blob/main/src/examples/geogram/intersect/main.cpp) example program is also provided, used as follows:
+
+```
+  $ intersect inputmesh.obj <option1=true|false> .. <optionn=true|false>
+```
+
+It demonstrates
+several options of the [`MeshSurfaceIntersection`](https://brunolevy.github.io/geogram/classGEO_1_1MeshSurfaceIntersection.html) class,
+described below:
+
+| option                        | description                                       | default |
+|-------------------------------|---------------------------------------------------|---------|
+| verbose                       | display lots of messages                          | on      |
+| Delaunay                      | triangulate intersected facets with Delaunay      | on      |
+| detect_intersecting_neighbors | also test neigboring triangles for intersection   | on      |
+| normalize                     | normalize coord in [0,1] before intersection      | on      |
+| remove_internal_shells        | only keep external skin of union                  | off     |
+| dry_run (debug)               | do not store intersection, only compute it        | off     |
+| monster_threshold=nnn (debug) | save facets that have more than nnn intersections | off     |
 
 
 The optional `geogramplus` expansion package
