@@ -102,10 +102,17 @@ intersecting in three directions, generating N^3 intersections. Although it corr
 life, it is a good benchmark to test the robustness of the algorithms._
 
 
+The test base contains also more realistic (though challenging) cases,
+[here](https://github.com/BrunoLevy/geogram.data/tree/main/Intersections),
+like [this one](https://github.com/BrunoLevy/geogram.data/blob/main/Intersections/three_cylinders.obj)
+with many degenerate coplanar triangles:
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/7sins.png]]
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/7sins_tets.png]]
 
+The co-planar regions are coherently triangulated, thanks to the uniqueness of the Delaunay
+triangulation. The key is the implementation of the `in_circle` predicate,
+[here](https://brunolevy.github.io/geogram/namespaceGEO_1_1PCK.html#af76d10bf2a7382d0d6c2a5c285c26926).
 
 
 The optional `geogramplus` expansion package
