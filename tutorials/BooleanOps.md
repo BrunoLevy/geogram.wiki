@@ -111,7 +111,8 @@ with many degenerate coplanar triangles:
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/7sins_tets.png]]
 
 The co-planar regions are coherently triangulated, thanks to the uniqueness of the Delaunay
-triangulation. The key is the implementation of the `in_circle` predicate,
+triangulation. The result can be filled with tetrahedra (in yellow on the second image).
+The key is the implementation of the `in_circle` predicate,
 [here](https://brunolevy.github.io/geogram/namespaceGEO_1_1PCK.html#af76d10bf2a7382d0d6c2a5c285c26926).
 
 
