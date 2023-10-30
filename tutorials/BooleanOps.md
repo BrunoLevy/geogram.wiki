@@ -1,0 +1,54 @@
+# Boolean operations and mesh intersection
+
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/boolean_ops.png]]
+
+
+Boolean operations
+------------------
+
+Geogram has functions to compute accurate intersections between triangulated meshes.
+The [`boolean_op`](https://github.com/BrunoLevy/geogram/blob/main/src/examples/geogram/boolean_operations/main.cpp) demo program
+loads two meshes, applies a boolean operation to them, and saves the result. It is used as follows:
+
+```
+  $ boolean_op operation=union|intersection|difference filename1 filename2 resultfilename
+```
+
+The corresponding functions are implemented in [geogram/mesh/mesh_surface_intersection.h](https://brunolevy.github.io/geogram/mesh__surface__intersection_8h.html)
+- [mesh_union()](https://brunolevy.github.io/geogram/namespaceGEO.html#aa620f919a909c50496afca315ba17905)
+- [mesh_intersection()](https://brunolevy.github.io/geogram/namespaceGEO.html#a5e9bd7ead4bc073fd16b04166b9f8d96)
+- [mesh_difference()](https://brunolevy.github.io/geogram/namespaceGEO.html#ad07349e452fdaad5c82cfbec4a5106c5)
+
+
+The optional `geogramplus` expansion package
+--------------------------------------------
+
+Internally, intersection points are represented using exact arithmetics, either with `expansion_nt` (Shewchuk's arithmetic expansions),
+or with the optional faster `exact_nt` number types implemented in the `geogramplus` expansion package (marketed
+by the [Tessael](https://www.tessael.com/) company).
+
+The `geogramplus` expansion package provides the `exact_nt` number type
+(arbitratry-precision floating point numbers), as well as geometric predicates based on it. It is both much
+faster (10x to 20x) and supports a much larger range of numbers (`expansion_nt`
+underflows or overflows when multiplying small or large numbers, which happens
+often when computing surface intersections):
+
+|         | number type  | speed   | exponent range |
+|---------|--------------|---------|----------------|        
+|geogram  | expansion_nt | 1x      | [-1022,1023]   |
+|geogram+ | exact_nt     | 10x-20x | [-2M, 2M]      |
+
+Provides:
+
+- `exact_nt`: exact floating point number type based on GMP.
+  Supports +,-,*,sign, conversion from double, conversion to `interval_nt`.
+- vector types based on exact_nt: `vec2Ex` (2d), `vec2Ex` (3d),
+  `vec2HEx` (2d homogeneous), `vec3HEx` (3d homogeneous) (through instanciations
+  of `vec2g<>`, `vec3g<>`, `vec2Hg<>`, `vec3Hg<>`)
+- predicates: `orient_2d`, `orient_3d`, `orient_2d_projected`, `incircle_2d_SOS`
+  with airthmetic filters
+  
+
+
+
+
