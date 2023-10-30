@@ -81,9 +81,9 @@ Internals
 ---------
 
 The algorithm is implemented in [MeshSurfaceIntersection::intersect()](https://github.com/BrunoLevy/geogram/blob/36e731790cf9a1c369cd94f9fc59ec1bd400bd50/src/lib/geogram/mesh/mesh_surface_intersection.cpp#L185). It has the following steps:
-- 1. compute the list of candidate triangles, using an [AABB tree](https://brunolevy.github.io/geogram/classGEO_1_1MeshFacetsAABB.html). See also [tutorial on AABBs](Raytrace)
-- 2. compute the exact intersections between each pair of candidate triangles, see [geogram/triangle_intersection.h](https://brunolevy.github.io/geogram/triangle__intersection_8h.html)
-- 3. re-triangulate the triangles that have intersections. This uses [MeshInTriangle](https://brunolevy.github.io/geogram/classGEO_1_1MeshInTriangle.html), a subclass of
+1. compute the list of candidate triangles, using an [AABB tree](https://brunolevy.github.io/geogram/classGEO_1_1MeshFacetsAABB.html). See also [tutorial on AABBs](Raytrace)
+2. compute the exact intersections between each pair of candidate triangles, see [geogram/triangle_intersection.h](https://brunolevy.github.io/geogram/triangle__intersection_8h.html)
+3. re-triangulate the triangles that have intersections. This uses [MeshInTriangle](https://brunolevy.github.io/geogram/classGEO_1_1MeshInTriangle.html), a subclass of
 the [Constrained 2D Delaunay class](https://brunolevy.github.io/geogram/CDT__2d_8h.html) that creates the new vertices in exact precision and that uses [special predicates](https://brunolevy.github.io/geogram/exact__geometry_8h.html)
 
 
