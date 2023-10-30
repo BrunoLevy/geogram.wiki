@@ -92,8 +92,8 @@ the [Constrained 2D Delaunay class](https://brunolevy.github.io/geogram/CDT__2d_
 Robustness
 ----------
 
-[[https://github.com/BrunoLevy/geogram/wiki/tutorials/zoom_on_monder.gif]]
-[[https://github.com/BrunoLevy/geogram/wiki/tutorials/DeatTriangleZoom.gif]]
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/zoom_on_monster.gif]]
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/DeathTriangleZoom.gif]]
 
 
 
