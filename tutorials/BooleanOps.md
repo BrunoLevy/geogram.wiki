@@ -86,6 +86,8 @@ The algorithm is implemented in [MeshSurfaceIntersection::intersect()](https://g
 3. re-triangulate the triangles that have intersections. This uses [MeshInTriangle](https://brunolevy.github.io/geogram/classGEO_1_1MeshInTriangle.html), a subclass of
 the [Constrained 2D Delaunay class](https://brunolevy.github.io/geogram/CDT__2d_8h.html) that creates the new vertices in exact precision and that uses [special predicates](https://brunolevy.github.io/geogram/exact__geometry_8h.html)
 
+Internally, this uses `vec2E`, `vec3E` (vectors with arbitrary-precision coordinates stored as `expansion_nt`), and `vec2HE`, `vec3HE` (same thing in homogeneous coordinates, which makes it possible to divide coordinates without dividing (one multiplies the homogeneous factor `w` instead).
+
 
 The optional `geogramplus` expansion package
 --------------------------------------------
