@@ -103,6 +103,10 @@ life, it is a good benchmark to test the robustness of the algorithms._
 
 
 
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/7sins.png]]
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/7sins_tets.png]]
+
+
 
 The optional `geogramplus` expansion package
 --------------------------------------------
