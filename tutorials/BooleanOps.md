@@ -91,9 +91,16 @@ the [Constrained 2D Delaunay class](https://brunolevy.github.io/geogram/CDT__2d_
 
 Robustness
 ----------
+Some meshes, like [this one](https://ten-thousand-models.appspot.com/results.html?q=id%3A%3A996816)
+from [Thingi10K](https://ten-thousand-models.appspot.com/) have a huge number degenerate intersections.
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/zoom_on_monster.gif]]
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/DeathTriangleZoom.gif]]
+
+_This specific mesh is a bit special, it has dramatic modeling errors that created a 3D array of triangles
+intersecting in three directions, generating N^3 intersections. Although it corresponds to nothing in real
+life, it is a good benchmark to test the robustness of the algorithms._
+
 
 
 
