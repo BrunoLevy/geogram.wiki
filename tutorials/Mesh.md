@@ -281,8 +281,10 @@ of the following types can be used: `Numeric::uint8`, `char`, `int`,
 `unsigned int`, `index_t`, `signed_index_t`, `float`, `double`,
 `vec2`, `vec3`.
 
-_advanced_ In addition, arbitrary types can be used (including
-classes that do memory allocation). Before using a new attribute type,
+_advanced_ In addition, user attribute types can be used. But 
+there is a restriction: the user class canot do dynamic allocation, 
+it needs to be a "Plain Ordinary DataType", that is, a class that 
+can be safely copied using `memcpy()`. Before using a new attribute type,
 one needs to declare it (only once, at initialization), using
 `geo_register_attribute_type<type>("name")` (see
 [geogram/common.cpp](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/basic/common.cpp)
