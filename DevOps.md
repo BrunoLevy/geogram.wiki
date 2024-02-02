@@ -99,12 +99,13 @@ Things to do when creating a new release
 ----------------------------------------
 1. in `CMakeLists.txt`, `set(VORPALINE_VERSION_RC FALSE)`, commit, push
 2. check [continuous integration results](https://github.com/BrunoLevy/geogram/actions/workflows/continuous.yml)
-3. create the release [(see howto)](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository), **Choose a tag** dropdown, select **Create a new tag**. Make sure the release was set as the latest release.
-4. run [release workflow](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
-5. run [doxygen workflow](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
-6. run [emscripten workflow](https://github.com/BrunoLevy/geogram/actions/workflows/emscripten.yml) (generates online demo)
-7. For each PSM, update sources, and create new version
-8. Graphite:
+3. check that the PSMs still compile and work
+4. create the release [(see howto)](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository), **Choose a tag** dropdown, select **Create a new tag**. Make sure the release was set as the latest release.
+5. run [release workflow](https://github.com/BrunoLevy/geogram/actions/workflows/make_release.yml) (generates precompiled Linux packages and PSMs)
+6. run [doxygen workflow](https://github.com/BrunoLevy/geogram/actions/workflows/doxygen.yml) (generates programmer's reference manual [here](https://brunolevy.github.io/geogram/))
+7. run [emscripten workflow](https://github.com/BrunoLevy/geogram/actions/workflows/emscripten.yml) (generates online demo)
+8. For each PSM, update sources, and create new version
+9. Graphite:
 ```
  $ git clone https://github.com/BrunoLevy/GraphiteThree.git
  $ cd geogram
