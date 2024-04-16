@@ -81,13 +81,13 @@ is in geogram a script for creating this webpage automatically:
 
 ```
 $ cd build/Emscripten-clang-Release/bin
-$ ../../tools/gen_emscripten_html.sh geobox
+$ ../../../tools/gen_emscripten_html.sh geobox
 ```
 
 Testing an application locally
 ------------------------------
 Unfortunately, you cannot just do `$firefox geobox.html`, because most
-webbrowser do not support directly loading local files (ang `geobox.html`
+webbrowser do not support directly loading local files (and `geobox.html`
 needs to load `geobox.js` that loads in turn `geobox.wasm`).
 In most case you'll need to launch a webserver
 for that ! But python has a builtin one that is easy to start:

@@ -2,9 +2,12 @@
 
 _To add a ref to your own project or publication, send me an email or pull request_
 
-
 Projects, softwares, companies using geogram
 --------------------------------------------
+
+- COSMOGRAM - Inria Action Exploratoire
+
+- [Rust wrapper for Geogram predicates](https://crates.io/crates/geogram_predicates)
 
 - [Nervous Systems](https://n-e-r-v-o-u-s.com/): Generative Design Studio
 
@@ -53,8 +56,19 @@ Projects, softwares, companies using geogram
 Publications
 ------------
 
+2024
+----
+
+- _Monge-Ampère gravity: from the large deviation principle to cosmological simulations through optimal transport_,
+   B. Lévy, Y. Brenier, R. Mohayaee, [arXiv](https://arxiv.org/abs/2404.07697)
+
+- _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, [arXiv](https://arxiv.org/abs/2403.11951)
+
 2023
 ----
+
+- _Optimal Transport Reconstruction of Biased Tracers in Redshift Space_, F. Nikakhtar, N. Padmanabhan, B. Lévy, R. K. Sheth, R. Mohayaee,
+[Physical Review D](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.108.083534), [arXiv](https://arxiv.org/abs/2307.03671)
 
 - _Joint UV Optimization and Texture Baking_, J. Knodt, Z. Pan, K. Wu and X. Gao, [ACM Transactions on Graphics](https://doi.org/10.1145/3617683)
 
