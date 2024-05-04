@@ -64,6 +64,8 @@ Publications
 
 - _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, [arXiv](https://arxiv.org/abs/2403.11951)
 
+- _Differentiable Voronoi Diagrams for Simulation of Cell-Based Mechanical Systems_, L. Numerow, Y. Li, S. Coros, B. Thomaszewski, ACM Trans. Graph. (SIGGRAPH 2024) [arXiv](https://arxiv.org/abs/2404.18629)
+
 2023
 ----
 
