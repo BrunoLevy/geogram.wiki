@@ -16,8 +16,8 @@ You may need also (thank you @rflamary):
 $ sudo apt-get install libxi-dev libxcursor-dev libxinerama-dev libxrandr-dev
 ```
 
-Quick compilation guide
------------------------
+Quick compilation guide (x86 Linux)
+-----------------------------------
 ```
 $ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
 $ cd geogram
@@ -28,6 +28,34 @@ $ make -j 8
 
 This will compile the geogram library as well as demo programs. Demo
 programs are generated in the `bin/` subdirectory.
+
+
+Quick compilation guide (non-x86 Linux with gcc, e.g. riscV)
+------------------------------------------------------------
+```
+$ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
+$ cd geogram
+$ ./configure.sh Linux64-nonx86-gcc-dynamic
+$ cd Build/Linux64-nonx86-gcc-dynamic-Release
+$ make -j 8
+```
+
+This will compile the geogram library as well as demo programs. Demo
+programs are generated in the `bin/` subdirectory.
+
+Quick compilation guide (non-x86 Linux with clang, e.g. riscV)
+--------------------------------------------------------------
+```
+$ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
+$ cd geogram
+$ ./configure.sh Linux64-nonx86-clang-dynamic
+$ cd Build/Linux64-nonx86-clang-dynamic-Release
+$ make -j 8
+```
+
+This will compile the geogram library as well as demo programs. Demo
+programs are generated in the `bin/` subdirectory.
+
 
 Additional information
 ----------------------
