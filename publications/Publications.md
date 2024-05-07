@@ -64,6 +64,10 @@ Publications
 
 - _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, [arXiv](https://arxiv.org/abs/2403.11951)
 
+- _Interval Shading: using Mesh Shaders to generate shading intervals for volume rendering_, T. Tricard, [HAL](https://hal.science/hal-04561269/)
+
+- _MATTopo: Topology-preserving Medial Axis Transform with Restricted Power Diagram_, N. Wang, H. Huang, S. Song, B. Wang, W. Wang, X. Guo, [arXiv](https://arxiv.org/pdf/2403.18761)
+
 - _Differentiable Voronoi Diagrams for Simulation of Cell-Based Mechanical Systems_, L. Numerow, Y. Li, S. Coros, B. Thomaszewski, ACM Trans. Graph. (SIGGRAPH 2024) [arXiv](https://arxiv.org/abs/2404.18629)
 
 2023
@@ -186,6 +190,8 @@ environmental monitoring in Finland_, B. Wood, N. Putkinen, 4th meeting of the E
 - _Restricting Voronoi diagrams to meshes using corner validation_, M. Sainlot, Vincent Nivolliers and Dominique Attali, [Symposium on Geometry Processing](https://dl.acm.org/doi/10.1111/cgf.13247)
 
 - _Applicability of the mechanics-based restoration: Boundary conditions, fault network and comparison with a geometrical method__, B. Chauvin, [Ph.D. thesis](https://theses.hal.science/tel-01774241/)
+
+- _A novel surface remeshing scheme via radial basis functions and higher dimensional embedding_, F. Dassi, P. Farrel, H. Si, [SIAM J. of Scientific Computing](https://epubs.siam.org/doi/epdf/10.1137/16M1077015)
 
 2016
 ----
