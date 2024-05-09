@@ -22,7 +22,7 @@ Quick compilation guide (x86 Linux)
 $ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
 $ cd geogram
 $ ./configure.sh
-$ cd Build/Linux64-gcc-dynamic-Release
+$ cd build/Linux64-gcc-dynamic-Release
 $ make -j 8
 ```
 
@@ -36,7 +36,7 @@ Quick compilation guide (non-x86 Linux with gcc, e.g. riscV)
 $ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
 $ cd geogram
 $ ./configure.sh Linux64-nonx86-gcc-dynamic
-$ cd Build/Linux64-nonx86-gcc-dynamic-Release
+$ cd build/Linux64-nonx86-gcc-dynamic-Release
 $ make -j 8
 ```
 
@@ -49,7 +49,7 @@ Quick compilation guide (non-x86 Linux with clang, e.g. riscV)
 $ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
 $ cd geogram
 $ ./configure.sh Linux64-nonx86-clang-dynamic
-$ cd Build/Linux64-nonx86-clang-dynamic-Release
+$ cd build/Linux64-nonx86-clang-dynamic-Release
 $ make -j 8
 ```
 

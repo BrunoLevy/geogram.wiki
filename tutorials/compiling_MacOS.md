@@ -11,7 +11,7 @@ Quick compilation guide
 $ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
 $ cd geogram
 $ ./configure.sh
-$ cd Build/Darwin-clang-dynamic-Release
+$ cd build/Darwin-clang-dynamic-Release
 $ make -j 8
 ```
 
