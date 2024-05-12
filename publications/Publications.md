@@ -62,7 +62,7 @@ Publications
 - _Monge-Ampère gravity: from the large deviation principle to cosmological simulations through optimal transport_,
    B. Lévy, Y. Brenier, R. Mohayaee, [arXiv](https://arxiv.org/abs/2404.07697)
 
-- _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, [arXiv](https://arxiv.org/abs/2403.11951)
+- _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, Physical Review D, [arXiv](https://arxiv.org/abs/2403.11951)
 
 - _Interval Shading: using Mesh Shaders to generate shading intervals for volume rendering_, T. Tricard, [HAL](https://hal.science/hal-04561269/)
 
