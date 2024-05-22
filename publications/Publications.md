@@ -59,6 +59,8 @@ Publications
 2024
 ----
 
+- _Exact predicates, exact constructions and combinatorics for mesh CSG_, B. Lévy, [arXiv](https://arxiv.org/abs/2405.12949)
+
 - _Monge-Ampère gravity: from the large deviation principle to cosmological simulations through optimal transport_,
    B. Lévy, Y. Brenier, R. Mohayaee, [arXiv](https://arxiv.org/abs/2404.07697)
 
