@@ -7,6 +7,8 @@ Projects, softwares, companies using geogram
 
 - COSMOGRAM - Inria Action Exploratoire
 
+- [Julia wrapper for Geogram](https://github.com/COMODO-research/Geogram.jl)
+
 - [Rust wrapper for Geogram predicates](https://crates.io/crates/geogram_predicates)
 
 - [Nervous Systems](https://n-e-r-v-o-u-s.com/): Generative Design Studio
