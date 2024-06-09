@@ -15,6 +15,8 @@ Projects, softwares, companies using geogram
 
 - [Gibbon](https://www.gibboncode.org/): The Geometry and Image-Based Bioengineering add-On
 
+- [Point Cloud Utils](https://github.com/fwilliams/point-cloud-utils): Python package for processing and manipulating 3D point clouds and meshes
+
 - [GeO2](https://www.tessael.com/): Geologic meshing tool by the TESSAEL company. TESSAEL is a laureate of I-Lab 2022
    (highly selective french competition for innovative startups).
 
