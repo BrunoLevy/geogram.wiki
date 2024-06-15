@@ -135,6 +135,8 @@ where `outputfilename` is in one of the formats supported by Geogram (`.obj`, `.
 filename is specified, then the default is `out.meshb`. If OpenSCAD is installed in the system, one can directly call
 `compute_CSG` with a `.scad` file (then `compute_CSG` calls OpenSCAD to convert it into the `.csg` format).
 
+You can find example OpenSCAD files [here](https://github.com/BrunoLevy/thingiCSG). Some of them are used by the geogram testsuite.
+
 
 Programatically, one can compile a CSG file as follows:
 
