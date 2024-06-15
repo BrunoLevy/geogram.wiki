@@ -12,7 +12,11 @@ combine them. OpenSCAD supports two file formats:
 - `.csg`, which is a file format with only a CSG tree (primitives, transforms and boolean operations).
 
 Geogram's CSGBuilder follows (as closely as possible) OpenSCAD's `.csg` file format. The example program
-[src/examples/geogram/compute_CSG](https://github.com/BrunoLevy/geogram/blob/main/src/examples/geogram/compute_CSG/main.cpp) has four examples ported from OpenSCAD:
+[src/examples/geogram/compute_CSG](https://github.com/BrunoLevy/geogram/blob/main/src/examples/geogram/compute_CSG/main.cpp) has four examples ported from OpenSCAD.
+
+The `CSGBuilder` manipulates `CSGMesh`es. A `CSGMesh` is a geogram Mesh plus some additional information used by the CSGBuilder bookkeeping (bounding box, caching...). The type `CSGMesh_var` corresponds to a smart pointer to a `CSGMesh` (does memory management for you).
+
+[[openscad_examples_1234png]]
 
 
 ```c++
@@ -37,6 +41,8 @@ Geogram's CSGBuilder follows (as closely as possible) OpenSCAD's `.csg` file for
     }
 
 ```
+
+
 
 
 ```c++
