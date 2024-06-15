@@ -11,8 +11,96 @@ combine them. OpenSCAD supports two file formats:
 - `.scad`, which is its native file format, with all the constructs of the programming language (for loops, conditional statements, functions, modules ...)
 - `.csg`, which is a file format with only a CSG tree (primitives, transforms and boolean operations).
 
-Geogram's CSGBuilder follows (as closely as possible) OpenSCAD's `.csg` file format.
+Geogram's CSGBuilder follows (as closely as possible) OpenSCAD's `.csg` file format. The example program
+[src/examples/geogram/compute_CSG](https://github.com/BrunoLevy/geogram/blob/main/src/examples/geogram/compute_CSG/main.cpp) has four examples ported from OpenSCAD:
 
+
+```c++
+    GEO::CSGMesh_var example001() {
+        using namespace GEO;
+        CSGBuilder B;
+        return B.difference({
+                B.sphere(25.0),
+                B.multmatrix(
+                    {{1, 0, 0, 0}, {0, 1, 0, 0}, {0, 0, 1, 0}, {0, 0, 0, 1}},
+                    { B.cylinder(62.5, 12.5, 12.5) }
+                ),
+                B.multmatrix(
+                    {{1, 0, 0, 0}, {0, 0, -1, 0}, {0, 1, 0, 0}, {0, 0, 0, 1}},
+                    { B.cylinder(62.5, 12.5, 12.5) }
+                ),
+                B.multmatrix(
+                    {{0, 0, 1, 0}, {0, 1, 0, 0}, {-1, 0, 0, 0}, {0, 0, 0, 1}},
+                    { B.cylinder(62.5, 12.5, 12.5) }
+                )
+            });
+    }
+
+```
+
+
+```c++
+    GEO::CSGMesh_var example002() {
+        using namespace GEO;
+        CSGBuilder B;
+        return B.intersection({
+                B.difference({
+                        B.union_instr({
+                                B.cube({30,30,30}),
+                                B.multmatrix(
+                                    {{1, 0, 0,  0},
+                                     {0, 1, 0,  0},
+                                     {0, 0, 1, -25},
+                                     {0, 0, 0, 1}},
+                                    {B.cube({15,15,40})}
+                                )
+                            }),
+                        B.union_instr({
+                                B.cube({50,10,10}),
+                                B.cube({10,50,10}),
+                                B.cube({10,10,50})
+                            }),
+                    }),
+                B.multmatrix(
+                    {{1, 0, 0, 0}, {0, 1, 0, 0}, {0, 0, 1, 5}, {0, 0, 0, 1}},
+                    { B.cylinder(50, 20, 5) }
+                )
+            }); 
+    }
+```
+
+
+```c++
+    GEO::CSGMesh_var example003() {
+        using namespace GEO;
+        CSGBuilder B;
+        return B.difference({
+                B.union_instr({
+                        B.cube({30, 30, 30}),
+                        B.cube({40, 15, 15}),
+                        B.cube({15, 40, 15}),
+                        B.cube({15, 15, 40})
+                    }),
+                B.union_instr({
+                        B.cube({50, 10, 10}),
+                        B.cube({10, 50, 10}),
+                        B.cube({10, 10, 50})
+                    })
+            });
+    }
+```
+
+
+```c++
+    GEO::CSGMesh_var example004() {
+        using namespace GEO;
+        CSGBuilder B;
+        return B.difference({
+                B.cube({30,30,30}),
+                B.sphere(20)
+            });
+    }
+```
 
 
 The optional `geogramplus` expansion package
