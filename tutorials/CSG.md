@@ -168,10 +168,7 @@ CSG options
 
 - Simplifying co-planar facets: when computing intersections of objects that have co-planar facets, it is interesting to merge the co-planar facets and re-triangulate them. One can specify a tolerance (in degrees) for the deviation between the normal vectors of facets to merge. See [Builder::set_simplify_coplanar_facets()](https://brunolevy.github.io/geogram/classGEO_1_1CSGBuilder.html#a67c8787c6d6848506b1902c0c560d954)
 
-- Detect intersection in neighboring facets: it is quite unlikely that two triangles that share an edge or a vertex have an interrsection. By default, all intersections are tested, but one can gain a bit of time by skipping the pair of adjacent triangles in intersection tests. See [Builder::set_detect_intersecting_facets()]()
-
-
-
+- Detect intersection in neighboring facets: it is quite unlikely that two triangles that share an edge or a vertex have an interrsection. By default, all intersections are tested, but one can gain a bit of time by skipping the pair of adjacent triangles in intersection tests. See [Builder::set_detect_intersecting_neighbors()](https://brunolevy.github.io/geogram/classGEO_1_1CSGBuilder.html#a6605cff464c88904a3a1f13a3b8fb4b8)
 
 
 The optional `geogramplus` expansion package
