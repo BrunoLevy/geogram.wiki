@@ -2,6 +2,9 @@
 
 [[openscad_examples.png]]
 
+The CSG Builder
+---------------
+
 Geogram's CSG subsystem is implemented in
 [geogram/mesh/mesh_CSG.h](https://brunolevy.github.io/geogram/mesh__CSG_8h.html). The main
 class is the [CSGBuilder](https://brunolevy.github.io/geogram/classGEO_1_1CSGBuilder.html). It applies
@@ -119,6 +122,55 @@ $ compute_CSG example001
 ```
 $ vorpaview out.meshb
 ```
+
+The CSG Compiler
+----------------
+
+Geogram can interpret OpenSCAD's `.csg` files, thanks to the [CSGCompiler](https://brunolevy.github.io/geogram/classGEO_1_1CSGCompiler.html) class. The `CSGCompiler` reads a CSG tree either from a file or for a string, interprets it and generates a mesh.
+One can use the `compute_CSG` example program to interpret `.csg` files:
+```
+$ compute_CSG file.csg outputfilename
+```
+where `outputfilename` is in one of the formats supported by Geogram (`.obj`, `.mesh`, `.meshb`, `.geogram` ...). If no output
+filename is specified, then the default is `out.meshb`. If OpenSCAD is installed in the system, one can directly call
+`compute_CSG` with a `.scad` file (then `compute_CSG` calls OpenSCAD to convert it into the `.csg` format).
+
+
+Programatically, one can compile a CSG file as follows:
+
+```c++
+#include <geogram/mesh/mesh_CSG.h>
+...
+CSGCompiler CSG;
+std::string input_filename = ...;
+CSGMesh_var result = CSG.compile_file(input_filename);
+...
+```
+
+Alternatively, one can compile a CSG tree given as a string, as follows:
+
+```c++
+std::string input_string = ...;
+CSGMesh_var result = CSG.compile_string(input_string);
+```
+
+
+
+CSG options
+-----------
+
+- Delaunay (default) or non-Delaunay: When triangulating intersecting
+  facets, the builder can use a constrained Delaunay triangulation (activated by
+  default), or just a constrained triangulation. Without Delaunay, it can be
+  a bit faster, but then handling of co-planar facets is no longuer guaranteed.
+  It is recommended to keep this option on. See
+  [Builder::set_delaunay()](https://brunolevy.github.io/geogram/classGEO_1_1CSGBuilder.html#a1b09bb65ef5e1abc27228c568ee334b0).
+
+- Simplifying co-planar facets: when computing intersections of objects that have co-planar facets, it is interesting to merge the co-planar facets and re-triangulate them. One can specify a tolerance (in degrees) for the deviation between the normal vectors of facets to merge. See [Builder::set_simplify_coplanar_facets()](https://brunolevy.github.io/geogram/classGEO_1_1CSGBuilder.html#a67c8787c6d6848506b1902c0c560d954)
+
+- Detect intersection in neighboring facets: it is quite unlikely that two triangles that share an edge or a vertex have an interrsection. By default, all intersections are tested, but one can gain a bit of time by skipping the pair of adjacent triangles in intersection tests. See [Builder::set_detect_intersecting_facets()]()
+
+
 
 
 
