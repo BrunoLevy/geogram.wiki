@@ -16,7 +16,7 @@ Geogram's CSGBuilder follows (as closely as possible) OpenSCAD's `.csg` file for
 
 The `CSGBuilder` manipulates `CSGMesh`es. A `CSGMesh` is a geogram Mesh plus some additional information used by the CSGBuilder bookkeeping (bounding box, caching...). The type `CSGMesh_var` corresponds to a smart pointer to a `CSGMesh` (does memory management for you).
 
-[[openscad_examples_1234png]]
+[[openscad_examples_1234.png]]
 
 
 ```c++
