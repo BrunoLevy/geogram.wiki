@@ -172,6 +172,11 @@ CSG options
 
 - Detect intersection in neighboring facets: it is quite unlikely that two triangles that share an edge or a vertex have an interrsection. By default, all intersections are tested, but one can gain a bit of time by skipping the pair of adjacent triangles in intersection tests. See [Builder::set_detect_intersecting_neighbors()](https://brunolevy.github.io/geogram/classGEO_1_1CSGBuilder.html#a6605cff464c88904a3a1f13a3b8fb4b8)
 
+See also...
+-----------
+- [Mesh intersection and boolean operations](BooleanOps)
+- Want to learn more about how it works ? See [this article](https://arxiv.org/abs/2405.12949).
+
 
 The optional `geogramplus` expansion package
 --------------------------------------------

@@ -125,7 +125,8 @@ The result looks horrible ! Fortunately, the algorithm can optionally detect and
 See also...
 -----------
   
-Let's continue the journey with [Constructive Solid Geometry](CSG).
+- Let's continue the journey with [Constructive Solid Geometry](CSG).
+- Want to learn more about how it works ? See [this article](https://arxiv.org/abs/2405.12949).
 
 The optional `geogramplus` expansion package
 --------------------------------------------
