@@ -115,14 +115,18 @@ triangulation. The result can be filled with tetrahedra (in yellow on the second
 The key is the implementation of the `in_circle` predicate,
 [here](https://brunolevy.github.io/geogram/namespaceGEO_1_1PCK.html#af76d10bf2a7382d0d6c2a5c285c26926).
 
-The optional `geogramplus` expansion package
---------------------------------------------
 
-To gain more speed and more robustness in the extreme cases, read about [GeogramPlus](GeogramPlus).
+The result looks horrible ! Fortunately, the algorithm can optionally detect and re-triangulate the zones with co-planar triangles, more on this in the CSG tutorial (see link below).
+
 
 See also...
 -----------
   
 Let's continue the journey with [Constructive Solid Geometry](CSG).
+
+The optional `geogramplus` expansion package
+--------------------------------------------
+
+To gain more speed and more robustness in the extreme cases, read about [GeogramPlus](GeogramPlus).
 
 

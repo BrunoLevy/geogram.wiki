@@ -2,10 +2,6 @@
 
 
 
-
-
-
-
 The optional `geogramplus` expansion package
 --------------------------------------------
 
