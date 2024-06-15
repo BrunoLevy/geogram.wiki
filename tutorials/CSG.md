@@ -18,6 +18,8 @@ The `CSGBuilder` manipulates `CSGMesh`es. A `CSGMesh` is a geogram Mesh plus som
 
 [[openscad_examples_1234.png]]
 
+The C++ code to generate the first four OpenSCAD examples (see figure) is as follows. It uses curly-braces constructors for matrices, vectors and `CSGScope`s (that is, a list of `CSGMesh`es). The syntax is very close to OpenSCAD `.csg` files (with the exception of `union` that writes `union_instr` in `CSGBuilder` parlance, because `union` is a reserved C++ keyword !).
+
 
 ```c++
     GEO::CSGMesh_var example001() {
@@ -107,6 +109,17 @@ The `CSGBuilder` manipulates `CSGMesh`es. A `CSGMesh` is a geogram Mesh plus som
             });
     }
 ```
+
+
+To generate these meshes, one can use:
+```
+$ compute_CSG example001
+```
+(resp. `example002`,`example003`,`example004`). This will generate the result in `out.meshb`. Then, to visualize the result, use:
+```
+$ vorpaview out.meshb
+```
+
 
 
 The optional `geogramplus` expansion package
