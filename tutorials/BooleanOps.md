@@ -116,7 +116,10 @@ The key is the implementation of the `in_circle` predicate,
 [here](https://brunolevy.github.io/geogram/namespaceGEO_1_1PCK.html#af76d10bf2a7382d0d6c2a5c285c26926).
 
 
-The result looks horrible ! Fortunately, the algorithm can optionally detect and re-triangulate the zones with co-planar triangles, more on this in the CSG tutorial (see link below).
+The result looks horrible ! Fortunately, the algorithm can optionally detect and re-triangulate the zones with co-planar triangles, as shown in the Figure below (see [MeshSurfaceIntersection::simplify_coplanar_facets()](https://brunolevy.github.io/geogram/classGEO_1_1MeshSurfaceIntersection.html#a45765838a1cede89b46e0053367a6c65))
+
+[[https://github.com/BrunoLevy/geogram/wiki/tutorials/intersect_simplify.png]]
+
 
 
 See also...
