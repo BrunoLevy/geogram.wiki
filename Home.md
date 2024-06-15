@@ -53,6 +53,7 @@ Mini tutorials and example programs
      - [3D Delaunay triangulations](Delaunay3D)
      - [Mesh data structure](Mesh)
      - [Intersections and boolean operations](BooleanOps)
+     - [Constructing Solid Geometry](CSG)
      - [Raytracing, Ambient Occlusion and AABBs](Raytrace)
      - [Manifold Harmonics](ManifoldHarmonics)
   - Technicalities
