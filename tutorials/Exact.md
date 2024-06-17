@@ -44,9 +44,11 @@ result, but we got limited precision: in the first expression, everything goes w
 the result is exactly zero, then add $x_3$, and the final result is $1e-6$. In the second expression, it is another
 story, when ones computes $x_1+x_3$, that is, $1e30$ + $1e-6$,
 double precision numbers cannot store all the digits, then the result is truncated (and in this case, it means ignoring
-$1e-6$. Finally, when we subtract $x_3$, we get exactly zero (which is wrong !).
+$1e-6$. Finally, when we subtract $x_3$, we get exactly zero, which is wrong !
 
-Why should we care ? If you think of what may happen in the middle of a geometric algorithm, since the result of an
+_Why should we care ?_
+
+If you think of what may happen in the middle of a geometric algorithm, since the result of an
 operation depends on the order of the operands, you may obtain a different result when you ask for the position of
 ${\bf p}_4$ relative to the supporting plane of ${\bf p}_1, {\bf p}_2, {\bf p}_3$ or when you ask for the position of
 ${\bf p}_4$ relative to ${\bf p}_3, {\bf p}_2, {\bf p}_1$ ! It can have catastrophic consequences, such as generating
@@ -67,14 +69,16 @@ we will implement a very limited set of operations:
 _But wait, we do not have division, how can it work ? You have mesh intersections in geogram right ? How can you do that without divisions ?_
 
 As always done in computer graphics and geometry processing,
-one trick is to use homogeneous coordinates: the point $[x/w, y/w,
-z/w]$ is represented by a vector $[x, y, z, w]$, each component
+one trick is to use homogeneous coordinates: the point `[x/w, y/w,
+z/w]` is represented by a vector `[x, y, z, w]`, each component
 represented by an `expansion_nt`. Then, each time one needs to divide,
 one multiplies $w$ instead. The other trick is to have a `rational` type,
 that represents `a/b` and that stores `[a,b]`, with the four operations
 implemented. This `rational` type can be used to store the intermediary
 results for some operations.
 
+How to implement `expansion_nt` ?
+---------------------------------
 
 
 See also...
