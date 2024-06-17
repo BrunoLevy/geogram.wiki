@@ -19,7 +19,26 @@ at another moment the predicate does not say that ${\bf p}_4$ is below the same 
 
 In fact, these predicates can be expressed as the sign of a polynomial in the coordinates of the points,
 and due to the limited precision of floating point numbers, the output of the predicate can be different
-from the exact mathematical result, especially around zero, and it can depend on the order of the points:
+from the exact mathematical result, especially around zero, and it can depend on the order of the points.
+Try this: write the following little C program:
+
+```C
+#include <stdio.h>
+
+void test_add3(double x, double y, double z) {
+   printf("%f+%f+%f=%f\n",x,y,z,x+y+z);
+}
+
+int main() {
+   double x1 = 1e30;
+   double x2 = 1e-6;
+   double x3 = -1e30;
+   test_add3(x1,x2,x3);
+   test_add3(x1,x3,x2);
+   return 0;
+}
+```
+
 in floating point arithmetic, imagine you compute $(x_1 + x_2) + x_3$,
 where $x_1 = 1e30$, $x_2 = 1e-6$ and $x_3 = -1e30$ (the result should be $1e-6$). When the
 computer first evaluates $x_1 + x_2$, it gets $1e30$ (because $x_2$ is too small relative to $x_1$), and
