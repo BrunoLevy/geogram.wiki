@@ -26,26 +26,31 @@ Try this: write the following little C program:
 #include <stdio.h>
 
 void test_add3(double x, double y, double z) {
-   printf("%f+%f+%f=%f\n",x,y,z,x+y+z);
+   printf("%f + %f + %f = %f\n",x,y,z,x+y+z);
 }
 
 int main() {
    double x1 = 1e30;
-   double x2 = 1e-6;
-   double x3 = -1e30;
+   double x2 = -1e30;
+   double x3 = 1e-6;
    test_add3(x1,x2,x3);
    test_add3(x1,x3,x2);
    return 0;
 }
 ```
 
-in floating point arithmetic, imagine you compute $(x_1 + x_2) + x_3$,
-where $x_1 = 1e30$, $x_2 = 1e-6$ and $x_3 = -1e30$ (the result should be $1e-6$). When the
-computer first evaluates $x_1 + x_2$, it gets $1e30$ (because $x_2$ is too small relative to $x_1$), and
-in the end you get $0$. Now if you compute $(x_1 + x_3) + x_2$, you will get a different result ($1e-6$).
-Because of that, you may obtain a different result when you ask for the position of ${\bf p}_4$ relative
-to the supporting plane of ${\bf p}_1, {\bf p}_2, {\bf p}_3$ or when you ask for the position of ${\bf p}_4$ relative
-to ${\bf p}_3, {\bf p}_2, {\bf p}_1$ ! It can have catastrophic consequences, such as generating an incorrect mesh.
+The first test computes $x_1+x_2+x_3$ and the second one $x_1+x_3+x_2$, mathematically they shoud return the same
+result, but we got limited precision: in the first expression, everything goes well, we first compute $x_1$ + $x_2$,
+the result is exactly zero, then add $x_3$, and the final result is $1e-6$. In the second expression, it is another
+story, when ones computes $x_1+x_3$, that is, $1e30$ + $1e-6$,
+double precision numbers cannot store all the digits, then the result is truncated (and in this case, it means ignoring
+$1e-6$. Finally, when we subtract $x_3$, we get exactly zero (which is wrong !).
+
+Why should we care ? If you think of what may happen in the middle of a geometric algorithm, since the result of an
+operation depends on the order of the operands, you may obtain a different result when you ask for the position of
+${\bf p}_4$ relative to the supporting plane of ${\bf p}_1, {\bf p}_2, {\bf p}_3$ or when you ask for the position of
+${\bf p}_4$ relative to ${\bf p}_3, {\bf p}_2, {\bf p}_1$ ! It can have catastrophic consequences, such as generating
+an incorrect mesh.
 
 
 
