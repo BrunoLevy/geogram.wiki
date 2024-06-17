@@ -124,7 +124,7 @@ See also...
 
 - Want to learn more about how it works ? See [this article](https://inria.hal.science/hal-01225202) and [this one](https://arxiv.org/abs/2405.12949)
 
-
+- Extensive explanations on arithmetic expansions on [Jonathan Shewchuk's page](https://www.cs.cmu.edu/~quake/robust.html)
 
 The optional `geogramplus` expansion package
 --------------------------------------------
