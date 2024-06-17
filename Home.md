@@ -58,6 +58,7 @@ Mini tutorials and example programs
      - [Manifold Harmonics](ManifoldHarmonics)
   - Technicalities
      - [OpenNL: Solving linear systems](OpenNL)
+     - [Exact numbers and exact predicates](Exact)
      - [GLUP: 3D Graphics without the headache](GLUP)
      - [Developping an application with a GUI](Applications)
      - [DevOps](DevOps)
