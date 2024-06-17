@@ -57,10 +57,10 @@ So what can we do ?
 
 The idea is to implement a C++ class `expansion_nt` that represents numbers _exactly_. How is it possible in a computer ? First thing,
 we will implement a very limited set of operations:
-- addition:    `expansion_nt` + `expansion_nt` $rightarrow$ `expansion_nt`
-- subtraction: `expansion_nt` - `expansion_nt` $rightarrow$ `expansion_nt`
-- product:     `expansion_nt` * `expansion_nt` $rightarrow$ `expansion_nt`
-- sign:        `expansion_nt` $rightarrow$ `NEGATIVE`,`ZERO`,`POSITIVE`
+- addition:    `expansion_nt` + `expansion_nt` $\rightarrow$ `expansion_nt`
+- subtraction: `expansion_nt` - `expansion_nt` $\rightarrow$ `expansion_nt`
+- product:     `expansion_nt` * `expansion_nt` $\rightarrow$ `expansion_nt`
+- sign:        `expansion_nt` $\rightarrow$ `NEGATIVE`,`ZERO`,`POSITIVE`
 
 See also...
 -----------
