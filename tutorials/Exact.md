@@ -60,7 +60,22 @@ we will implement a very limited set of operations:
 - addition:    `expansion_nt` + `expansion_nt` $\rightarrow$ `expansion_nt`
 - subtraction: `expansion_nt` - `expansion_nt` $\rightarrow$ `expansion_nt`
 - product:     `expansion_nt` * `expansion_nt` $\rightarrow$ `expansion_nt`
-- sign:        `expansion_nt` $\rightarrow$ `NEGATIVE`,`ZERO`,`POSITIVE`
+- sign:        `expansion_nt` $\rightarrow$ {`NEGATIVE`,`ZERO`,`POSITIVE`}
+
+...and that's all folks ! This suffices to implement all the predicates that we need, because all these predicates boil down to computing the signs of polynomials of the point's coordinates.
+
+_But wait, we do not have division, how can it work ? You have mesh intersections in geogram right ? How can you do that without divisions ?_
+
+As always done in computer graphics and geometry processing,
+one trick is to use homogeneous coordinates: the point $[x/w, y/w,
+z/w]$ is represented by a vector $[x, y, z, w]$, each component
+represented by an `expansion_nt`. Then, each time one needs to divide,
+one multiplies $w$ instead. The other trick is to have a `rational` type,
+that represents `a/b` and that stores `[a,b]`, with the four operations
+implemented. This `rational` type can be used to store the intermediary
+results for some operations.
+
+
 
 See also...
 -----------
