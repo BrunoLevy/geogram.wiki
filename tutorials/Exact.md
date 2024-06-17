@@ -23,6 +23,7 @@ from the exact mathematical result, especially around zero, and it can depend on
 Try this: write the following little C program:
 
 ```C
+/* hello_darkness.c */
 #include <stdio.h>
 
 void test_add3(double x, double y, double z) {
@@ -77,9 +78,44 @@ that represents `a/b` and that stores `[a,b]`, with the four operations
 implemented. This `rational` type can be used to store the intermediary
 results for some operations.
 
-How to implement `expansion_nt` ?
----------------------------------
+The same example with `expansion_nt`
+------------------------------------
 
+Let us now write the same example program, but this time with `expansion_nt` instead of `double`:
+
+```C++
+#include <stdio.h>
+#include <geogram/numerics/expansion_nt.h>
+
+void test_add3(double x, double y, double z) {
+   GEO::expansion_nt X(x);
+   GEO::expansion_nt Y(y);
+   GEO::expansion_nt Z(z);
+   printf("%f + %f + %f = %f, sign = %d\n",x,y,z,(X+Y+Z).estimate(), (X+Y+Z).sign());
+}
+
+int main() {
+   double x1 = 1e30;
+   double x2 = -1e30;
+   double x3 = 1e-6;
+   test_add3(x1,x2,x3);
+   test_add3(x1,x3,x2);
+   return 0;
+}
+```
+
+As can be seen, for both expressions, `expansion_nt` computes the correct sign. In addition, `expansion_nt` has an `estimate()` member function, that gives an (inexact) estimation of the represented number (and in this particular case it gives the correct answer).
+
+_I would like to use `expansion_nt` but `geogram` is a bit heavy, what could I do ?_
+
+You can use the PSM (pluggable software module) [geogram.psm.MultiPrecision](https://github.com/BrunoLevy/geogram.psm.MultiPrecision), it is a
+`.cpp/.h` pair of files extracted from `geogram`. There is also an example program plus instructions to compile it.
+
+The Predicate Constructing Kit (WIP tutorial)
+------------------------------
+
+Interval arithmetics (WIP tutorial)
+--------------------
 
 See also...
 -----------
