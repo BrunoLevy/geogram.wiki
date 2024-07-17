@@ -39,4 +39,19 @@ Geogram works under Linux/Windows/Mac/Android/Emscripten. Emscripten
 lets you compile programs and include them in webpages, see [examples
 here](https://github.com/BrunoLevy/geogram/wiki/compiling_Emscripten#examples).
 
+How to generate dynamic libraries ?
+-----------------------------------
 
+Create in the `geogram` sourcetree a file `CMakeOptions.txt` with the following content:
+```
+if(WIN32)
+set(VORPALINE_PLATFORM Win-vs-dynamic-generic)
+elseif(APPLE)
+set(VORPALINE_PLATFORM Darwin-clang-dynamic)
+elseif(UNIX)
+set(VORPALINE_PLATFORM Linux64-gcc-dynamic)
+endif()
+```
+Then run `configure.bat` (Windows) or `configure.sh` (other OSes)
+
+See `geogram/cmake/options` for examples of `CMakeOptions.txt` files and list of available options.
