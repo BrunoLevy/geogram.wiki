@@ -24,7 +24,7 @@ Projects, softwares, companies using geogram
 
 - [PIXEL - Total Energies](https://www.inria.fr/fr/total-energies-industrie-simulation)
 
-- EXPLORAGRAM - geometry for computational physics (Inria AeX grant) 
+- EXPLORAGRAM - geometry for computational physics (Inria AeX grant)
    [Result featured in Physics Magazine](https://physics.aps.org/articles/v15/75)
 
 - [RINGMESH](http://ringmesh.org/): C++ open-source platform for manipulating meshes of geological models
@@ -39,7 +39,7 @@ Projects, softwares, companies using geogram
 - [ALICEVISION](https://github.com/alicevision): Photogrammetric Computer Vision Framework
 
 - [LADIO: Live Action Data Input / Output](https://www.simula.no/research/projects/ladio-live-action-data-inputoutput)
-  
+
 - [Tetwild](https://github.com/Yixin-Hu/TetWild),[Fast Tetwild](https://github.com/wildmeshing/fTetWild): Robust tetrahedral meshing
 
 - [RGeogram](https://github.com/TraME-Project/Rgeogram) and [TestOTM](https://github.com/Francis-Hsu/testOTM)
@@ -73,6 +73,8 @@ Publications
 - _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, Physical Review D, [arXiv](https://arxiv.org/abs/2403.11951)
 
 - _Interval Shading: using Mesh Shaders to generate shading intervals for volume rendering_, T. Tricard, [HAL](https://hal.science/hal-04561269/)
+
+- _NASM: Neural Anisotropic Surface Meshing_, H. Li, H. Zhu, S. Zhong, N. Wang, C. Lin, X. Guo, S. Xin, W. Wang, J. Hua, Z. Zhong, SIGASIA 2024 [link](https://dl.acm.org/doi/10.1145/3680528.3687700)
 
 - _MATTopo: Topology-preserving Medial Axis Transform with Restricted Power Diagram_, N. Wang, H. Huang, S. Song, B. Wang, W. Wang, X. Guo, [arXiv](https://arxiv.org/pdf/2403.18761)
 
