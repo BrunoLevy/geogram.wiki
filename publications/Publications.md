@@ -60,6 +60,11 @@ Projects, softwares, companies using geogram
 Publications
 ------------
 
+2025
+----
+
+- _Generation of an optimal triangulated irregular network for topographic surface via optimal transport theory_, F. Li, H. Zhu, W. Li, C. Liu, J. Ma, L. Li, Geo-spatial information science [link](https://www.tandfonline.com/doi/full/10.1080/10095020.2024.2446306#d1e255)
+
 2024
 ----
 
