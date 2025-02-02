@@ -45,7 +45,9 @@ Projects, softwares, companies using geogram
 - [RGeogram](https://github.com/TraME-Project/Rgeogram) and [TestOTM](https://github.com/Francis-Hsu/testOTM)
    R wrapper for the Geogram library
 
-- [Salome-Voronoi](https://github.com/MoiseRousseau/SALOME-Voronoi) Centroidal Voronoi mesher
+- [Salome-Voronoi](https://github.com/MoiseRousseau/SALOME-Voronoi) Centroidal Voronoi mesher for [Salome](https://www.salome-platform.org/)
+
+- [Var-tet-mesher](https://github.com/MoiseRousseau/Variational-Tet-Mesh) Variational tet mesher for [Salome](https://www.salome-platform.org/)
 
 - [GeoTools](https://github.com/PeterZs/geotools)
 
