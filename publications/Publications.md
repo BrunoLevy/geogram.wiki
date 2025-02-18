@@ -7,6 +7,8 @@ Projects, softwares, companies using geogram
 
 - COSMOGRAM - Inria Action Exploratoire
 
+- [GeometryProcessing Recipes](https://github.com/dcoeurjo/GeometryProcessing-cmake-recipes)
+
 - [Julia wrapper for Geogram](https://github.com/COMODO-research/Geogram.jl)
 
 - [Rust wrapper for Geogram predicates](https://crates.io/crates/geogram_predicates)
