@@ -44,6 +44,8 @@ Projects, softwares, companies using geogram
 
 - [Tetwild](https://github.com/Yixin-Hu/TetWild),[Fast Tetwild](https://github.com/wildmeshing/fTetWild): Robust tetrahedral meshing
 
+- [BRL-CAD](https://github.com/BRL-CAD/brlcad)
+
 - [RGeogram](https://github.com/TraME-Project/Rgeogram) and [TestOTM](https://github.com/Francis-Hsu/testOTM)
    R wrapper for the Geogram library
 
@@ -69,6 +71,8 @@ Publications
 
 - _Generation of an optimal triangulated irregular network for topographic surface via optimal transport theory_, F. Li, H. Zhu, W. Li, C. Liu, J. Ma, L. Li, Geo-spatial information science [link](https://www.tandfonline.com/doi/full/10.1080/10095020.2024.2446306#d1e255)
 
+- _Validity-first automatic polycube labeling for CAD models_, S. Mestrallet, C. Bourcier, F. Ledoux, International Meshing Roundtable, 2025 [PDF](https://internationalmeshingroundtable.com/assets/papers/2025/1008-compressed.pdf)
+
 2024
 ----
 
@@ -80,6 +84,8 @@ Publications
    B. Lévy, Y. Brenier, R. Mohayaee, [arXiv](https://arxiv.org/abs/2404.07697)
 
 - _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, Physical Review D, [arXiv](https://arxiv.org/abs/2403.11951)
+
+- _On the numerical approximation of blaschke–santal diagrams using centroidal voronoi tessellations_, B. Bogosel, G. Buttazo and E. Oudet, ESAIM: M2AN [DOI](https://doi.org/10.1051/m2an/2023092) [pdf](https://www.esaim-m2an.org/articles/m2an/pdf/2024/01/m2an230050.pdf)
 
 - _Interval Shading: using Mesh Shaders to generate shading intervals for volume rendering_, T. Tricard, [HAL](https://hal.science/hal-04561269/)
 
@@ -133,6 +139,7 @@ Publications
 
 - _Analysis and Generation of Quality Polytopal Meshes with Applications to the Virtual Element Method_, S. Tommaso, [PhD thesis](https://diglib.eg.org/handle/10.2312/2633258)
 
+- _Robust Computation of Implicit Surface Networks for Piecewise Linear Functions_, X. Du, Q. Zhou, N. Carr and T. Ju, ACM Transactions on Graphics, 2022 [DOI](https://doi.org/10.1145/3528223.3530176) [PDF](https://www.cs.wustl.edu/~taoju/research/implicit_network.pdf)
 
 2021
 ----
@@ -140,11 +147,14 @@ Publications
 
 - _Restricted Power Diagram on the GPU_, Justine Basselin, Laurent Alonso, Nicolas Ray, Dmitry Sokolov, Sylvain Levebvre and Bruno Lévy [Computer Graphics Forum](https://onlinelibrary.wiley.com/doi/10.1111/cgf.142610), [HAL](https://hal.inria.fr/hal-03169575)
 
-- _Stable and eﬀicient differential estimators on oriented point clouds_, Thibault Lejemble, David Coeurjolly, Loic Barthe, Nicolas Mellado, [Symposium on Geometry Processing](https://onlinelibrary.wiley.com/doi/10.1111/cgf.14368)
+- _Stable and efficient differential estimators on oriented point clouds_, Thibault Lejemble, David Coeurjolly, Loic Barthe, Nicolas Mellado, [Symposium on Geometry Processing](https://onlinelibrary.wiley.com/doi/10.1111/cgf.14368)
 
 - _A robust solver for elliptic PDEs in 3D complex geometries_, M.J. Morse, A. Rahimian, D. Zorin, [Journal of Computational Physics](https://doi.org/10.1016/j.jcp.2021.110511)
 
 - _AliceVision Meshroom: An open-source 3D reconstruction pipeline_, C. Griwords, S. Gasparini, L. Calvet, P. Gurdjos, F. Castan, B. Maujean, G. De Lillo, Y. Lanthoni, [MMSys ACM Multimedia Systems Conference](https://doi.org/10.1145/3458305.3478443)
+
+- _Étude numérique de la réduction du transport advectif de contaminants entre les fosses remblayées et l'environnement par
+l'utilisation de chemins d'écoulements préférentiels_, M. Rousseau, Mémoire de Thèse, Polytechnique Montréal [PDF](https://publications.polymtl.ca/9730/1/2021_RousseauMoise.pdf)
 
 2020
 ----
@@ -170,6 +180,8 @@ Publications
 
 - _Surface reconstruction by parallel and unified particle-based
 resampling from point clouds_, Sikai Zhong, Zichun Zhong, Jing Hua, [Computer Aided Geometric Design](https://par.nsf.gov/servlets/purl/10097939)
+
+- _Optimal, Non-Rigid Alignment for Feature-Preserving Mesh Denoising_, F. Gawrilowicz and J.-A. Baerentzen, Proceedings of the International Conference on 3D Vision, 2019 [DOI](https://ieeexplore.ieee.org/document/8886128) [PDF](https://backend.orbit.dtu.dk/ws/portalfiles/portal/195523115/3dv_final_compact.pdf)
 
 2018
 ----
