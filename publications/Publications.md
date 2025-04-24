@@ -113,6 +113,8 @@ Publications
 
 - _Accelerating surface remeshing through GPU-based computation of the restricted tangent face_, Y. Yao, J. Liu, W. Wu, G. Zhang, B. Xu, L. Zheng, [Computer Aided Geometric Design](https://doi.org/10.1016/j.cagd.2023.102216)
 
+- _Towards a High Quality Shrink Wrap Mesh Generation Algorithm Using Mathematical Morphology_, V.-K. Suryababu, C. Vuik, M. Moller, [Computer Aided Design](https://doi.org/10.1016/j.cad.2023.103608)
+
 2022
 ----
 
