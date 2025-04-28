@@ -7,6 +7,8 @@ Projects, softwares, companies using geogram
 
 - COSMOGRAM - Inria Action Exploratoire
 
+- [Erhe](https://github.com/tksuoran/erhe) C++ library for modern OpenGL experiments
+
 - [GeometryProcessing Recipes](https://github.com/dcoeurjo/GeometryProcessing-cmake-recipes)
 
 - [Julia wrapper for Geogram](https://github.com/COMODO-research/Geogram.jl)
