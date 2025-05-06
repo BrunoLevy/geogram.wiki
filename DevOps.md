@@ -28,6 +28,7 @@ Geogram uses the following workflows:
 Publishing CI results in a separate repo prevents geogram repo from growing too much (CI test results take some space !). Note that the continuous action wipes the history, but the previous config (with everything in geogram's gh-pages) made it impossible to keep generated doc and test results while wiping test result history.
 - Doxygen: (manually triggered) generates the programmer's reference manual and publishes it [here](https://brunolevy.github.io/geogram/)
 - Release: (manually triggered) generates Geogram releases (deb, rpm, Geogram PSMs) and publishes them to the latest release.
+- Emscripten: (manually triggered) generates Geogram on-line demos and publishes them to `geogram.run` (using a SSH `ACTION_DEPLOY_KEY_RUN`).
 
 Doxygen documentation
 ---------------------
