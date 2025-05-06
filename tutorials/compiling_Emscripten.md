@@ -101,9 +101,9 @@ Examples
 
 Applications
 ------------
-- [GeoBox](https://brunolevy.github.io/geogram/emscripten/geobox.html) _(geometry processing in your browser)_
-- [GeoCod](https://brunolevy.github.io/geogram/emscripten/geocod.html) _(teaching how to code, for kids)_
-- [GeoShade](https://brunolevy.github.io/geogram/emscripten/geoshade.html) _(teaching GLSL, with examples from ShaderToy)_
+- [GeoBox](https://brunolevy.github.io/geogram.run/geobox.html) _(geometry processing in your browser)_
+- [GeoCod](https://brunolevy.github.io/geogram.run/geocod.html) _(teaching how to code, for kids)_
+- [GeoShade](https://brunolevy.github.io/geogram.run/geoshade.html) _(teaching GLSL, with examples from ShaderToy)_
 
 _Note_: you can load your own files in the application. For that, use
 the _add file:_ `Browse...` button (top right). We cannot use an
@@ -114,10 +114,10 @@ it was downloaded from the web).
 
 Basic demos
 -----------
-- [Delaunay2d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay2d.html)
-- [Delaunay3d](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay3d.html)
-- [Sphere eversion](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Evert.html)
-- [Ray tracing](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Raytrace.html)
+- [Delaunay2d](https://brunolevy.github.io/geogram.run/geogram_demo_Delaunay2d.html)
+- [Delaunay3d](https://brunolevy.github.io/geogram.run/geogram_demo_Delaunay3d.html)
+- [Sphere eversion](https://brunolevy.github.io/geogram.run/geogram_demo_Evert.html)
+- [Ray tracing](https://brunolevy.github.io/geogram.run/geogram_demo_Raytrace.html)
 
 
 _Final note_: please remember that transpiled Geogram programs are
