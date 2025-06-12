@@ -71,6 +71,9 @@ Publications
 2025
 ----
 
+- _Exact predicates, exact constructions and combinatorics for mesh CSG_, B. Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/3744642),[arXiv](https://arxiv.org/abs/2405.12949)
+
+
 - _Generation of an optimal triangulated irregular network for topographic surface via optimal transport theory_, F. Li, H. Zhu, W. Li, C. Liu, J. Ma, L. Li, Geo-spatial information science [link](https://www.tandfonline.com/doi/full/10.1080/10095020.2024.2446306#d1e255)
 
 - _Validity-first automatic polycube labeling for CAD models_, S. Mestrallet, C. Bourcier, F. Ledoux, International Meshing Roundtable, 2025 [PDF](https://internationalmeshingroundtable.com/assets/papers/2025/1008-compressed.pdf)
@@ -79,8 +82,6 @@ Publications
 ----
 
 - _Large scale semi-discrete optimal transport with distributed Voronoi diagrams_, B. Lévy, [arXiv](https://arxiv.org/abs/2406.04192)
-
-- _Exact predicates, exact constructions and combinatorics for mesh CSG_, B. Lévy, [arXiv](https://arxiv.org/abs/2405.12949)
 
 - _Monge-Ampère gravity: from the large deviation principle to cosmological simulations through optimal transport_,
    B. Lévy, Y. Brenier, R. Mohayaee, [arXiv](https://arxiv.org/abs/2404.07697)
