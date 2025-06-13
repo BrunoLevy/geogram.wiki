@@ -42,14 +42,20 @@ here](https://github.com/BrunoLevy/geogram/wiki/compiling_Emscripten#examples).
 How to generate dynamic libraries ?
 -----------------------------------
 
+Now dynamic libraries are built by default.
+
+
+How to generate static libraries ?
+----------------------------------
+
 Create in the `geogram` sourcetree a file `CMakeOptions.txt` with the following content:
 ```
 if(WIN32)
-set(VORPALINE_PLATFORM Win-vs-dynamic-generic)
+set(VORPALINE_PLATFORM Win-vs-generic)
 elseif(APPLE)
-set(VORPALINE_PLATFORM Darwin-clang-dynamic)
+set(VORPALINE_PLATFORM Darwin-clang)
 elseif(UNIX)
-set(VORPALINE_PLATFORM Linux64-gcc-dynamic)
+set(VORPALINE_PLATFORM Linux64-gcc)
 endif()
 ```
 Then run `configure.bat` (Windows) or `configure.sh` (other OSes)
