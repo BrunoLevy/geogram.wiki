@@ -2,9 +2,9 @@
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/Delaunay2D.png]]
 
-The [example program](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay2d/main.cpp) 
+The [example program](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay2d/main.cpp)
 computes a 2D Delaunay triangulation and the dual Voronoi diagram. Try
-it [online](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay2d.html).
+it [online](https://brunolevy.github.io/geogram.run/geogram_demo_Delaunay2d.html).
 The computed structures are displayed and can be interactively modified.
 The pointset can be optimized by Lloyd relaxation.
 
@@ -27,13 +27,13 @@ delaunay->set_vertices(n, points);
 where `n` denotes the number of points and where `points` is a pointer
 to a contiguous array of 2n double precision numbers with the
 coordinates of the points. If the point coordinates are stored in a
-`std::vector<double>`, one may use 
+`std::vector<double>`, one may use
 `delaunay->set_vertices(v.size()/2, v.data())`. If the point coordinates
 are stored in a `std::vector<vec2>`, one may use
 `delaunay->set_vertices(v.size(), &v.data()->x)` (as in the demo program).
 Using `double*` as an interface may seem low-level / outdated, but it is
 the smallest common denominator, and makes it easier to use with your
-own data structures. 
+own data structures.
 
 Once the triangulation is created, it can be accessed through the
 following functions:
@@ -57,7 +57,7 @@ Drawing the Delaunay triangulation and the Voronoi diagram
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/Delaunay_and_Voronoi.gif]]
 
 We shall now see how to visualize the Delaunay triangulation and its
-dual, the Voronoi diagram. Geogram provides a set of classes 
+dual, the Voronoi diagram. Geogram provides a set of classes
 
 To draw things on the screen, Geogram has a
 set of functions called
@@ -77,7 +77,7 @@ results in a little ball drawn on the screen. In addition, one can specify
 the size (`glupSetPointSize()`) and the color (`glupSetColor3f()`) of the
 points. Programmers who know the (old) OpenGL 2.x API will feel "at home":
 GLUP takes exactly the same convention. Under the hood, GLUP "translates"
-its call into modern OpenGL (with vertex buffers and shaders). 
+its call into modern OpenGL (with vertex buffers and shaders).
 
 
 The triangles are drawn as follows:
@@ -166,7 +166,7 @@ void get_Voronoi_cell(index_t t0, index_t lv, Polygon& cell) {
     index_t v = index_t(delaunay_->cell_to_v()[3*t0+lv]);
     bool on_border = false;
     index_t t = t0;
-	    
+
     do {
 	index_t e = (lv+1)%3;
 	signed_index_t neigh_t = delaunay_->cell_to_cell()[3*t+e];
@@ -178,8 +178,8 @@ void get_Voronoi_cell(index_t t0, index_t lv, Polygon& cell) {
 	t = index_t(neigh_t);
 	lv = find_vertex(t,v);
     } while(t != t0);
-	    
-        
+
+
     // If one traversed edge is on the border of the convex hull, then
     // we empty the cell, and start turing around the vertex in
     // the other direction, i.e. by traversing this time
@@ -189,7 +189,7 @@ void get_Voronoi_cell(index_t t0, index_t lv, Polygon& cell) {
 	cell.resize(0);
 	cell.push_back(infinite_vertex(t,(lv + 1)%3));
 	for(;;) {
-	    cell.push_back(circumcenter(t));                
+	    cell.push_back(circumcenter(t));
 	    index_t e = (lv+2)%3;
 	    signed_index_t neigh_t = delaunay_->cell_to_cell()[3*t+e];
 	    if(neigh_t == -1) {
@@ -207,7 +207,7 @@ As before, we turn around the vertex, and insert the triangle circumcenters. But
 of detecting the triangles on the convex hull. If we detect one, we restart the computation (clear the
 polygon computed so far). Each triangle edge on the convex hull is associated with a vertex at infinity.
 In our case, we just put it "far far away", using the function `infinite_vertex()` below. For each vertex
-on the convex hull, there will be two of them, at the beginning and at the end of the traversal. 
+on the convex hull, there will be two of them, at the beginning and at the end of the traversal.
 
 ```c++
 vec2 infinite_vertex(index_t t, index_t e) {
@@ -284,24 +284,24 @@ static inline bool intersect_segments(
     vec2 Vp = p2 - p1;
     vec2 Vq = q2 - q1;
     vec2 pq = q1 - p1;
-        
+
     double a =  Vp.x;
     double b = -Vq.x;
     double c =  Vp.y;
     double d = -Vq.y;
-        
+
     double delta = a*d-b*c;
     if(delta == 0.0) {
 	return false ;
     }
-            
+
     double tp = (d * pq.x -b * pq.y) / delta;
-        
+
     result = vec2(
 	(1.0 - tp) * p1.x + tp * p2.x,
 	(1.0 - tp) * p1.y + tp * p2.y
     );
-        
+
     return true;
 }
 ```
@@ -312,13 +312,13 @@ between a polygon and a convex polygon:
 
 ```c++
 void clip_polygon_by_half_plane(
-    const Polygon& P, 
+    const Polygon& P,
     const vec2& q1,
     const vec2& q2,
     Polygon& result
 ) {
     result.clear() ;
-        
+
     if(P.size() == 0) {
 	return ;
     }
@@ -334,7 +334,7 @@ void clip_polygon_by_half_plane(
     Sign prev_status = point_is_in_half_plane(
 	prev_p, q1, q2
     );
-        
+
     for(unsigned int i=0; i<P.size(); i++) {
 	vec2 p = P[i] ;
 	Sign status = point_is_in_half_plane(
@@ -361,12 +361,12 @@ void clip_polygon_by_half_plane(
 	    result.push_back(p) ;
 	    break ;
 	}
-            
+
 	prev_p = p ;
 	prev_status = status ;
     }
 }
-    
+
 void convex_clip_polygon(
     const Polygon& P, const Polygon& clip, Polygon& result
 ) {
@@ -428,7 +428,7 @@ vec2 centroid(const Polygon& P) {
 	x += (t1.x + t2.x) * d ;
 	y += (t1.y + t2.y) * d ;
     }
-        
+
     return vec2(
 	x / (6.0 * A),
 	y / (6.0 * A)

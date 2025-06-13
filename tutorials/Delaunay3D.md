@@ -2,9 +2,9 @@
 
 [[https://github.com/BrunoLevy/geogram/wiki/tutorials/Delaunay3D.png]]
 
-The [example program](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay3d/main.cpp) 
+The [example program](https://github.com/BrunoLevy/geogram/blob/main/src/examples/graphics/demo_Delaunay3d/main.cpp)
 computes a 3D Delaunay triangulation and the dual Voronoi diagram. Try
-it [online](https://brunolevy.github.io/geogram/emscripten/geogram_demo_Delaunay3d.html).
+it [online](https://brunolevy.github.io/geogram.run/geogram_demo_Delaunay3d.html).
 The pointset can be optimized by Lloyd relaxation.
 
 The Delaunay class
@@ -21,7 +21,7 @@ There are several implementations of 3d Delaunay triangulations in Geogram:
 - [PeriodicDelaunay3d](https://brunolevy.github.io/geogram/classGEO_1_1PeriodicDelaunay3d.html):
     a highly optimized multithreaded implementation that has in addition the possibility of handling periodic
     boundary conditions. This one is useful for research in astrophysics and material science that often use this type
-    of boundary condition. 
+    of boundary condition.
 
 Cell incidence (cell to vertex) and cell adjacency (cell to cell) queries work as with Delaunay2d (with the difference that
 each cell is a tetrahedron, with 4 vertices and 4 neighbors, instead of 3 vertices and 3 neighbors in 2D).
@@ -93,7 +93,7 @@ for(index_t v=1; v<C.nb_v(); ++v) {
     do {
 	vec3 p = C.triangle_point(VBW::ushort(t));
 	// Do something with p ...
-	index_t lv = C.triangle_find_vertex(t,v);		   
+	index_t lv = C.triangle_find_vertex(t,v);
 	t = C.triangle_adjacent(t, (lv + 1)%3);
     } while(t != C.vertex_triangle(v));
 }
@@ -120,7 +120,7 @@ between the `ConvexCell` and a convex polytope (for instance unit cube), as foll
    C.clip_by_plane(vec4( 1.0, 0.0, 0.0, 0.0));
    C.clip_by_plane(vec4(-1.0, 0.0, 0.0, 1.0));
    C.clip_by_plane(vec4( 0.0, 1.0, 0.0, 0.0));
-   C.clip_by_plane(vec4( 0.0,-1.0, 0.0, 1.0));	
+   C.clip_by_plane(vec4( 0.0,-1.0, 0.0, 1.0));
    C.clip_by_plane(vec4( 0.0, 0.0, 1.0, 0.0));
    C.clip_by_plane(vec4( 0.0, 0.0,-1.0, 1.0));
    C.compute_geometry();
@@ -151,7 +151,7 @@ void Lloyd_iteration() {
 	vec3 g = C.barycenter();
 	new_points[3*v]   = g.x;
 	new_points[3*v+1] = g.y;
-	new_points[3*v+2] = g.z;		
+	new_points[3*v+2] = g.z;
     }
     // In periodic mode, points may escape out of
     // the domain. Relocate them in [0,1]^3
@@ -181,6 +181,5 @@ A weighted triangulation can be computed as follows:
    delaunay_->compute()
 ```
 where `vertices` is a pointer to an array of `3*n` coordinates, and weights is a pointer to
-an array of `n` values. Then, the dual diagram (called a Laguerre diagram) can be constructed using 
+an array of `n` values. Then, the dual diagram (called a Laguerre diagram) can be constructed using
 the `copy_Laguerre_cell_from_Delaunay()` function, just as before.
-
