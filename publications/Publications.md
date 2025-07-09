@@ -5,6 +5,8 @@ _To add a ref to your own project or publication, send me an email or pull reque
 Projects, softwares, companies using geogram
 --------------------------------------------
 
+- [Virtual Organics](https://virtualorganics.github.io/Geogram-Three.js/) Geogram meets Three.js !!
+
 - COSMOGRAM - Inria Action Exploratoire
 
 - [Erhe](https://github.com/tksuoran/erhe) C++ library for modern OpenGL experiments
