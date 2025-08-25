@@ -5,6 +5,8 @@ _To add a ref to your own project or publication, send me an email or pull reque
 Projects, softwares, companies using geogram
 --------------------------------------------
 
+- [Robust slicer for Vtk](https://projectweek.na-mic.org/PW42_2025_GranCanaria/Projects/RobustBooleanOperationsLibraryForVtkSlicer/)
+
 - [Virtual Organics](https://virtualorganics.github.io/Geogram-Three.js/) Geogram meets Three.js !!
 
 - COSMOGRAM - Inria Action Exploratoire
