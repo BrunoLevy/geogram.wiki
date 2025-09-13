@@ -23,7 +23,7 @@ Functions to load and save meshes are declared in [geogram/mesh/mesh_io.h](https
         const Mesh& M, const std::string& filename,
         const MeshIOFlags& ioflags = MeshIOFlags()
    );
-```   
+```
 
 where `MeshIOFlags` is a class used to specify which mesh elements
 (vertices, edges, facets, volumetric cells) and which attributes to
@@ -46,7 +46,7 @@ Geogram supports the following mesh file formats:
 
 It is possible to add your own formats by subclassing the `MeshIOHandler`
 class, and using the `geo_register_MeshIOHandler_creator()` macro. One
-can refer to the function `mesh_io_initialize()` at the end of 
+can refer to the function `mesh_io_initialize()` at the end of
 [geogram/mesh/mesh_io.cpp](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/mesh/mesh_io.cpp) for an example.
 
 Triangulated and polygonal meshes
@@ -139,13 +139,13 @@ multiple reasons:
 - copying a mesh is trivial when using arrays
 - storing attributes is just a matter of adding a couple of arrays
   (more on this below)
-- displaying a mesh is just a matter of sending the vertex and 
+- displaying a mesh is just a matter of sending the vertex and
   incidence arrays to the GPU
 - code parallelization is easier and more efficient for loops operating on plain arrays
   than for pointer-based data structures.
-  
-However, using incidence and adjacency arrays, we lose an advantage of Hafledge:  
-- some operations (for instance, traversing the border) are easier 
+
+However, using incidence and adjacency arrays, we lose an advantage of Hafledge:
+- some operations (for instance, traversing the border) are easier
   to implement using Halfedge.
 
 For this reason, there is a
@@ -153,7 +153,7 @@ For this reason, there is a
 "emulation layer" that provides halfedge-like access to a `Mesh`.
 
 Another argument for Halfedge is the following one:
-- with a halfedge-based data structure, creating and deleting an 
+- with a halfedge-based data structure, creating and deleting an
   element (vertex, halfedge or facet) takes constant time (`O(1)`)
 
 Clearly, with an array-based data structure, deleting an arbitrary
@@ -169,10 +169,10 @@ operations deletes a set of elements, as follows:
 ```
 
 where `vertices_to_delete` is a `vector<index_t>` of size
-`M.vertices.nb()` (number of vertices) with its entries set 
+`M.vertices.nb()` (number of vertices) with its entries set
 to `0` for vertices to keep and `1` for vertices to delete.
 Internally it computes the permutations to be applied to the
-arrays and applies them, which takes `O(n)`. 
+arrays and applies them, which takes `O(n)`.
 
 The same function exists for mesh facets (and also for mesh
 cells, more on this below):
@@ -182,7 +182,7 @@ cells, more on this below):
 
 where `facets_to_delete` is a  `vector<index_t>` of size
 `M.facets.nb()`. The second argument of the function is a boolean,
-if set to true (which is the default), then dangling vertices (with 
+if set to true (which is the default), then dangling vertices (with
 no facet incident to them) are deleted as well.
 
 This design choice (incidence and adjacency arrays instead of
@@ -197,18 +197,18 @@ Tetrahedralized and hybrid volumetric meshes
 Geogram's `Mesh` data structure can also store volumetric cells. The
 volumetric part of the `Mesh` can share the same vertices as the
 surfacic part, and some file formats (`.mesh`,`.geogram`) support
-meshes with both surfacic and volumetric information. 
+meshes with both surfacic and volumetric information.
 
 Volumetric meshes have a collection of cells, that can be accessed
 through `M.cells`:
 
 - `M.cells.nb()`: as you have guessed, returns the number of cells
 - `M.cells.type(c)`: where `c` is a cell index between `0` and
-  `M.cells.nb()-1`, returns the type of the cell, that is, one of 
+  `M.cells.nb()-1`, returns the type of the cell, that is, one of
   `MESH_TET`, `MESH_HEX`, `MESH_PRISM`, `MESH_PYRAMID` and `MESH_CONNECTOR`
 - `M.cells.nb_vertices(c)`, `M.cells.vertex(c,lv)`: query cell indicence
 - `M.cells.nb_facets(c)`, `M.cells.adjacent(c,lf)`: query cell adjacency
-- `M.cells.facet_nb_vertices(c,lf)`, `M.cells.facet_vertex(c,lf,lv)`: 
+- `M.cells.facet_nb_vertices(c,lf)`, `M.cells.facet_vertex(c,lf,lv)`:
    query cell indicence by local facet index and local vertex index in
    facet.
 
@@ -219,7 +219,7 @@ what is used for polygonal meshes. A `Mesh` can be made of an arbitrary
 mixture of tetrahedra, hexahedra, prisms and pyramids. There is an
 additional type of cell (`MESH_CONNECTOR`) used to represent
 non-conformal hybrid meshes where two triangular facets can be
-connected to a quadrangular facet. 
+connected to a quadrangular facet.
 
 For tetrahedral meshes, storage is optimized and CRS cell pointers
 array is not stored. One can determine if optimized storage is used
@@ -256,7 +256,7 @@ attached to a mesh. In addition, the attribute system can be extended to new use
 
 Geogram attributes can be attached to everything in a mesh that has an index, this includes:
 - Vertices
-- Edges 
+- Edges
 - Facets
 - Facet corners (that is, a vertex seen from a facet, or a facet edge seen from a facet)
 - Cells
@@ -264,7 +264,7 @@ Geogram attributes can be attached to everything in a mesh that has an index, th
 - Cell facets (that is, a facet cell seen from a cell)
 
 One can create and access attributes using the `Attribute<T>` template, declared in
-[geogram/attributes.h](https://brunolevy.github.io/geogram/attributes_8h.html). 
+[geogram/attributes.h](https://brunolevy.github.io/geogram/attributes_8h.html).
 
 ```c++
    Attribute<double> density(M.vertices.attributes(), "density");
@@ -281,10 +281,8 @@ of the following types can be used: `Numeric::uint8`, `char`, `int`,
 `unsigned int`, `index_t`, `signed_index_t`, `float`, `double`,
 `vec2`, `vec3`.
 
-_advanced_ In addition, user attribute types can be used. But 
-there is a restriction: the user class canot do dynamic allocation, 
-it needs to be a "Plain Ordinary DataType", that is, a class that 
-can be safely copied using `memcpy()`. Before using a new attribute type,
+_advanced_ In addition, user attribute types can be used.
+Before using a new attribute type,
 one needs to declare it (only once, at initialization), using
 `geo_register_attribute_type<type>("name")` (see
 [geogram/common.cpp](https://github.com/BrunoLevy/geogram/blob/main/src/lib/geogram/basic/common.cpp)
@@ -330,7 +328,7 @@ vectors:
       vec3 N = ...;
       vertex_normal[3*v  ] = N.x;
       vertex_normal[3*v+1] = N.y;
-      vertex_normal[3*v+2] = N.z;      
+      vertex_normal[3*v+2] = N.z;
    }
 ```
 
@@ -344,7 +342,7 @@ follows:
       Logger::err("MyStuff") << "vertex normal attribute is not defined "
       			     << "or of invalid dimension"
 			     << std::endl;
-      return;			     
+      return;
    }
    ...
 ```
@@ -362,4 +360,3 @@ Visualizing a mesh with Vorpaview
 The bundled [Vorpaview](https://github.com/BrunoLevy/geogram/wiki/Vorpaview)
 program can visualize surfacic and volumetric meshes,
 and the attributes attached to the mesh elements.
-
