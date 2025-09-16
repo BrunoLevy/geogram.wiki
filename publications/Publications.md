@@ -74,6 +74,7 @@ Publications
 
 2025
 ----
+- _Large Scale Semi-Discrete Optimal Transport with Distributed Voronoi Diagrams_, B. Lévy, N. Ray, Q. Mérigot, H. Leclerc, [Journal of Computational Physics](https://doi.org/10.1016/j.jcp.2025.114374),[arXiv](https://arxiv.org/abs/2406.04192)
 
 - _Exact predicates, exact constructions and combinatorics for mesh CSG_, B. Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/3744642),[arXiv](https://arxiv.org/abs/2405.12949)
 
@@ -84,10 +85,9 @@ Publications
 2024
 ----
 
-- _Large scale semi-discrete optimal transport with distributed Voronoi diagrams_, B. Lévy, [arXiv](https://arxiv.org/abs/2406.04192)
-
 - _Monge-Ampère gravity: from the large deviation principle to cosmological simulations through optimal transport_,
-   B. Lévy, Y. Brenier, R. Mohayaee, [arXiv](https://arxiv.org/abs/2404.07697)
+   B. Lévy, Y. Brenier, R. Mohayaee,
+   [Physical Review D](https://doi.org/10.1103/PhysRevD.110.063550), [arXiv](https://arxiv.org/abs/2404.07697)
 
 - _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, Physical Review D, [arXiv](https://arxiv.org/abs/2403.11951)
 
