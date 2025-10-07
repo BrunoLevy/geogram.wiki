@@ -122,10 +122,8 @@ Things to do when creating a new release
 How to update a single submodule to latest version
 --------------------------------------------------
 ```
- $ cd <submodule dir>
- $ git pull origin HEAD
- $ cd ..
- $ git add <submodule dir>
+ $ git submodule update --remove <submodule path>
+ $ git add <submodule path>
  $ git commit
 ```
 
