@@ -122,9 +122,15 @@ Things to do when creating a new release
 How to update a single submodule to latest version
 --------------------------------------------------
 ```
- $ git submodule update --remove <submodule path>
+ $ git submodule update --remote <submodule path>
  $ git add <submodule path>
  $ git commit
+```
+
+Note that this sometimes creates a "detached HEAD" state (?). Some commands to recover (?) ... but I'd like to understand what's going on ...
+```
+  $ git branch (to see the branches)
+  $ git switch main (to get back there from the detached HEAD)
 ```
 
 How to update all submodules to latest version
