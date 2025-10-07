@@ -118,3 +118,19 @@ Things to do when creating a new release
  $ git push
 ```
 9. in `CMakeLists.txt`, increment version number and `set(VORPALINE_VERSION_RC TRUE)`
+
+How to update a single submodule to latest version
+--------------------------------------------------
+```
+ $ cd <submodule dir>
+ $ git pull origin HEAD
+ $ cd ..
+ $ git add <submodule dir>
+ $ git commit
+```
+
+How to update all submodules to latest version
+----------------------------------------------
+```
+ $ git submodule update --recursive --remote
+```
