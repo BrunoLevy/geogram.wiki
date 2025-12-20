@@ -86,6 +86,12 @@ Publications
 
 - _Validity-first automatic polycube labeling for CAD models_, S. Mestrallet, C. Bourcier, F. Ledoux, International Meshing Roundtable, 2025 [PDF](https://internationalmeshingroundtable.com/assets/papers/2025/1008-compressed.pdf)
 
+- _World of Forms: Deformable geometric templates for one-shot surface meshing in coronary CT angiography}_, R. L.M. van Herten, I. Lagogiannis, J. M. Wolterink, S. Bruns, E. R. Meulendijks, D. Dey, J.R. de Groot, J. P. Henriques, R. N. Planken, S. Saitta and I. Isgum [Medical Image Analysis](https://doi.org/10.1016/j.media.2025.103582)
+
+- _Closed-Form Construction of Voronoi Diagrams with Star-Shaped Metrics_, H. Zhou, L. Numerow, S. Coros and B. Thomaszewski, Closed-Form Construction of Voronoi Diagrams with Star-Shaped Metrics, [ACM Transactions on Graphics](https://doi.org/10.1145/3763296)
+
+- _SALVE: A 3D Reconstruction Benchmark of Wounds from Consumer-Grade Videos_, R. Chierchia, L. Lebrat, D. Ahmedt-Aristizabal, O. Salvado, C. Fookes, R. Santa Cruz, [2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)](https://doi.org/10.1109/WACV61041.2025.00413)
+
 2024
 ----
 
@@ -94,6 +100,8 @@ Publications
    [Physical Review D](https://doi.org/10.1103/PhysRevD.110.063550), [arXiv](https://arxiv.org/abs/2404.07697)
 
 - _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, Physical Review D, [arXiv](https://arxiv.org/abs/2403.11951)
+
+- _A Lagrangian shape and topology optimization framework based on semi-discrete optimal transport_, C. Dapogny, B. Lévy and E. Oudet [arXiv](https://arxiv.org/abs/2409.07873)
 
 - _On the numerical approximation of blaschke–santal diagrams using centroidal voronoi tessellations_, B. Bogosel, G. Buttazo and E. Oudet, ESAIM: M2AN [DOI](https://doi.org/10.1051/m2an/2023092) [pdf](https://www.esaim-m2an.org/articles/m2an/pdf/2024/01/m2an230050.pdf)
 
