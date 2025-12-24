@@ -5,6 +5,8 @@ _To add a ref to your own project or publication, send me an email or pull reque
 Projects, softwares, companies using geogram
 --------------------------------------------
 
+- [LAVA Voronoi Mesher](https://www.nas.nasa.gov/pubs/ams/2025/06-12-25.html), NASA Ames Research Center [DOI](https://arc.aiaa.org/doi/10.2514/6.2024-4306) [pdf](https://ntrs.nasa.gov/api/citations/20240008543/downloads/LAVA_Voronoi_Aviation24_compressed.pdf)
+
 - [Semi-discrete OT](https://github.com/SemiDiscreteOT/SemiDiscreteOT)
 
 - [Robust slicer for Vtk](https://projectweek.na-mic.org/PW42_2025_GranCanaria/Projects/RobustBooleanOperationsLibraryForVtkSlicer/)
@@ -102,6 +104,11 @@ Publications
 - _Displacement Field Analysis via Optimal Transport: Multi-Tracer Approach to Cosmological Reconstruction_, F. Nikakhtar, R. K. Sheth, N. Padmanabhan, B. Lévy, R. Mohayaee, Physical Review D, [arXiv](https://arxiv.org/abs/2403.11951)
 
 - _A Lagrangian shape and topology optimization framework based on semi-discrete optimal transport_, C. Dapogny, B. Lévy and E. Oudet [arXiv](https://arxiv.org/abs/2409.07873)
+
+- _LAVA Voronoi Mesher for Wall-Modeled Large-Eddy Simulations_, V. Sousa,
+A. K. Rodgers, K. Sriram, E. Sozer, M. F. Barad, G.-D. Stich, F. Cadieux
+ and J. Duensing, AIAA Aviation Forum and Ascend, 2024
+ [DOI](https://arc.aiaa.org/doi/10.2514/6.2024-4306) [pdf](https://ntrs.nasa.gov/api/citations/20240008543/downloads/LAVA_Voronoi_Aviation24_compressed.pdf)
 
 - _On the numerical approximation of blaschke–santal diagrams using centroidal voronoi tessellations_, B. Bogosel, G. Buttazo and E. Oudet, ESAIM: M2AN [DOI](https://doi.org/10.1051/m2an/2023092) [pdf](https://www.esaim-m2an.org/articles/m2an/pdf/2024/01/m2an230050.pdf)
 
