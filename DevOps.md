@@ -110,9 +110,8 @@ Things to do when creating a new release
 9. Graphite:
 ```
  $ git clone https://github.com/BrunoLevy/GraphiteThree.git
- $ cd geogram
- $ git pull origin main
- $ cd ..
+ $ cd GraphiteThree
+ $ git submodule update --remote geogram
  $ git add geogram
  $ git commit -a
  $ git push
