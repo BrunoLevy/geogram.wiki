@@ -38,8 +38,10 @@ To run a command-line application, you can use `nodejs` with the
 as follows:
 
 ```
-$ nodejs build/Emscripten-clang-Release/bin/vorpalite.js
+$ nodejs --no-experimental-fetch build/Emscripten-clang-Release/bin/vorpalite.js
 ```
+
+(the `--no-experimental-fetch` option is required else nodejs crashes)
 
 There is something special to know about files: normally Javascript applications
 cannot access files in the local file system without doing something special.
@@ -54,7 +56,7 @@ Hence, to remesh `my_mesh.obj` and store the result in `my_output.geogram`, both
 in the current working directory, one needs to do:
 
 ```
-$ nodejs build/Emscripten-clang-Release/bin/vorpalite.js working/my_mesh.obj working/my_output.geogram
+$ nodejs --no-experimental-fetch build/Emscripten-clang-Release/bin/vorpalite.js working/my_mesh.obj working/my_output.geogram
 ```
 
 Note: it is between 5x to 10x slower than with a natively compiled
@@ -122,6 +124,6 @@ Basic demos
 
 _Final note_: please remember that transpiled Geogram programs are
 between 5x and 10x slower than their native versions. If you
-want the best experience with Geogram, I highly recommend using 
-a version compiled for your processor/OS (but these transpiled 
+want the best experience with Geogram, I highly recommend using
+a version compiled for your processor/OS (but these transpiled
 versions can be used to occasionaly repair/remesh small meshes).
