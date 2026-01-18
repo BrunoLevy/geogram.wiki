@@ -12,8 +12,8 @@ Geogram received the [Symposium on Geometry Processing Software Award](http://aw
 in 2023.
 
 Geogram contains the main results in Geometry Processing from the former
-ALICE Inria project, that is, more than [30 research articles](Publications) 
-published in ACM SIGGRAPH, ACM Transactions on Graphics, Symposium on Geometry 
+ALICE Inria project, that is, more than [30 research articles](Publications)
+published in ACM SIGGRAPH, ACM Transactions on Graphics, Symposium on Geometry
 Processing and Eurographics. It was supported by two grants from the
 European Research Council (ERC): GOODSHAPE and VORPALINE.
 
@@ -24,9 +24,13 @@ Compiling
   - [Instructions for Linux](compiling_Linux)
   - [Instructions for Windows](compiling_Windows)
   - [Instructions for OS/X](compiling_MacOS)
-  - [Instructions for Android](https://github.com/BrunoLevy/geogram.android#geogramandroid)  
+  - [Instructions for Android](https://github.com/BrunoLevy/geogram.android#geogramandroid)
   - [Instructions for MingW/plain Makefile](compiling_Makefile)
   - [Instructions for Emscripten](compiling_Emscripten)
+
+Get started (use geogram in your own project)
+---------------------------------------------
+  - Sebastien Mestrallet wrote a nice tutorial [here](https://github.com/LIHPC-Computational-Geometry/geogram-boilerplate), with a template to create your own geogram application (command line or graphic user interface).
 
 Releases
 --------
