@@ -9,6 +9,8 @@ Projects, softwares, companies using geogram
 
 - [Semi-discrete OT](https://github.com/SemiDiscreteOT/SemiDiscreteOT)
 
+- [geogram boilerplate](https://github.com/LIHPC-Computational-Geometry/geogram-boilerplate): nice tutorial by Sebastien Mestrallet to develop your own geograp apps
+
 - [Robust slicer for Vtk](https://projectweek.na-mic.org/PW42_2025_GranCanaria/Projects/RobustBooleanOperationsLibraryForVtkSlicer/)
 
 - [Virtual Organics](https://virtualorganics.github.io/Geogram-Three.js/) Geogram meets Three.js !!
