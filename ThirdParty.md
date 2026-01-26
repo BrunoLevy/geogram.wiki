@@ -1,6 +1,6 @@
 # Third party libraries used by geogram
 
-System 
+System
 ------
 - [LUA](https://www.lua.org), [license(MIT)](https://www.lua.org/license.html)
     The LUA programming language.
@@ -44,6 +44,7 @@ Graphics and GUI
 - [ImGuiColorTextEdit](https://github.com/BalazsJako/ImGuiColorTextEdit),
      [license(MIT)](https://github.com/BalazsJako/ImGuiColorTextEdit/blob/master/LICENSE),
      A text editor for Dear ImGui.
+- [ImOGuizmo](https://github.com/fknfilewalker/imoguizmo) [license(MIT)](https://github.com/fknfilewalker/imoguizmo/blob/main/LICENSE) 3D rotation gizmo.
 - [imgui-lua-bindings](https://github.com/patrickriordan/imgui_lua_bindings),  [license](https://github.com/patrickriordan/imgui_lua_bindings#License)
    Glue to be able to call Dear Imgui functions from LUA.
 - [GLFW](https://www.glfw.org/), [license(zlib/libpng)](https://www.glfw.org/license.html),
@@ -56,4 +57,3 @@ Fonts
 - [cousine regular](https://fonts.google.com/specimen/Cousine), License: SIL Open Font License, Version 1.1
 - [roboto medium](https://fonts.google.com/specimen/Roboto), License: Apache License 2.0
 - [fa_brands, fa_regular, fa_solid](https://fontawesome.com/)
-
