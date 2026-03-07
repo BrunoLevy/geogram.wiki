@@ -78,13 +78,16 @@ Projects, softwares, companies using geogram
 Publications
 ------------
 
+2026
+----
+- _Efficient numerical strategies for entropy-regularized semi-discrete optimal transport_, Moaad Khamlich, Francesco Romor, Gianluigi Rozza,
+[Computer Methods in Applied Mechanics and Engineering](https://doi.org/10.1016/j.cma.2026.118821) [arXiv](https://arxiv.org/abs/2507.23602)
+
 2025
 ----
 - _Large Scale Semi-Discrete Optimal Transport with Distributed Voronoi Diagrams_, B. Lévy, N. Ray, Q. Mérigot, H. Leclerc, [Journal of Computational Physics](https://doi.org/10.1016/j.jcp.2025.114374),[arXiv](https://arxiv.org/abs/2406.04192)
 
 - _Exact predicates, exact constructions and combinatorics for mesh CSG_, B. Lévy, [ACM Transactions on Graphics](https://dl.acm.org/doi/10.1145/3744642),[arXiv](https://arxiv.org/abs/2405.12949)
-
-- _Efficient Numerical Strategies for Entropy-Regularized Semi-Discrete Optimal Transport_, Moaad Khamlich and Francesco Romor and Gianluigi Rozza, [arXiv](https://arxiv.org/abs/2507.23602)
 
 - _Generation of an optimal triangulated irregular network for topographic surface via optimal transport theory_, F. Li, H. Zhu, W. Li, C. Liu, J. Ma, L. Li, Geo-spatial information science [link](https://www.tandfonline.com/doi/full/10.1080/10095020.2024.2446306#d1e255)
 
