@@ -1,6 +1,6 @@
 # Geogram documentation
 
-[[https://github.com/BrunoLevy/geogram/wiki/geogram_banner_2026_2.png]]
+[[https://github.com/BrunoLevy/geogram/wiki/geogram_banner_2026_3.png]]
 
 Geogram is a programming library with geometric algorithms. It has
 geometry-processing functionalities (reconstruction, parameterization,
