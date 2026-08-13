@@ -48,6 +48,11 @@ Programmer's reference manual
 -----------------------------
   - [All classes and functions](https://brunolevy.github.io/geogram/)
 
+Language bindings
+-----------------
+  - Python, Node.js, WebAssembly, TypeScript and Lua: [Rosetta geogram](https://github.com/rosetta-bindings/geogram-rosetta)
+  - Python, Lua: [pyGeogram](https://github.com/BrunoLevy/pygeogram)
+
 Mini tutorials and example programs
 -----------------------------------
 
