@@ -104,6 +104,7 @@ Examples
 Applications
 ------------
 - [GeoBox](https://brunolevy.github.io/geogram.run/geobox.html) _(geometry processing in your browser)_
+- [GeoCSG](https://brunolevy.github.io/geogram.run/geogram_demo_CSG) _(a very basic OpenSCAD-like CSG modeler in your browser)_
 - [GeoCod](https://brunolevy.github.io/geogram.run/geocod.html) _(teaching how to code, for kids)_
 - [GeoShade](https://brunolevy.github.io/geogram.run/geoshade.html) _(teaching GLSL, with examples from ShaderToy)_
 
