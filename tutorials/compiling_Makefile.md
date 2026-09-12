@@ -14,15 +14,15 @@ The default configuration is meant to be used with:
 Quick compilation guide
 -----------------------
 ```
-$ git clone https://github.com/BrunoLevy/geogram.git
-$ cd geogram
-$ tools/MakeMake.sh
-$ cd build/simple_make
-$ make
+git clone https://github.com/BrunoLevy/geogram.git
+cd geogram
+tools/MakeMake.sh
+cd build/simple_make
+make
 ```
 
 By default, this creates a static library (`libgeogram_static.a`) and
-compiles an example program (`vorpalite_static.exe`). 
+compiles an example program (`vorpalite_static.exe`).
 
 One can edit the Makefile to change the compiler name and compiling
 options.
@@ -32,4 +32,4 @@ Additional information
 To get latest version of submodules:
 ```
    git submodule update --recursive --remote
-```   
+```

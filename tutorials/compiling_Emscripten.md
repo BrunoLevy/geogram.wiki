@@ -17,11 +17,11 @@ Prerequisites
 Compiling under Linux
 ---------------------
 ```
-$ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
-$ cd geogram
-$ configure.sh Emscripten-clang
-$ cd build/Emscripten-clang-Release
-$ make -j 4
+git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
+cd geogram
+configure.sh Emscripten-clang
+cd build/Emscripten-clang-Release
+make -j 4
 ```
 
 For each application, this generates a `.js` and a `.wasm` file in the
@@ -38,7 +38,7 @@ To run a command-line application, you can use `nodejs` with the
 as follows:
 
 ```
-$ nodejs --no-experimental-fetch build/Emscripten-clang-Release/bin/vorpalite.js
+nodejs --no-experimental-fetch build/Emscripten-clang-Release/bin/vorpalite.js
 ```
 
 (the `--no-experimental-fetch` option is required else nodejs crashes)
@@ -56,7 +56,7 @@ Hence, to remesh `my_mesh.obj` and store the result in `my_output.geogram`, both
 in the current working directory, one needs to do:
 
 ```
-$ nodejs --no-experimental-fetch build/Emscripten-clang-Release/bin/vorpalite.js working/my_mesh.obj working/my_output.geogram
+nodejs --no-experimental-fetch build/Emscripten-clang-Release/bin/vorpalite.js working/my_mesh.obj working/my_output.geogram
 ```
 
 Note: it is between 5x to 10x slower than with a natively compiled
@@ -82,8 +82,8 @@ Each graphic application needs a webpage that encapsulates it. There
 is in geogram a script for creating this webpage automatically:
 
 ```
-$ cd build/Emscripten-clang-Release/bin
-$ ../../../tools/gen_emscripten_html.sh geobox
+cd build/Emscripten-clang-Release/bin
+../../../tools/gen_emscripten_html.sh geobox
 ```
 
 Testing an application locally
@@ -94,8 +94,8 @@ needs to load `geobox.js` that loads in turn `geobox.wasm`).
 In most case you'll need to launch a webserver
 for that ! But python has a builtin one that is easy to start:
 ```
-$ python -m http.server &
-$ firefox http://localhost:8000/geobox.html
+python -m http.server &
+firefox http://localhost:8000/geobox.html
 ```
 
 Examples

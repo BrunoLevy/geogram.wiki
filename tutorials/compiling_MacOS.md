@@ -8,11 +8,11 @@ Prerequisites
 Quick compilation guide
 -----------------------
 ```
-$ git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
-$ cd geogram
-$ ./configure.sh
-$ cd build/Darwin-clang-dynamic-Release
-$ make -j 8
+git clone --recurse-submodules https://github.com/BrunoLevy/geogram.git
+cd geogram
+./configure.sh
+cd build/Darwin-clang-dynamic-Release
+make -j 8
 ```
 
 This will compile the geogram library as well as demo programs. Demo
@@ -27,8 +27,8 @@ To get latest version of submodules:
 
 To compile additional [exploragram](https://github.com/BrunoLevy/exploragram) library:
 ```
-$ cd geogram/src/lib
-$ git clone https://github.com/BrunoLevy/exploragram.git
+cd geogram/src/lib
+git clone https://github.com/BrunoLevy/exploragram.git
 ```
 (then reconfigure and make)
 
