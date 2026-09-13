@@ -83,6 +83,8 @@ Publications
 2026
 ----
 
+- _Optimal Transport for Fluids, New and Old_, C. Plateau-Holleville and B. Lévy [SIGGRAPH 2026 courses](https://dl.acm.org/doi/full/10.1145/3799820.3812498)
+
 - _Optimal Transport for Fluids, New and Old_, C. Plateau-Holleville and B. Lévy [Eurographics 2026 courses](https://diglib.eg.org/items/68a80136-18af-4e23-aacd-51eca52b3646)
 
 - _Efficient numerical strategies for entropy-regularized semi-discrete optimal transport_, Moaad Khamlich, Francesco Romor, Gianluigi Rozza,
