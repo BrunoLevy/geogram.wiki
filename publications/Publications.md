@@ -90,6 +90,15 @@ Publications
 - _Efficient numerical strategies for entropy-regularized semi-discrete optimal transport_, Moaad Khamlich, Francesco Romor, Gianluigi Rozza,
 [Computer Methods in Applied Mechanics and Engineering](https://doi.org/10.1016/j.cma.2026.118821) [arXiv](https://arxiv.org/abs/2507.23602)
 
+- _Mapping forest structure: A 3D deep learning benchmark for ground-based LiDAR_, Diego Laino, Carlos Cabo, Romain Janvier, Celestino Ordonez, Rodolfo Bolanos, Stefan H. Doerr, Andrew T. Hudak, Cristina Santin, [ISPRS J. of Photogrammery and Remote Sensing, 2026](https://www.sciencedirect.com/science/article/pii/S0924271626004004)
+
+- _RTF2Mesh: Restricted Tangent Face Based Mesh Compression With Neural Displacement Fields_, Longdu Liu, Jiqiang Huang, Jing Chi, Minfeng Xu, Shiqing Xin, Lin Lu
+[IEEE TVCG, 2026](https://ieeexplore.ieee.org/abstract/document/11577177)
+
+- _Neural Centroidal Voronoi Tesselations_, J Xu, B Pang, R Xu, X Zhang, Y Liu, F Zhu [arXiv 2026](https://arxiv.org/abs/2609.08497)
+
+- _A Remeshing Method via Adaptive Multiple Original-Facet-Clipping and Centroidal Voronoi Tessellation_, Yue Fei, Jingjing Liu, Yuyou Yao, Yusheng Peng, Liping Zheng [3DV 2026](https://ieeexplore.ieee.org/abstract/document/11533326)
+
 2025
 ----
 - _Large Scale Semi-Discrete Optimal Transport with Distributed Voronoi Diagrams_, B. Lévy, N. Ray, Q. Mérigot, H. Leclerc, [Journal of Computational Physics](https://doi.org/10.1016/j.jcp.2025.114374),[arXiv](https://arxiv.org/abs/2406.04192)
