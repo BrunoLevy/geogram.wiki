@@ -99,6 +99,10 @@ Publications
 
 - _A Remeshing Method via Adaptive Multiple Original-Facet-Clipping and Centroidal Voronoi Tessellation_, Yue Fei, Jingjing Liu, Yuyou Yao, Yusheng Peng, Liping Zheng [3DV 2026](https://ieeexplore.ieee.org/abstract/document/11533326)
 
+- _CVT-GS: Learning to Simplify 3D Gaussian Splatting with Centroidal Voronoi Tessellation_, Bingxian Li, Yilong Li, Jingliang Peng, Peng-Shuai Wang, Fei Zhu, Guozheng Li, Chi Harold Liu, Guoping Wang, Bo Pang, [arXiv 2026](https://arxiv.org/abs/2609.08730)
+
+- _FerriteHyperelastic.jl: A Julia Package for Finite Element Analysis of Hyperelastic Materials_, A Alibakhshi, K Aghani, L Saucedo-Mora, G Lorenzo, [engrXiv 2026](https://engrxiv.org/preprint/view/5615)
+
 2025
 ----
 - _Large Scale Semi-Discrete Optimal Transport with Distributed Voronoi Diagrams_, B. Lévy, N. Ray, Q. Mérigot, H. Leclerc, [Journal of Computational Physics](https://doi.org/10.1016/j.jcp.2025.114374),[arXiv](https://arxiv.org/abs/2406.04192)
