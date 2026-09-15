@@ -83,25 +83,26 @@ Publications
 2026
 ----
 
-- _Optimal Transport for Fluids, New and Old_, C. Plateau-Holleville and B. Lévy [SIGGRAPH 2026 courses](https://dl.acm.org/doi/full/10.1145/3799820.3812498)
+- _Optimal Transport for Fluids, New and Old_, C. Plateau-Holleville and B. Lévy, 2026 [SIGGRAPH courses](https://dl.acm.org/doi/full/10.1145/3799820.3812498)
 
-- _Optimal Transport for Fluids, New and Old_, C. Plateau-Holleville and B. Lévy [Eurographics 2026 courses](https://diglib.eg.org/items/68a80136-18af-4e23-aacd-51eca52b3646)
+- _Optimal Transport for Fluids, New and Old_, C. Plateau-Holleville and B. Lévy, 2026 [Eurographics courses](https://diglib.eg.org/items/68a80136-18af-4e23-aacd-51eca52b3646)
 
-- _Efficient numerical strategies for entropy-regularized semi-discrete optimal transport_, Moaad Khamlich, Francesco Romor, Gianluigi Rozza,
+- _Optimal Transport Reconstruction of Biased Tracers in Primordial Non-Gaussian Fields_, Farnik Nikakhtar, Ravi K. Sheth, Nikhil Padmanabhan, Bruno Lévy, Roya Mohayaee, 2026, Physical Review D, [arXiv](https://arxiv.org/abs/2606.01529)
+
+- _Efficient numerical strategies for entropy-regularized semi-discrete optimal transport_, Moaad Khamlich, Francesco Romor, Gianluigi Rozza, 2026,
 [Computer Methods in Applied Mechanics and Engineering](https://doi.org/10.1016/j.cma.2026.118821) [arXiv](https://arxiv.org/abs/2507.23602)
 
-- _Mapping forest structure: A 3D deep learning benchmark for ground-based LiDAR_, Diego Laino, Carlos Cabo, Romain Janvier, Celestino Ordonez, Rodolfo Bolanos, Stefan H. Doerr, Andrew T. Hudak, Cristina Santin, [ISPRS J. of Photogrammery and Remote Sensing, 2026](https://www.sciencedirect.com/science/article/pii/S0924271626004004)
+- _Mapping forest structure: A 3D deep learning benchmark for ground-based LiDAR_, Diego Laino, Carlos Cabo, Romain Janvier, Celestino Ordonez, Rodolfo Bolanos, Stefan H. Doerr, Andrew T. Hudak, Cristina Santin, 2026, [ISPRS J. of Photogrammery and Remote Sensing](https://www.sciencedirect.com/science/article/pii/S0924271626004004)
 
-- _RTF2Mesh: Restricted Tangent Face Based Mesh Compression With Neural Displacement Fields_, Longdu Liu, Jiqiang Huang, Jing Chi, Minfeng Xu, Shiqing Xin, Lin Lu
-[IEEE TVCG, 2026](https://ieeexplore.ieee.org/abstract/document/11577177)
+- _RTF2Mesh: Restricted Tangent Face Based Mesh Compression With Neural Displacement Fields_, Longdu Liu, Jiqiang Huang, Jing Chi, Minfeng Xu, Shiqing Xin, Lin Lu, 2026, [IEEE TVCG](https://ieeexplore.ieee.org/abstract/document/11577177)
 
-- _Neural Centroidal Voronoi Tesselations_, J Xu, B Pang, R Xu, X Zhang, Y Liu, F Zhu [arXiv 2026](https://arxiv.org/abs/2609.08497)
+- _Neural Centroidal Voronoi Tesselations_, J Xu, B Pang, R Xu, X Zhang, Y Liu, F Zhu, 2026, [arXiv](https://arxiv.org/abs/2609.08497)
 
-- _A Remeshing Method via Adaptive Multiple Original-Facet-Clipping and Centroidal Voronoi Tessellation_, Yue Fei, Jingjing Liu, Yuyou Yao, Yusheng Peng, Liping Zheng [3DV 2026](https://ieeexplore.ieee.org/abstract/document/11533326)
+- _A Remeshing Method via Adaptive Multiple Original-Facet-Clipping and Centroidal Voronoi Tessellation_, Yue Fei, Jingjing Liu, Yuyou Yao, Yusheng Peng, Liping Zheng, 2026 [3DV](https://ieeexplore.ieee.org/abstract/document/11533326)
 
-- _CVT-GS: Learning to Simplify 3D Gaussian Splatting with Centroidal Voronoi Tessellation_, Bingxian Li, Yilong Li, Jingliang Peng, Peng-Shuai Wang, Fei Zhu, Guozheng Li, Chi Harold Liu, Guoping Wang, Bo Pang, [arXiv 2026](https://arxiv.org/abs/2609.08730)
+- _CVT-GS: Learning to Simplify 3D Gaussian Splatting with Centroidal Voronoi Tessellation_, Bingxian Li, Yilong Li, Jingliang Peng, Peng-Shuai Wang, Fei Zhu, Guozheng Li, Chi Harold Liu, Guoping Wang, Bo Pang, 2026, [arXiv 2026](https://arxiv.org/abs/2609.08730)
 
-- _FerriteHyperelastic.jl: A Julia Package for Finite Element Analysis of Hyperelastic Materials_, A Alibakhshi, K Aghani, L Saucedo-Mora, G Lorenzo, [engrXiv 2026](https://engrxiv.org/preprint/view/5615)
+- _FerriteHyperelastic.jl: A Julia Package for Finite Element Analysis of Hyperelastic Materials_, A Alibakhshi, K Aghani, L Saucedo-Mora, G Lorenzo, 2026, [engrXiv 2026](https://engrxiv.org/preprint/view/5615)
 
 2025
 ----
