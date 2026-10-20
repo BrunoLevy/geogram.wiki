@@ -107,6 +107,8 @@ Applications
 - [GeoCSG](https://brunolevy.github.io/geogram.run/geogram_demo_CSG) _(a very basic OpenSCAD-like CSG modeler in your browser)_
 - [GeoCod](https://brunolevy.github.io/geogram.run/geocod.html) _(teaching how to code, for kids)_
 - [GeoShade](https://brunolevy.github.io/geogram.run/geoshade.html) _(teaching GLSL, with examples from ShaderToy)_
+- [GeoMol](https://brunolevy.github.io/geogram.run/geomol.html) _(Molecular Viewer)_
+
 
 _Note_: you can load your own files in the application. For that, use
 the _add file:_ `Browse...` button (top right). We cannot use an
