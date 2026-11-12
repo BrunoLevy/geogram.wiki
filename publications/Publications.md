@@ -5,6 +5,8 @@ _To add a ref to your own project or publication, send me an email or pull reque
 Projects, softwares, companies using geogram
 --------------------------------------------
 
+- MAGNET: Monge-Amp&egrave;re Geometry for Numerical Effecive Transport, ERC Synergy grant
+
 - multi-language binding (Python, Node.js, WebAssembly, TypeScript and Lua) through Rosetta: [Rosetta geogram](https://github.com/rosetta-bindings/geogram-rosetta)
 
 - [LAVA Voronoi Mesher](https://www.nas.nasa.gov/pubs/ams/2025/06-12-25.html), NASA Ames Research Center [DOI](https://arc.aiaa.org/doi/10.2514/6.2024-4306) [pdf](https://ntrs.nasa.gov/api/citations/20240008543/downloads/LAVA_Voronoi_Aviation24_compressed.pdf)
