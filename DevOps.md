@@ -57,26 +57,26 @@ To run the tests manually/locally:
 
 1. build geogram
 ```
-$ cd geogram
-$ ./configure.sh
-$ cd build/xxxx
-$ make -j 4
+cd geogram
+./configure.sh
+cd build/xxxx
+make -j 4
 ```
 
 2. install robotframework
 ```
-$ pip3 install robotframework
+pip3 install robotframework
 ```
 
 3. get test data
 ```
-$ cd geogram/tests
-$ git clone https://github.com/BrunoLevy/geogram.data.git .)
+cd geogram/tests
+git clone https://github.com/BrunoLevy/geogram.data.git .)
 ```
 
 4. run the tests
 ```
-$ ./build/xxxx/tests/runpybot.sh --include=TESTCATEGORY tests/
+./build/xxxx/tests/runpybot.sh --include=TESTCATEGORY tests/
 ```
 where `TESTCATEGORY` is one of `smoke`,`daily_valgrind`, `weekly_valgrind` (see `Tags` in `.robot` files)
 
@@ -109,31 +109,31 @@ Things to do when creating a new release
 8. For each PSM, update sources, and create new version
 9. Graphite:
 ```
- $ git clone https://github.com/BrunoLevy/GraphiteThree.git
- $ cd GraphiteThree
- $ git submodule update --remote geogram
- $ git add geogram
- $ git commit -a
- $ git push
+git clone https://github.com/BrunoLevy/GraphiteThree.git
+cd GraphiteThree
+git submodule update --remote geogram #(sometimes will not work for some reasons)
+git add geogram #(sometimes this one suffices)
+git commit -a
+git push
 ```
 9. in `CMakeLists.txt`, increment version number and `set(VORPALINE_VERSION_RC TRUE)`
 
 How to update a single submodule to latest version
 --------------------------------------------------
 ```
- $ git submodule update --remote <submodule path>
- $ git add <submodule path>
- $ git commit
+git submodule update --remote <submodule path>
+git add <submodule path>
+git commit
 ```
 
 Note that this sometimes creates a "detached HEAD" state (?). Some commands to recover (?) ... but I'd like to understand what's going on ...
 ```
-  $ git branch (to see the branches)
-  $ git switch main (to get back there from the detached HEAD)
+git branch (to see the branches)
+git switch main (to get back there from the detached HEAD)
 ```
 
 How to update all submodules to latest version
 ----------------------------------------------
 ```
- $ git submodule update --recursive --remote
+git submodule update --recursive --remote
 ```
