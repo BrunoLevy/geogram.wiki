@@ -112,8 +112,8 @@ Things to do when creating a new release
 git clone https://github.com/BrunoLevy/GraphiteThree.git
 cd GraphiteThree
 git submodule update --remote geogram #(sometimes will not work for some reasons)
-git add geogram #(sometimes this one suffices)
-git commit -a
+git add geogram #(most of the times this one suffice)
+git commit -a #(previous line needed because "-a" is for files only, ignored modified sumodules it seems...)
 git push
 ```
 9. in `CMakeLists.txt`, increment version number and `set(VORPALINE_VERSION_RC TRUE)`
